@@ -1,3 +1,4 @@
+import { motionPreference } from "./motion.js";
 import { initWardrobe } from "./wardrobe.js";
 import { t, language, selectLanguage, initialLanguage, applyLanguage, createLanguageSelector } from "./i18n.js";
 import { localizedPath } from "./locales.js";
@@ -177,7 +178,10 @@ function renderTray(id) {
   $(id).replaceChildren(...slots);
 }
 
+let disposeMotionControl = () => {};
 function openDialog(title, paragraphs) {
+  disposeMotionControl();
+  disposeMotionControl = () => {};
   const content = element("div");
   content.append(element("h2", title));
   paragraphs.forEach((text) => content.append(element("p", text)));
@@ -187,6 +191,7 @@ function openDialog(title, paragraphs) {
 }
 
 $("close-modal").onclick = () => $("modal").close();
+$("modal").addEventListener("close", () => disposeMotionControl());
 $("modal").addEventListener("click", (event) => {
   // Native keyboards can move the dialog between pointer down and click.
   // Keep dismissal on the explicit close/back controls in the packaged app.
@@ -211,6 +216,36 @@ $("help").onclick = () => {
     "Daily flights reset at midnight UTC with one attempt per browser. Practice creates fresh sets. Capitalization, spacing, punctuation and accepted aliases are handled automatically. Answer rarity uses fixed editorial tiers.",
     "Type answers in the selected language or English. Changing language keeps your current flight and its running clock.",
   ]);
+  const option = element("label", undefined, "motion-option");
+  const copy = element("span", undefined, "motion-option-copy");
+  const title = element("strong");
+  const description = element("span");
+  description.id = "motion-description";
+  const toggle = document.createElement("input");
+  toggle.type = "checkbox";
+  toggle.id = "calmer-sky";
+  toggle.setAttribute("aria-describedby", description.id);
+  const refresh = () => {
+    const preference = motionPreference.state();
+    title.textContent = t("Calmer sky");
+    description.textContent = t(preference.system
+      ? "Your device's reduced-motion setting is active."
+      : "Fewer animated effects. Your flight and timer stay the same.");
+    toggle.setAttribute("aria-label", t("Calmer sky"));
+    toggle.checked = preference.reduced;
+    toggle.disabled = preference.system;
+  };
+  toggle.onchange = () => motionPreference.setManual(toggle.checked);
+  copy.append(title, description);
+  option.append(copy, toggle);
+  content.children[0].after(option);
+  const unsubscribe = motionPreference.subscribe(refresh);
+  window.addEventListener("rare:language", refresh);
+  disposeMotionControl = () => {
+    unsubscribe();
+    window.removeEventListener("rare:language", refresh);
+  };
+  refresh();
   const tiers = element("div", undefined, "tier-list");
   [
     "Common · +100 m",

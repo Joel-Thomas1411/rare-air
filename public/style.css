@@ -2142,3 +2142,32 @@ body:not([data-view="home"]) .pilot-hint {
   inset-block-end: auto;
   margin-block: 0;
 }
+
+/* Quiet effects preserve the illustrated sky and every gameplay control. */
+html.calmer-sky *,
+html.calmer-sky *::before,
+html.calmer-sky *::after {
+  animation: none !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+html.calmer-sky .balloon {
+  transform: translate(calc(-50% + var(--pilot-x, 0px)), var(--pilot-y, 0px));
+}
+.motion-option {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+  padding: 18px;
+  border: 2px solid #8caea2;
+  border-radius: 20px;
+  background: #eff5ed;
+  color: #143e49;
+  cursor: pointer;
+}
+.motion-option-copy { display: grid; gap: 6px; min-width: 0; flex: 1; }
+.motion-option-copy strong { font-size: 18px; line-height: 1.3; }
+.motion-option-copy > span { font-size: 14px; line-height: 1.5; }
+.motion-option input { flex: 0 0 24px; width: 24px; height: 24px; accent-color: #285e58; }
+.motion-option:focus-within { outline: 3px solid #285e58; outline-offset: 3px; }

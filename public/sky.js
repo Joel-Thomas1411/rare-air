@@ -12,7 +12,12 @@ const foreground = document.getElementById("foreground-canvas");
 const context = canvas.getContext("2d");
 const front = foreground.getContext("2d");
 const root = document.documentElement;
-const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const systemMotion = matchMedia("(prefers-reduced-motion: reduce)");
+// Native app.js is bundled while this module loads separately. Observe the
+// shared DOM preference instead of creating a second controller singleton.
+const reducedMotion = {
+  get matches() { return systemMotion.matches || root.classList.contains("calmer-sky"); },
+};
 const altitudeLabel = document.getElementById("altitude");
 const zoneLabel = document.getElementById("sky-zone");
 const checkpoint = document.getElementById("checkpoint");
@@ -550,10 +555,26 @@ function updateAltitude() {
   }
 }
 
+let wasReduced = false;
 function render(time) {
   requestAnimationFrame(render);
   if (document.hidden || time - lastFrame < (reducedMotion.matches ? 120 : 32))
     return;
+  if (reducedMotion.matches && !wasReduced) {
+    particles = [];
+    manualGust = 0;
+    effectGain = 0;
+    pendingLandmarks = [];
+    clearTimeout(climbTimer);
+    document.body.classList.remove("is-climbing");
+  }
+  wasReduced = reducedMotion.matches;
+  if (reducedMotion.matches) {
+    // Switching effects back on must not rewind an already settled altitude.
+    startAltitude = targetAltitude;
+    transitionStart = time - 1;
+    duration = 1;
+  }
   const delta = Math.min((time - lastFrame) / 1000, 0.1);
   lastFrame = time;
   if (!reducedMotion.matches) elapsed += delta;
@@ -611,6 +632,11 @@ export function setFlight({
   targetAltitude = altitude;
   transitionStart = performance.now();
   duration = gain ? 2000 + gain * 1.25 : 650;
+  if (reducedMotion.matches) {
+    startAltitude = currentAltitude = targetAltitude;
+    transitionStart -= 1;
+    duration = 1;
+  }
   pendingLandmarks =
     gain > 0
       ? landmarks.filter(
@@ -627,6 +653,7 @@ export function setFlight({
   if (gain > 0 && !reducedMotion.matches) {
     root.style.setProperty("--lift-distance", `${22 + gain * 0.055}px`);
     requestAnimationFrame(() => {
+      if (reducedMotion.matches) return;
       document.body.classList.add("is-climbing");
       addBurst(gain);
     });

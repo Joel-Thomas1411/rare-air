@@ -2636,7 +2636,10 @@
       "Restore my passport": "恢复飞行护照",
       "Play as a guest, or create a free passport to keep your progress and play rated. No email address is required.": "你可以直接以访客身份游玩，也可以免费创建飞行护照，同步进度并参加排位，无需提供邮箱。",
       "Quick and rated tables start when full. Rated flights need a passport. Leaving an active rated flight counts in the result.": "快速匹配和排位房间满员后自动开始。排位需要飞行护照，开始后退出仍会计入比赛结果。",
-      "Rated flight · similar ratings first, wider matches as you wait.": "排位飞行 · 优先匹配相近分数，等待越久，匹配范围越宽。"
+      "Rated flight · similar ratings first, wider matches as you wait.": "排位飞行 · 优先匹配相近分数，等待越久，匹配范围越宽。",
+      "Calmer sky": "简化天空动效",
+      "Your device's reduced-motion setting is active.": "设备已开启减少动态效果设置。",
+      "Fewer animated effects. Your flight and timer stay the same.": "减少动画效果，当前挑战和计时保持不变。"
     },
     "es": {
       "on": "sí",
@@ -2651,7 +2654,10 @@
       "Passport": "Pasaporte",
       "Friends": "Amigos",
       "rating": "puntuación",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Los vuelos privados tienen 5 etapas; las mesas de 10 plazas y los vuelos rápidos o clasificatorios tienen hasta 30 etapas. La partida termina antes si solo queda un piloto. Las respuestas raras y excepcionales acumulan energía: cada 1.500 metros recuperan un corazón, hasta un máximo de cinco. Gana quien tiene más corazones; la altitud desempata."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Los vuelos privados tienen 5 etapas; las mesas de 10 plazas y los vuelos rápidos o clasificatorios tienen hasta 30 etapas. La partida termina antes si solo queda un piloto. Las respuestas raras y excepcionales acumulan energía: cada 1.500 metros recuperan un corazón, hasta un máximo de cinco. Gana quien tiene más corazones; la altitud desempata.",
+      "Calmer sky": "Cielo más tranquilo",
+      "Your device's reduced-motion setting is active.": "La opción de reducir movimiento está activada en tu dispositivo.",
+      "Fewer animated effects. Your flight and timer stay the same.": "Menos efectos animados. Tu vuelo y el temporizador siguen igual."
     },
     "fr": {
       "on": "oui",
@@ -2666,7 +2672,10 @@
       "Passport": "Passeport",
       "Friends": "Amis",
       "rating": "classement",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Les vols privés comptent 5 étapes ; les tables de 10 places et les vols rapides ou classés en comptent jusqu’à 30. Le vol se termine plus tôt s’il ne reste qu’un pilote. Les réponses rares et exceptionnelles accumulent de l’énergie : 1 500 mètres redonnent un cœur, dans la limite de cinq. Le plus de cœurs gagne ; l’altitude départage les égalités."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Les vols privés comptent 5 étapes ; les tables de 10 places et les vols rapides ou classés en comptent jusqu’à 30. Le vol se termine plus tôt s’il ne reste qu’un pilote. Les réponses rares et exceptionnelles accumulent de l’énergie : 1 500 mètres redonnent un cœur, dans la limite de cinq. Le plus de cœurs gagne ; l’altitude départage les égalités.",
+      "Calmer sky": "Ciel plus calme",
+      "Your device's reduced-motion setting is active.": "Le réglage de réduction des animations de votre appareil est activé.",
+      "Fewer animated effects. Your flight and timer stay the same.": "Moins d’effets animés. Votre vol et le chronomètre restent inchangés."
     },
     "pt": {
       "on": "ligado",
@@ -2681,7 +2690,10 @@
       "Passport": "Passaporte",
       "Friends": "Amigos",
       "rating": "pontuação",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Os voos privados têm 5 etapas; as mesas de 10 lugares e os voos rápidos ou ranqueados têm até 30 etapas. O voo termina antes se restar apenas um piloto. Respostas raras e excepcionais acumulam energia: a cada 1.500 metros recupera-se um coração, até cinco. Vence quem tem mais corações; a altitude desempata."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Os voos privados têm 5 etapas; as mesas de 10 lugares e os voos rápidos ou ranqueados têm até 30 etapas. O voo termina antes se restar apenas um piloto. Respostas raras e excepcionais acumulam energia: a cada 1.500 metros recupera-se um coração, até cinco. Vence quem tem mais corações; a altitude desempata.",
+      "Calmer sky": "Céu mais tranquilo",
+      "Your device's reduced-motion setting is active.": "A opção de reduzir movimento está ativada no seu dispositivo.",
+      "Fewer animated effects. Your flight and timer stay the same.": "Menos efeitos animados. Seu voo e o cronômetro continuam iguais."
     },
     "de": {
       "on": "an",
@@ -2699,7 +2711,10 @@
       "Passport": "Flugpass",
       "Friends": "Freunde",
       "rating": "Wertung",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Private Flüge haben 5 Etappen; Zehnertische sowie schnelle und gewertete Flüge haben bis zu 30 Etappen. Bleibt nur ein Pilot übrig, endet der Flug vorzeitig. Seltene und außergewöhnliche Antworten sammeln Herzenergie: Je 1.500 Meter gibt es ein Herz zurück, bis zu fünf Herzen. Mehr Herzen gewinnen; bei Gleichstand entscheidet die Höhe."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Private Flüge haben 5 Etappen; Zehnertische sowie schnelle und gewertete Flüge haben bis zu 30 Etappen. Bleibt nur ein Pilot übrig, endet der Flug vorzeitig. Seltene und außergewöhnliche Antworten sammeln Herzenergie: Je 1.500 Meter gibt es ein Herz zurück, bis zu fünf Herzen. Mehr Herzen gewinnen; bei Gleichstand entscheidet die Höhe.",
+      "Calmer sky": "Ruhiger Himmel",
+      "Your device's reduced-motion setting is active.": "Die Einstellung für reduzierte Bewegung ist auf deinem Gerät aktiv.",
+      "Fewer animated effects. Your flight and timer stay the same.": "Weniger animierte Effekte. Dein Flug und der Timer bleiben unverändert."
     },
     "ja": {
       "on": "オン",
@@ -2716,7 +2731,10 @@
       "Passport": "パスポート",
       "Friends": "フレンド",
       "rating": "レーティング",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "プライベートフライトは5ステージ、10人・クイック・ランクフライトは最大30ステージです。残り1人になると早期終了します。 レア・エクセプショナル回答でハートのエネルギーがたまり、合計1,500mごとにハートを1つ回復します。上限は5つです。ハート数が多い人が勝ち、同数なら高度で決まります。"
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "プライベートフライトは5ステージ、10人・クイック・ランクフライトは最大30ステージです。残り1人になると早期終了します。 レア・エクセプショナル回答でハートのエネルギーがたまり、合計1,500mごとにハートを1つ回復します。上限は5つです。ハート数が多い人が勝ち、同数なら高度で決まります。",
+      "Calmer sky": "空の動きを控えめに",
+      "Your device's reduced-motion setting is active.": "端末の視差効果や動きを減らす設定が有効です。",
+      "Fewer animated effects. Your flight and timer stay the same.": "アニメーション効果を減らします。フライトと制限時間は変わりません。"
     },
     "ru": {
       "on": "вкл",
@@ -2731,7 +2749,10 @@
       "Passport": "Паспорт",
       "Friends": "Друзья",
       "rating": "рейтинг",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "В частных полётах 5 этапов; в быстрых, рейтинговых и за столом на 10 человек — до 30 этапов. Полёт завершается досрочно, если остаётся один пилот. Редкие и исключительные ответы накапливают заряд: каждые 1 500 метров восстанавливают одно сердце, максимум — пять. Побеждает тот, у кого больше сердец; при равенстве решает высота."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "В частных полётах 5 этапов; в быстрых, рейтинговых и за столом на 10 человек — до 30 этапов. Полёт завершается досрочно, если остаётся один пилот. Редкие и исключительные ответы накапливают заряд: каждые 1 500 метров восстанавливают одно сердце, максимум — пять. Побеждает тот, у кого больше сердец; при равенстве решает высота.",
+      "Calmer sky": "Спокойное небо",
+      "Your device's reduced-motion setting is active.": "На устройстве включено уменьшение движения.",
+      "Fewer animated effects. Your flight and timer stay the same.": "Меньше анимации. Полёт и таймер не изменяются."
     },
     "ar": {
       "on": "مفعّل",
@@ -2752,7 +2773,10 @@
       "Passport": "جواز الطيران",
       "Friends": "الأصدقاء",
       "rating": "التصنيف",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "تتكون الرحلات الخاصة من 5 مراحل، بينما تضم رحلات الطاولة ذات العشرة مقاعد والرحلات السريعة والمصنفة ما يصل إلى 30 مرحلة. تنتهي الرحلة مبكراً إذا بقي طيار واحد. تجمع الإجابات النادرة والاستثنائية طاقة القلوب: كل 1,500 متر تستعيد قلباً واحداً، بحد أقصى خمسة قلوب. يفوز صاحب القلوب الأكثر، ويُحسم التعادل بالارتفاع."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "تتكون الرحلات الخاصة من 5 مراحل، بينما تضم رحلات الطاولة ذات العشرة مقاعد والرحلات السريعة والمصنفة ما يصل إلى 30 مرحلة. تنتهي الرحلة مبكراً إذا بقي طيار واحد. تجمع الإجابات النادرة والاستثنائية طاقة القلوب: كل 1,500 متر تستعيد قلباً واحداً، بحد أقصى خمسة قلوب. يفوز صاحب القلوب الأكثر، ويُحسم التعادل بالارتفاع.",
+      "Calmer sky": "سماء أكثر هدوءًا",
+      "Your device's reduced-motion setting is active.": "إعداد تقليل الحركة مفعّل على جهازك.",
+      "Fewer animated effects. Your flight and timer stay the same.": "مؤثرات متحركة أقل. تبقى رحلتك والمؤقّت كما هما."
     },
     "id": {
       "on": "aktif",
@@ -2767,10 +2791,16 @@
       "Passport": "Paspor",
       "Friends": "Teman",
       "rating": "peringkat",
-      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Penerbangan pribadi memiliki 5 tahap; meja 10 kursi serta penerbangan cepat dan peringkat memiliki hingga 30 tahap. Penerbangan berakhir lebih awal jika tersisa satu pilot. Jawaban langka dan luar biasa mengumpulkan energi hati: setiap 1.500 meter memulihkan satu hati, hingga lima hati. Hati terbanyak menang; ketinggian menentukan hasil seri."
+      "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Penerbangan pribadi memiliki 5 tahap; meja 10 kursi serta penerbangan cepat dan peringkat memiliki hingga 30 tahap. Penerbangan berakhir lebih awal jika tersisa satu pilot. Jawaban langka dan luar biasa mengumpulkan energi hati: setiap 1.500 meter memulihkan satu hati, hingga lima hati. Hati terbanyak menang; ketinggian menentukan hasil seri.",
+      "Calmer sky": "Langit lebih tenang",
+      "Your device's reduced-motion setting is active.": "Pengaturan kurangi gerakan di perangkat Anda sedang aktif.",
+      "Fewer animated effects. Your flight and timer stay the same.": "Lebih sedikit efek animasi. Penerbangan dan pengatur waktu tetap sama."
     },
     "ko": {
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "이 웹사이트의 헤더에서 언어를 선택하세요. 질문과 답변 검토는 영어, 중국어, 스페인어, 프랑스어, 포르투갈어, 독일어, 일본어, 한국어, 러시아어, 아랍어, 인도네시아어로 제공됩니다. 선택한 언어 또는 영어로 답변할 수 있습니다. 언어를 변경해도 동일한 비행과 운행 시계가 유지됩니다. 리터럴 코드 키워드는 변경되지 않습니다."
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "이 웹사이트의 헤더에서 언어를 선택하세요. 질문과 답변 검토는 영어, 중국어, 스페인어, 프랑스어, 포르투갈어, 독일어, 일본어, 한국어, 러시아어, 아랍어, 인도네시아어로 제공됩니다. 선택한 언어 또는 영어로 답변할 수 있습니다. 언어를 변경해도 동일한 비행과 운행 시계가 유지됩니다. 리터럴 코드 키워드는 변경되지 않습니다.",
+      "Calmer sky": "차분한 하늘",
+      "Your device's reduced-motion setting is active.": "기기의 동작 줄이기 설정이 켜져 있습니다.",
+      "Fewer animated effects. Your flight and timer stay the same.": "애니메이션 효과를 줄입니다. 비행과 타이머는 그대로 유지됩니다."
     }
   },
   "zh": {
