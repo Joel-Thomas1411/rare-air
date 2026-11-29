@@ -4,6 +4,8 @@ A free daily trivia game where unexpected answers lift a hot-air balloon through
 
 [Play RARE Air](https://krillionunlimited.top/)
 
+Current website: 604 prompts in eleven languages. [Android 1.0.7 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.7) is public; store review and iOS candidate status are tracked in the handoff below.
+
 [Collaboration and handoff](COLLABORATION.md) · [Progress](PROGRESS.md) · [Mobile release state](release/mobile-daily.md)
 
 ![RARE Air in flight](docs/images/flight.jpg)

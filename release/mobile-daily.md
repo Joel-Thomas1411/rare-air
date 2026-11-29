@@ -1,6 +1,16 @@
 # Daily iOS and Android releases
 
-Updated November 26, 2026, Asia/Shanghai.
+Updated November 29, 2026, Asia/Shanghai.
+
+## November 29 content delivery and separate store queues
+
+Native source `52d31be525f959e133a4df95e21a23baa72ff0f0` produces 1.0.7/build-code 10, 604 offline prompts and eleven catalogs. One verified mathematics question and a Korean rules-enumeration correction are included. Android direct release is public with fresh download/signature verification; APK SHA-256 `96450a7f6f5ce3fd69dcfd5f5921188cc060dac5169992e240b6d6b092f0fc16`, prepared AAB `84eb2aaf52a67fbcd0e773b012bd7ac1719f1b5fc6fe43fc2b6b524803eb1102`. Final iOS development-signed archive is prepared in the November29 Organizer folder. No distribution export, store upload or submission occurred today.
+
+New November29 native tests pass: two Android 16/API 36 flows, three iPhone 17 Pro/iOS 26.5 flows and Korean 13-inch iPad Pro (M5)/iOS 26.5 rotation/persistence. Final screenshots were inspected. Bank/site/mobile builds,69tests,TypeScript and five local D1/DO groups pass. Actual bundle extraction verifies604questions,seven new answers,ten translated sets and179accepted names. All packages exclude website analytics/ads. Physical haptics and full native-speaker review remain pending.
+
+Actual happy-profile Play console still shows1.0.6/code9 plus listing/privacy under review, managed publishingOFF,one opted-in tester and disabled production application. Preserve that uploaded queue;build10 is the next candidate and must not replace immutable9. The submitted9 description/notes remain separate from nextCandidate/nextAndroidReleaseNotes. Fresh ASC navigation still fails authentication; public Lookup remains1.0.1. The earlier actual Xcode empty-account blocker has no owner recovery reply, so no repeated login request/export was attempted. Automatic Apple release authorization remains.
+
+Website source `698fc95152b3b53c23aa96d2532d46fda2994b16` deployed as Cloudflare `3b720d96-01c3-44e6-a694-3e4d07daaaca`. Live604/11/99 and22download entries pass; new batch eligibleNovember30UTC,all18earlier daily schedules and150chapters preserved. Full evidence is private in daily-operations/2026-11-29 and artifacts/2026-11-29-build10.
 
 ## November 26 store access recovery and Google submission
 

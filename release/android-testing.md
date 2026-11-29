@@ -40,7 +40,7 @@ An approval update was posted in that thread after the test release became avail
 
 The app's Play dashboard requires at least 12 testers continuously opted in for 14 days before applying for production access. Google then reviews the production-access application. Keep an accurate record of participation, actual feedback and fixes for that application. Confirm production access, release validation and the current review state before publishing.
 
-The public APK remains available from [GitHub Releases](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.1).
+The public APK remains available from [GitHub Releases](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.7).
 
 Official guidance is available in Google's [testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en) and [test setup instructions](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en).
 
@@ -56,3 +56,8 @@ The final generation prompt was as follows.
 ## November 16 follow-up
 
 The happycoin Play dashboard reports 1 opted-in closed-test participant. Its production-access conditions still require at least 12 participants for 14 days. Prepared the Alpha 1.0.1 versionCode 3 update, with 601 offline questions, ten languages, fixed chapter routes, UTC streak rewards and private Sky Relay. Its signed AAB was uploaded, validated and submitted with the refreshed interaction rating. Publishing overview shows changes in review with automated pre-review checks still running. Managed publishing is off; approval will publish to Alpha. The signed APK is already publicly downloadable from GitHub Release android-v1.0.1 and linked on the official website. No new feedback or 14-day completion was established by this check.
+
+
+## November 29 verification
+
+Actual happycoin Play dashboard still reports one opted-in tester and requires twelve continuous fourteen-day participants; the production application is disabled. Closed1.0.6/code9 plus matching listing/privacy remain under review with managed publishing off. The separate direct APK1.0.7/code10 is publicly verified; direct installs do not satisfy Play enrollment. The matching build10 AAB is prepared for the later queue, not uploaded over9. No comments or new tester feedback were present on recruitment issue2 at this check; no fabricated participation or completion is claimed.

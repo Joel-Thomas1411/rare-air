@@ -1,13 +1,13 @@
 # Mobile release preparation
 
-Current direct Android release remains 1.0.6 (9), with 603 offline prompts in eleven languages. On November 26, its accepted signed AAB was uploaded and processed by Google Play, then submitted with the matching English listing and account/nickname/User ID Data safety updates to closed Alpha. The console shows changes in review while automated pre-review checks continue; managed publishing is off. Production eligibility still requires twelve continuous fourteen-day testers and the actual opted-in count is one. The iOS archive remains prepared; its actual Organizer cloud-signing export failed and the GUI Apple Accounts list is empty, so owner authentication is required. App Store Connect also returned a login failure. Public Apple Lookup remains 1.0.1. See [collaboration status](../COLLABORATION.md) and [release evidence](mobile-daily.md).
+Current direct Android release is **1.0.7 (10)** with 604 offline prompts in eleven languages. Its signed APK is public and the matching AAB/iOS archive are locally validated. Google Play **1.0.6 (9)**, its listing and privacy changes remain in review as actually checked November29; managed publishing is off. Build10 is a separate later candidate. Actual production eligibility still requires twelve continuous fourteen-day testers and the opted-in count remains one. App Store Connect still returns authentication failure; the prior actual empty Xcode account list awaits owner restoration. Public Apple Lookup remains1.0.1. See [collaboration status](../COLLABORATION.md) and [release evidence](mobile-daily.md).
 
 ## Product configuration
 
 - Name `RARE Air: Daily Trivia`
 - Language English (U.S.)
 - Identifier `com.letuzhixing.rareair`
-- Current maintenance version 1.0.6, build/code 9
+- Current maintenance version 1.0.7, build/code 10
 - Minimum iOS 15.4, matching the game’s dialog, array and structured-clone APIs. [WebKit release notes](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/)
 - Games, Trivia and Word on Apple
 - Free to play
