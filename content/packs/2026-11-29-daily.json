@@ -1,0 +1,81 @@
+{
+  "batch": "2026-11-29-daily",
+  "releasedOn": "2026-11-30",
+  "questions": [
+    {
+      "id": "trend-20261129-millennium-prize-problems",
+      "category": "SCIENCE",
+      "prompt": "Name one of the seven Millennium Prize Problems announced by the Clay Mathematics Institute in 2000.",
+      "explanation": "The scope is the original seven problems announced in Paris on May 24, 2000, including the later-solved Poincaré conjecture. This does not ask which problems remain unsolved. Familiar shortened names are accepted. Rarity tiers are editorial familiarity judgments, not measured player frequencies.",
+      "sources": [
+        "https://www.claymath.org/millennium-problems/"
+      ],
+      "answers": [
+        {
+          "label": "P versus NP problem",
+          "aliases": [
+            "P vs NP",
+            "P versus NP",
+            "P vs. NP problem",
+            "P and NP"
+          ],
+          "tier": 1
+        },
+        {
+          "label": "Riemann hypothesis",
+          "aliases": [
+            "Riemann",
+            "Riemann conjecture"
+          ],
+          "tier": 1
+        },
+        {
+          "label": "Poincaré conjecture",
+          "aliases": [
+            "Poincare",
+            "Poincare conjecture"
+          ],
+          "tier": 2
+        },
+        {
+          "label": "Navier–Stokes existence and smoothness",
+          "aliases": [
+            "Navier Stokes",
+            "Navier-Stokes equation",
+            "Navier-Stokes equations",
+            "Navier Stokes existence and regularity"
+          ],
+          "tier": 2
+        },
+        {
+          "label": "Birch and Swinnerton-Dyer conjecture",
+          "aliases": [
+            "Birch Swinnerton Dyer",
+            "Birch Swinnerton-Dyer conjecture",
+            "BSD",
+            "BSD conjecture"
+          ],
+          "tier": 4
+        },
+        {
+          "label": "Hodge conjecture",
+          "aliases": [
+            "Hodge"
+          ],
+          "tier": 3
+        },
+        {
+          "label": "Yang–Mills existence and mass gap",
+          "aliases": [
+            "Yang Mills",
+            "Yang-Mills theory",
+            "Yang Mills mass gap",
+            "Yang-Mills and mass gap",
+            "mass gap problem"
+          ],
+          "tier": 4
+        }
+      ]
+    }
+  ]
+}

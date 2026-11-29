@@ -585,6 +585,38 @@
             "雷格波"
           ]
         }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "P与NP",
+            "P对NP",
+            "P和NP问题"
+          ],
+          "Riemann hypothesis": [
+            "黎曼假设"
+          ],
+          "Poincaré conjecture": [
+            "庞加莱"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "纳维斯托克斯方程",
+            "纳维-斯托克斯方程",
+            "NS方程"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "BSD猜想",
+            "伯奇和斯温纳顿-戴尔猜想"
+          ],
+          "Hodge conjecture": [
+            "霍奇"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "杨米尔斯",
+            "杨-米尔斯理论",
+            "质量间隙问题"
+          ]
+        }
       }
     },
     "es": {
@@ -762,6 +794,33 @@
           "Neptune": "Neptuno"
         },
         "aliases": {}
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "P contra NP"
+          ],
+          "Riemann hypothesis": [
+            "Hipótesis Riemann"
+          ],
+          "Poincaré conjecture": [
+            "Conjetura Poincare"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "Ecuaciones de Navier Stokes",
+            "Regularidad de Navier-Stokes"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "Conjetura BSD"
+          ],
+          "Hodge conjecture": [
+            "Conjetura Hodge"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "Salto de masa de Yang Mills",
+            "Brecha de masa de Yang Mills"
+          ]
+        }
       }
     },
     "pt": {
@@ -961,6 +1020,30 @@
             "Neptuno"
           ]
         }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "P contra NP"
+          ],
+          "Poincaré conjecture": [
+            "Conjetura de Poincare"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "Equações de Navier Stokes",
+            "Regularidade de Navier Stokes"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "Conjectura BSD",
+            "Conjetura BSD"
+          ],
+          "Hodge conjecture": [
+            "Conjetura de Hodge"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "Lacuna de massa de Yang Mills"
+          ]
+        }
       }
     },
     "fr": {
@@ -1117,6 +1200,22 @@
           "Neptune": "Neptune"
         },
         "aliases": {}
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "P versus NP"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "Équations de Navier Stokes"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "Conjecture BSD"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "Yang Mills et gap de masse"
+          ]
+        }
       }
     },
     "de": {
@@ -1295,6 +1394,35 @@
       },
       "daily-20261113-177a58c636fe": {
         "prompt": "Nenne eine reguläre Multi-Akt-Zone im ursprünglichen Sonic the Hedgehog für Mega Drive/Genesis (1991)."
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "P gegen NP",
+            "P versus NP"
+          ],
+          "Riemann hypothesis": [
+            "Riemann Hypothese"
+          ],
+          "Poincaré conjecture": [
+            "Poincare Vermutung"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "Navier Stokes Gleichungen",
+            "Navier Stokes Regularität"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "Birch Swinnerton Dyer Vermutung",
+            "BSD Vermutung"
+          ],
+          "Hodge conjecture": [
+            "Vermutung von Hodge"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "Yang Mills Massenlücke",
+            "Massenlücke"
+          ]
+        }
       }
     },
     "ja": {
@@ -1531,6 +1659,27 @@
             "レグボ"
           ]
         }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "PとNP問題"
+          ],
+          "Riemann hypothesis": [
+            "リーマン仮説"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "ナビエストークス方程式"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "BSD予想",
+            "バーチ・スウィンナートン＝ダイアーの予想"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "ヤンミルズ理論",
+            "質量ギャップ問題"
+          ]
+        }
       }
     },
     "ru": {
@@ -1722,6 +1871,24 @@
           ],
           "Toby Regbo": [
             "Регбо"
+          ]
+        }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "Задача P и NP"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "Уравнения Навье Стокса"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "Гипотеза Берча и Свиннертон Дайера",
+            "Гипотеза BSD"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "Теория Янга Миллса",
+            "Массовый зазор"
           ]
         }
       }
@@ -2066,6 +2233,32 @@
             "ريجبو"
           ]
         }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "مسألة P و NP"
+          ],
+          "Riemann hypothesis": [
+            "حدسية ريمان"
+          ],
+          "Poincaré conjecture": [
+            "فرضية بوانكاريه"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "معادلات نافييه ستوكس"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "حدسية BSD"
+          ],
+          "Hodge conjecture": [
+            "فرضية هودج"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "يانغ ميلز",
+            "فجوة الكتلة"
+          ]
+        }
       }
     },
     "id": {
@@ -2223,6 +2416,28 @@
           "Shot put": "Tolak peluru",
           "Javelin throw": "Lempar lembing"
         }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "Masalah P lawan NP"
+          ],
+          "Poincaré conjecture": [
+            "Konjektur Poincare"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "Persamaan Navier Stokes"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "Dugaan BSD"
+          ],
+          "Hodge conjecture": [
+            "Konjektur Hodge"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "Yang Mills dan celah massa"
+          ]
+        }
       }
     },
     "ko": {
@@ -2277,6 +2492,29 @@
           ],
           "Toby Regbo": [
             "레그보"
+          ]
+        }
+      },
+      "trend-20261129-millennium-prize-problems": {
+        "aliases": {
+          "P versus NP problem": [
+            "P와 NP 문제"
+          ],
+          "Riemann hypothesis": [
+            "리만 추측"
+          ],
+          "Poincaré conjecture": [
+            "푸앵카레 가설"
+          ],
+          "Navier–Stokes existence and smoothness": [
+            "나비에 스토크스 방정식"
+          ],
+          "Birch and Swinnerton-Dyer conjecture": [
+            "BSD 추측"
+          ],
+          "Yang–Mills existence and mass gap": [
+            "양 밀스 질량 간극",
+            "질량 간극 문제"
           ]
         }
       }
@@ -2355,7 +2593,7 @@
       "STAGE {0} OF 5": "第 {0} / 5 题",
       "← Back to the launchpad": "← 返回起点",
       "Choose your airspace.": "选择答题主题",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "在本网站，从标题栏选择你的语言。问题和答案回顾提供英语、中文、西班牙语、法语、葡萄牙语、德语、日语、俄语、阿拉伯语和印尼语。你可以用所选语言或英语作答。更改语言不会改变当前航班及其运行计时器。字面代码关键词保持不变。",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "在本网站，从标题栏选择你的语言。问题和答案回顾提供英语、中文、西班牙语、法语、葡萄牙语、德语、日语、韩语、俄语、阿拉伯语和印尼语。你可以用所选语言或英语作答。更改语言不会改变当前航班及其运行计时器。字面代码关键词保持不变。",
       "The room is busy. Please try again.": "房间正在处理其他操作，请重试。",
       "The room shares 30 seconds, with at least 8 seconds after a pass. A timeout costs one heart and starts the next stage. Clearing every answer also advances the stage.": "所有玩家共享 30 秒倒计时，每次交棒后至少保留 8 秒。超时会失去一颗心并进入下一关。当本题所有答案都被答出时，也会进入下一关。",
       "Waiting for the host to start.": "等待房主开始。",
@@ -2405,7 +2643,7 @@
       "off": "no",
       "Rare home": "Inicio de RARE Air",
       "5 DAILY PROMPTS": "5 PREGUNTAS DIARIAS",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "En este sitio web, elige tu idioma desde la cabecera. Las preguntas y la revisión de respuestas están disponibles en inglés, chino, español, francés, portugués, alemán, japonés, ruso, árabe e indonesio. Puedes responder en tu idioma seleccionado o en inglés. Cambiar de idioma mantiene el mismo vuelo y su reloj en curso. Las palabras clave literales del código permanecen sin cambios.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "En este sitio web, elige tu idioma desde la cabecera. Las preguntas y la revisión de respuestas están disponibles en inglés, chino, español, francés, portugués, alemán, japonés, coreano, ruso, árabe e indonesio. Puedes responder en tu idioma seleccionado o en inglés. Cambiar de idioma mantiene el mismo vuelo y su reloj en curso. Las palabras clave literales del código permanecen sin cambios.",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "Los vuelos privados tienen 5 etapas; las mesas de 10 plazas y los vuelos rápidos o clasificatorios tienen hasta 30 etapas. La partida termina antes si solo queda un piloto.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "Las respuestas raras y excepcionales acumulan energía: cada 1.500 metros recuperan un corazón, hasta un máximo de cinco. Gana quien tiene más corazones; la altitud desempata.",
       "Heart charge {0}/1,500": "Energía de corazón {0}/1.500",
@@ -2420,7 +2658,7 @@
       "off": "non",
       "Rare home": "Accueil RARE Air",
       "5 DAILY PROMPTS": "5 QUESTIONS PAR JOUR",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Sur ce site, choisissez votre langue dans l'en-tête. Les questions et la révision des réponses sont disponibles en anglais, chinois, espagnol, français, portugais, allemand, japonais, russe, arabe et indonésien. Vous pouvez répondre dans votre langue sélectionnée ou en anglais. Changer de langue conserve le même vol et son compte à rebours. Les mots-clés de code littéraux restent inchangés.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Sur ce site, choisissez votre langue dans l'en-tête. Les questions et la révision des réponses sont disponibles en anglais, chinois, espagnol, français, portugais, allemand, japonais, coréen, russe, arabe et indonésien. Vous pouvez répondre dans votre langue sélectionnée ou en anglais. Changer de langue conserve le même vol et son compte à rebours. Les mots-clés de code littéraux restent inchangés.",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "Les vols privés comptent 5 étapes ; les tables de 10 places et les vols rapides ou classés en comptent jusqu’à 30. Le vol se termine plus tôt s’il ne reste qu’un pilote.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "Les réponses rares et exceptionnelles accumulent de l’énergie : 1 500 mètres redonnent un cœur, dans la limite de cinq. Le plus de cœurs gagne ; l’altitude départage les égalités.",
       "Heart charge {0}/1,500": "Énergie de cœur {0}/1 500",
@@ -2435,7 +2673,7 @@
       "off": "desligado",
       "Rare home": "Início do RARE Air",
       "5 DAILY PROMPTS": "5 PERGUNTAS DIÁRIAS",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Neste site, escolha seu idioma no cabeçalho. Perguntas e revisão de respostas estão disponíveis em inglês, chinês, espanhol, francês, português, alemão, japonês, russo, árabe e indonésio. Você pode responder no seu idioma selecionado ou em inglês. Mudar o idioma mantém o mesmo voo e seu cronômetro em execução. Palavras-chave de código literais permanecem inalteradas.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Neste site, escolha seu idioma no cabeçalho. Perguntas e revisão de respostas estão disponíveis em inglês, chinês, espanhol, francês, português, alemão, japonês, coreano, russo, árabe e indonésio. Você pode responder no seu idioma selecionado ou em inglês. Mudar o idioma mantém o mesmo voo e seu cronômetro em execução. Palavras-chave de código literais permanecem inalteradas.",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "Os voos privados têm 5 etapas; as mesas de 10 lugares e os voos rápidos ou ranqueados têm até 30 etapas. O voo termina antes se restar apenas um piloto.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "Respostas raras e excepcionais acumulam energia: a cada 1.500 metros recupera-se um coração, até cinco. Vence quem tem mais corações; a altitude desempata.",
       "Heart charge {0}/1,500": "Energia do coração {0}/1.500",
@@ -2452,7 +2690,7 @@
       "5 DAILY PROMPTS": "5 FRAGEN PRO TAG",
       "Steer your balloon": "Steuere deinen Ballon",
       "Rare-Answer Trivia Game — Play Free Online | RARE Air": "Quiz mit seltenen Antworten – kostenlos online spielen | RARE Air",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Auf dieser Website: Wähle deine Sprache aus der Kopfzeile. Fragen und Antwortüberprüfung sind auf Englisch, Chinesisch, Spanisch, Französisch, Portugiesisch, Deutsch, Japanisch, Russisch, Arabisch und Indonesisch verfügbar. Du kannst in deiner ausgewählten Sprache oder auf Englisch antworten. Das Ändern der Sprache behält denselben Flug und dessen Laufuhr bei. Wörtliche Code-Schlüsselwörter bleiben unverändert.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Auf dieser Website: Wähle deine Sprache aus der Kopfzeile. Fragen und Antwortüberprüfung sind auf Englisch, Chinesisch, Spanisch, Französisch, Portugiesisch, Deutsch, Japanisch, Koreanisch, Russisch, Arabisch und Indonesisch verfügbar. Du kannst in deiner ausgewählten Sprache oder auf Englisch antworten. Das Ändern der Sprache behält denselben Flug und dessen Laufuhr bei. Wörtliche Code-Schlüsselwörter bleiben unverändert.",
       "Stage {0} of {1}": "Etappe {0} von {1}",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "Private Flüge haben 5 Etappen; Zehnertische sowie schnelle und gewertete Flüge haben bis zu 30 Etappen. Bleibt nur ein Pilot übrig, endet der Flug vorzeitig.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "Seltene und außergewöhnliche Antworten sammeln Herzenergie: Je 1.500 Meter gibt es ein Herz zurück, bis zu fünf Herzen. Mehr Herzen gewinnen; bei Gleichstand entscheidet die Höhe.",
@@ -2470,7 +2708,7 @@
       "5 DAILY PROMPTS": "毎日5問",
       "Steer your balloon": "熱気球を操縦",
       "Drag to steer": "ドラッグで操縦",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "このウェブサイトでは、ヘッダーから言語を選択してください。質問と回答レビューは英語、中国語、スペイン語、フランス語、ポルトガル語、ドイツ語、日本語、ロシア語、アラビア語、インドネシア語で利用可能です。選択した言語または英語で回答できます。言語を変更しても、同じフライトとそのカウントダウン時計が保持されます。リテラルなコードキーワードは変更されません。",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "このウェブサイトでは、ヘッダーから言語を選択してください。質問と回答レビューは英語、中国語、スペイン語、フランス語、ポルトガル語、ドイツ語、日本語、韓国語、ロシア語、アラビア語、インドネシア語で利用可能です。選択した言語または英語で回答できます。言語を変更しても、同じフライトとそのカウントダウン時計が保持されます。リテラルなコードキーワードは変更されません。",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "プライベートフライトは5ステージ、10人・クイック・ランクフライトは最大30ステージです。残り1人になると早期終了します。",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "レア・エクセプショナル回答でハートのエネルギーがたまり、合計1,500mごとにハートを1つ回復します。上限は5つです。ハート数が多い人が勝ち、同数なら高度で決まります。",
       "Heart charge {0}/1,500": "ハートチャージ {0}/1,500",
@@ -2485,7 +2723,7 @@
       "off": "выкл",
       "Rare home": "Главная RARE Air",
       "5 DAILY PROMPTS": "5 ВОПРОСОВ КАЖДЫЙ ДЕНЬ",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "На этом сайте: Выберите язык в заголовке. Вопросы и проверка ответов доступны на английском, китайском, испанском, французском, португальском, немецком, японском, русском, арабском и индонезийском языках. Вы можете отвечать на выбранном вами языке или на английском. Смена языка сохраняет тот же полёт и его обратный отсчёт. Буквенные кодовые ключевые слова остаются неизменными.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "На этом сайте: Выберите язык в заголовке. Вопросы и проверка ответов доступны на английском, китайском, испанском, французском, португальском, немецком, японском, корейском, русском, арабском и индонезийском языках. Вы можете отвечать на выбранном вами языке или на английском. Смена языка сохраняет тот же полёт и его обратный отсчёт. Буквенные кодовые ключевые слова остаются неизменными.",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "В частных полётах 5 этапов; в быстрых, рейтинговых и за столом на 10 человек — до 30 этапов. Полёт завершается досрочно, если остаётся один пилот.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "Редкие и исключительные ответы накапливают заряд: каждые 1 500 метров восстанавливают одно сердце, максимум — пять. Побеждает тот, у кого больше сердец; при равенстве решает высота.",
       "Heart charge {0}/1,500": "Заряд сердца {0}/1 500",
@@ -2505,7 +2743,7 @@
       "Play RARE Air, a free daily trivia game with five open-answer questions. Find less obvious correct answers and climb up to 5,000 meters through the clouds.": "العب RARE Air، لعبة أسئلة يومية مجانية مع خمس أسئلة مفتوحة الإجابة. ابحث عن إجابات صحيحة أقل وضوحاً وتسلق حتى 5,000 متر عبر السحب.",
       "How to Play RARE Air — Daily Trivia Rules & Scoring": "كيفية اللعب في RARE Air — قواعد أسئلة يومية ونظام النقاط",
       "How to play RARE Air.": "كيفية اللعب في RARE Air.",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "على هذا الموقع، اختر لغتك من الشريط العلوي. الأسئلة ومراجعة الإجابات متاحة باللغات الإنجليزية والصينية والإسبانية والفرنسية والبرتغالية والألمانية واليابانية والروسية والعربية والإندونيسية. يمكنك الإجابة بلغتك المختارة أو بالإنجليزية. تغيير اللغة يحافظ على نفس الرحلة وساعتها المتحركة. تظل الكلمات المفتاحية البرمجية حرفية دون تغيير.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "على هذا الموقع، اختر لغتك من الشريط العلوي. الأسئلة ومراجعة الإجابات متاحة باللغات الإنجليزية والصينية والإسبانية والفرنسية والبرتغالية والألمانية واليابانية والكورية والروسية والعربية والإندونيسية. يمكنك الإجابة بلغتك المختارة أو بالإنجليزية. تغيير اللغة يحافظ على نفس الرحلة وساعتها المتحركة. تظل الكلمات المفتاحية البرمجية حرفية دون تغيير.",
       "The room shares 30 seconds, with at least 8 seconds after a pass. A timeout costs one heart and starts the next stage. Clearing every answer also advances the stage.": "يشترك الجميع في عدّاد يبدأ من 30 ثانية. بعد تمرير الدور يحصل اللاعب التالي على 8 ثوانٍ على الأقل. انتهاء الوقت يفقد اللاعب قلباً وينقل الجميع إلى المرحلة التالية. وتبدأ مرحلة جديدة أيضاً عندما تُكتشف جميع الإجابات المقبولة.",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "تتكون الرحلات الخاصة من 5 مراحل، بينما تضم رحلات الطاولة ذات العشرة مقاعد والرحلات السريعة والمصنفة ما يصل إلى 30 مرحلة. تنتهي الرحلة مبكراً إذا بقي طيار واحد.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "تجمع الإجابات النادرة والاستثنائية طاقة القلوب: كل 1,500 متر تستعيد قلباً واحداً، بحد أقصى خمسة قلوب. يفوز صاحب القلوب الأكثر، ويُحسم التعادل بالارتفاع.",
@@ -2521,7 +2759,7 @@
       "off": "nonaktif",
       "Rare home": "Beranda RARE Air",
       "5 DAILY PROMPTS": "5 PERTANYAAN HARIAN",
-      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Di situs web ini, pilih bahasa Anda dari header. Pertanyaan dan tinjauan jawaban tersedia dalam bahasa Inggris, Mandarin, Spanyol, Prancis, Portugis, Jerman, Jepang, Rusia, Arab, dan Indonesia. Anda dapat menjawab dalam bahasa yang dipilih atau bahasa Inggris. Mengubah bahasa tetap mempertahankan penerbangan yang sama dan jam yang berjalan. Kata kunci kode literal tetap tidak berubah.",
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "Di situs web ini, pilih bahasa Anda dari header. Pertanyaan dan tinjauan jawaban tersedia dalam bahasa Inggris, Mandarin, Spanyol, Prancis, Portugis, Jerman, Jepang, Korea, Rusia, Arab, dan Indonesia. Anda dapat menjawab dalam bahasa yang dipilih atau bahasa Inggris. Mengubah bahasa tetap mempertahankan penerbangan yang sama dan jam yang berjalan. Kata kunci kode literal tetap tidak berubah.",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early.": "Penerbangan pribadi memiliki 5 tahap; meja 10 kursi serta penerbangan cepat dan peringkat memiliki hingga 30 tahap. Penerbangan berakhir lebih awal jika tersisa satu pilot.",
       "Rare and exceptional answers charge an extra heart: 1,500 rare meters restores one, up to five hearts. More hearts wins; altitude breaks ties.": "Jawaban langka dan luar biasa mengumpulkan energi hati: setiap 1.500 meter memulihkan satu hati, hingga lima hati. Hati terbanyak menang; ketinggian menentukan hasil seri.",
       "Heart charge {0}/1,500": "Energi hati {0}/1.500",
@@ -2530,6 +2768,9 @@
       "Friends": "Teman",
       "rating": "peringkat",
       "Private flights have five stages; ten-seat, quick and rated flights have up to 30. One remaining pilot ends the flight early. More hearts wins; altitude breaks ties. Rare answers charge extra hearts.": "Penerbangan pribadi memiliki 5 tahap; meja 10 kursi serta penerbangan cepat dan peringkat memiliki hingga 30 tahap. Penerbangan berakhir lebih awal jika tersisa satu pilot. Jawaban langka dan luar biasa mengumpulkan energi hati: setiap 1.500 meter memulihkan satu hati, hingga lima hati. Hati terbanyak menang; ketinggian menentukan hasil seri."
+    },
+    "ko": {
+      "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "이 웹사이트의 헤더에서 언어를 선택하세요. 질문과 답변 검토는 영어, 중국어, 스페인어, 프랑스어, 포르투갈어, 독일어, 일본어, 한국어, 러시아어, 아랍어, 인도네시아어로 제공됩니다. 선택한 언어 또는 영어로 답변할 수 있습니다. 언어를 변경해도 동일한 비행과 운행 시계가 유지됩니다. 리터럴 코드 키워드는 변경되지 않습니다."
     }
   },
   "zh": {

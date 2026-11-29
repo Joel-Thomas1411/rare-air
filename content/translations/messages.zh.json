@@ -447,7 +447,7 @@
   "Choose Take flight for today’s daily game, or Practice flight for a fresh set. Each flight has five questions. Type one correct answer to each prompt, then press Fly. You have 30 seconds from the start of an active question.": "选择“起飞”进行今日的每日游戏，或选择“练习飞行”获取一套全新的题目。每次飞行包含五道题目。为每个提示输入一个正确答案，然后按“飞行”。从题目开始计时，你有 30 秒的时间。",
   "Pick a correct answer that fits the whole prompt.": "选择一个符合整个提示的正确答案。",
   "Read the scope carefully. Some prompts specify a particular book, game edition, region, alphabet letter or scientific model. Common names and accepted aliases work automatically. A misspelled answer is accepted only when it is included in the curated aliases.": "仔细阅读范围。部分提示会指定特定的书籍、游戏版本、地区、字母或科学模型。通用名称和公认别名会自动被接受。拼写错误的答案仅在包含于精选别名列表中时才会被接受。",
-  "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "本网站可在页眉处选择语言。题目与答案回顾支持英语、中文、西班牙语、法语、葡萄牙语、德语、日语、俄语、阿拉伯语和印尼语。您可以使用所选语言或英语作答。切换语言不会改变航班及其运行计时器。字面代码关键词保持不变。",
+  "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "在本网站，从标题栏选择你的语言。问题和答案回顾提供英语、中文、西班牙语、法语、葡萄牙语、德语、日语、韩语、俄语、阿拉伯语和印尼语。你可以用所选语言或英语作答。更改语言不会改变当前航班及其运行计时器。字面代码关键词保持不变。",
   "Turn answer rarity into altitude.": "将答案的稀有度转化为高度。",
   "Common answers add 100 meters. Uncommon answers add 250 meters. Rare answers add 500 meters. Exceptional answers add 1,000 meters. The server checks each answer and adds the five stage results. Wrong answers, skips and timeouts add zero.": "常见答案增加 100 米。不常见答案增加 250 米。稀有答案增加 500 米。非凡答案增加 1,000 米。服务器会检查每个答案并累加五个阶段的结果。错误答案、跳过和超时均计为零。",
   "The tiers are fixed editorial ratings. They express the intended difficulty and obscurity of each answer in the curated bank.": "这些层级是固定的编辑评级。它们表达了精选题库中每个答案的预期难度和冷门程度。",
@@ -673,5 +673,7 @@
   "Free pilot icons": "免费飞行图标",
   "Redeem Sky points": "天空积分兑换",
   "The current bank contains 603 prompts in eleven languages. Today's daily flight gives everyone the same five questions and resets at midnight UTC. Practice creates another five-question set whenever you want to keep playing. Questions can return across separate practice flights.": "当前题库有 603 道题目，支持十一种语言。每日挑战为所有玩家提供相同的五道题，在 UTC 午夜更新。想继续挑战时，练习模式会生成另一组五道题。不同练习之间可能再次出现同一道题。",
-  "603 questions.": "603 道题目。"
+  "603 questions.": "603 道题目。",
+  "604 questions.": "604 道题目。",
+  "The current bank contains 604 prompts in eleven languages. Today's daily flight gives everyone the same five questions and resets at midnight UTC. Practice creates another five-question set whenever you want to keep playing. Questions can return across separate practice flights.": "当前题库有 604 道题目，支持十一种语言。每日挑战为所有玩家提供相同的五道题，在 UTC 午夜更新。想继续挑战时，练习模式会生成另一组五道题。不同练习之间可能再次出现同一道题。"
 }

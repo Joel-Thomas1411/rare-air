@@ -7130,6 +7130,20 @@
         "Jude Law",
         "Toby Regbo"
       ]
+    },
+    "trend-20261129-millennium-prize-problems": {
+      "sourceHash": "5e6b1b20267151866f6c8cceac4a81eef58db1b8d0d937f12d5509c89a811367",
+      "translationMethod": "editorial-keyed-2026-11-29",
+      "prompt": "Sebutkan salah satu dari tujuh Masalah Milenium yang diumumkan Clay Mathematics Institute pada tahun 2000.",
+      "answers": [
+        "Masalah P versus NP",
+        "Hipotesis Riemann",
+        "Dugaan Poincaré",
+        "Keberadaan dan kehalusan solusi Navier–Stokes",
+        "Dugaan Birch dan Swinnerton-Dyer",
+        "Dugaan Hodge",
+        "Eksistensi Yang–Mills dan celah massa"
+      ]
     }
   }
 }

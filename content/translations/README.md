@@ -1,6 +1,6 @@
 # Game and website languages
 
-The owner selected English, simplified Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Modern Standard Arabic and Indonesian on November 16, 2026. This is a product language selection rather than a ranking by speaker count. Hindi, Bengali and Urdu were excluded at the owner's request.
+The owner selected English, simplified Chinese, Spanish, French, Portuguese, German, Japanese, Russian, Modern Standard Arabic and Indonesian on November 16, 2026. Korean was added under the November 17 instruction; the current website and prepared native catalogs contain eleven languages. This is a product language selection rather than a ranking by speaker count. Hindi, Bengali and Urdu were excluded at the owner's request.
 
 English question packs remain the editorial source. Each `<code>.json` holds contextual translations of every prompt and canonical answer label, in the original answer order. Its `sourceHash` is SHA-256 of `JSON.stringify([prompt, canonicalAnswerLabels])`. An updated or missing source cannot silently use an old translation. Keep IDs, order and rarity tiers unchanged. Literal programming keywords, model codes, single-letter symbols and numeric answers remain literal where the prompt requires them.
 
@@ -20,7 +20,7 @@ Evaluate localized labels and aliases for the selected language first, then the 
 
 Arabic vowel marks and decorative elongation are ignored. Hamza and madda remain meaningful; a spelling that omits them is accepted only when it identifies one localized answer. This distinguishes Arabic epsilon and upsilon while allowing unambiguous everyday spellings.
 
-Each language has nine public paths, reciprocal `hreflang` links, its own canonical URL and localized metadata. The root paths are English, with `/zh/`, `/es/`, `/fr/`, `/pt/`, `/de/`, `/ja/`, `/ru/`, `/ar/` and `/id/` variants. Arabic uses RTL. A language change resumes the current game rather than starting another daily attempt or resetting the timer.
+Each language has nine public paths, reciprocal `hreflang` links, its own canonical URL and localized metadata. The root paths are English, with `/zh/`, `/es/`, `/fr/`, `/pt/`, `/de/`, `/ja/`, `/ko/`, `/ru/`, `/ar/` and `/id/` variants. Arabic uses RTL. A language change resumes the current game rather than starting another daily attempt or resetting the timer.
 
 The shared web and Capacitor game use this system. The separate WeChat Canvas interface does not yet expose this language selector. Native store availability still depends on building, testing and publishing a new binary; deploying the website does not update an installed offline bundle.
 
