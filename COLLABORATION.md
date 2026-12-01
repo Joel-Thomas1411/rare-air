@@ -2,6 +2,12 @@
 
 RARE Air is a free rare-answer trivia game at https://krillionunlimited.top/. Its backend uses Cloudflare Workers, D1 and SQLite Durable Objects. Source: [glovenone/rare-air](https://github.com/glovenone/rare-air). Read [PROGRESS.md](PROGRESS.md) for dated changes and [AGENTS.md](AGENTS.md) before working.
 
+## December 2 Git synchronization checkpoint
+
+The owner reaffirmed pull-before-work and commit/push-after-work. Main and today’s worktree were pulled before this checkpoint. Runtime source remains the verified December 1 release; today’s additional public assets are the [three actual build-12 Android screenshots](release/screenshots/android-current/README.md). This checkpoint records the current work without claiming the daily release workflow is finished.
+
+Fresh December 2 Play inspection confirms build 9 published to the closed Alpha track. Build 12 was uploaded and processing; its English description was saved as a draft, and the screenshot upload needs a fresh gallery/receipt check before continuing. Submission or approval of 12 is not confirmed. Apple public Lookup still reports 1.0.1; App Store Connect authentication and distribution export remain unresolved. Private dated evidence holds the recovery details. The December 1 sections below retain their original observation dates.
+
 ## Verified delivery on December 1, 2026
 
 | Channel | Actual state | Packaged language/content coverage |
