@@ -1,6 +1,18 @@
 # Daily iOS and Android releases
 
-Updated November 29, 2026, Asia/Shanghai.
+Updated December 1, 2026, Asia/Shanghai.
+
+## December 1 — Calmer sky and verified space question
+
+Website source `06d79605feca3fda07ee2836dc42b3da9d5466e5` is live as Cloudflare `2378ed03-61b4-4626-9a60-b796518e4347`. This completes the interrupted November 30 visual-preference rollout: free eleven-language Calmer sky, system preference priority and unchanged flight/input/timer. One NASA-list dwarf-planet prompt adds all five answers, numbered aliases and ten contextual translations. The bank is 605, with new daily eligibility December 2 UTC. Prior published packs, twenty earlier schedules and 150 chapter definitions are unchanged.
+
+Native source `61f562aa585de3a96fad0abc244a2e169a9a809d` produces 1.0.9/build-code 12. The direct APK is public, with fresh anonymous download/signature verification. APK SHA-256: `dc166e6805762da059b29ac15a74a435b8bf311d4a65de5c0c8d3dbe5342e583`; prepared AAB: `9d9bcfbe8f6bde121d0b006b6b5368644ae7d7dbcf8432bade8bbf59694e3bec`. Artifacts are in `artifacts/2026-12-01-build12/`. The verified development-signed iOS archive is also in the December 1 Organizer folder. Public 11 and earlier releases remain immutable. No iOS distribution export/upload or Google upload/submission occurred.
+
+Fresh final-12 acceptance passes four Android 16/API 36 cases, four iPhone 17 Pro/iOS 26.5 cases and one Korean 13-inch iPad Pro (M5)/iOS 26.5 case. Coverage includes home/icons, offline input/background/five-round report/share, online/background, motion preference/persistence, active input/clock preservation, Arabic RTL at logical 320px and Korean tablet rotation. Final screenshots were inspected; new Android/iPhone/Korean iPad feature captures are prepared in screenshots, not uploaded. Physical haptics/hardware passkeys and full native-speaker review remain pending.
+
+Bank/site/mobile builds, 76 tests, TypeScript and five real local D1/DO groups pass. Actual bundles contain 605 prompts, eleven catalogs and 100 HTML files including licenses, with matched runtime and website analytics/ads excluded. All 99 live pages, 22 download entries, public asset bytes and Apple HTTP 200 pass. No fresh GA4/GSC or console read was available: native happy profile selection worked, then identity/app binding timed out. Google's last actual November 29 state remains review 9 plus listing/privacy, managed publishing off, one tester and production disabled. Apple Lookup on December 1 remains 1.0.1. The last actual Xcode empty-account/export blocker awaits restoration. Keep the review queue and verify uploaded codes before later submission of 12. Existing automatic publishing authorization is retained.
+
+The first Android method filter silently ran only one valid case because two method names were stale. Returned counts were checked and the remaining two ran successfully. The Arabic picker initially matched a non-clickable/offscreen node; only the private helper was corrected, and the final case passed. Published product artifacts were unchanged. Exact evidence and cross-day recovery remain private in daily-operations/2026-12-01 and 2026-11-30.
 
 ## November 29 content delivery and separate store queues
 

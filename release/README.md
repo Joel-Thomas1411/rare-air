@@ -1,13 +1,21 @@
 # Mobile release preparation
 
-Current direct Android release is **1.0.7 (10)** with 604 offline prompts in eleven languages. Its signed APK is public and the matching AAB/iOS archive are locally validated. Google Play **1.0.6 (9)**, its listing and privacy changes remain in review as actually checked November29; managed publishing is off. Build10 is a separate later candidate. Actual production eligibility still requires twelve continuous fourteen-day testers and the opted-in count remains one. App Store Connect still returns authentication failure; the prior actual empty Xcode account list awaits owner restoration. Public Apple Lookup remains1.0.1. See [collaboration status](../COLLABORATION.md) and [release evidence](mobile-daily.md).
+Current direct Android release is **1.0.9 (12)** with 605 offline prompts in eleven languages and a free Calmer sky preference. The signed APK is public. The matching AAB and development-signed iOS archive are validated locally, with store submission pending console/account recovery. Google Play's last actual November 29 observation is review 1.0.6 (9); public Apple Lookup on December 1 remains 1.0.1. See [collaboration status](../COLLABORATION.md) and [release evidence](mobile-daily.md).
+
+## Current delivery — December 1, 2026
+
+The website and signed direct Android 1.0.9/code 12 deliver Calmer sky and 605 prompts in eleven languages. Native source: `61f562a`; website: `06d7960`, Cloudflare `2378ed03-61b4-4626-9a60-b796518e4347`. Package content/signatures, 76 tests, five local integration groups, four Android/four iPhone/one iPad native cases and all 99 live pages/22 download entries pass. See [current handoff](../COLLABORATION.md) for hashes and scope.
+
+The 1.0.9/build 12 iOS archive is imported into the December 1 Organizer folder. It is development-signed, with no distribution export or upload. Google's last actual November 29 review 9 is preserved; later AAB 12 is prepared, not uploaded. Current console/analytics access times out after native happy profile selection. Check actual queues and uploaded numbers after recovery. Older sections below are dated historical evidence.
+
+New actual feature captures: Android 1080 × 2400 at `screenshots/android-phone/05-calmer-sky.png`, iPhone 1206 × 2622 at `screenshots/ios-6.3/04-calmer-sky.png`, and Korean iPad landscape 2752 × 2064 at `screenshots/ipad-13/04-calmer-sky-ko.png`. These are prepared source assets, not store-upload receipts.
 
 ## Product configuration
 
 - Name `RARE Air: Daily Trivia`
 - Language English (U.S.)
 - Identifier `com.letuzhixing.rareair`
-- Current maintenance version 1.0.7, build/code 10
+- Current maintenance version 1.0.9, build/code 12
 - Minimum iOS 15.4, matching the game’s dialog, array and structured-clone APIs. [WebKit release notes](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/)
 - Games, Trivia and Word on Apple
 - Free to play

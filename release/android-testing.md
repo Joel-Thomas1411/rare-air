@@ -2,9 +2,9 @@
 
 ## Current status
 
-Updated November 16, 2026. The owner authorized recruiting real Android testers and publishing after successful testing. Recruitment is voluntary and unpaid.
+Updated December 1, 2026. Recruitment remains voluntary and unpaid. The signed direct APK is 1.0.9/code 12, with four actual API 36 acceptance cases passed. Direct installation does not count as Play enrollment.
 
-Google approved and published the version 1.0 (1) Alpha closed-test release on November 15, 2026. Play Console marks the closed-test publication task complete. The enrollment page displays RARE Air, its correct publisher and testing group, and the Become a tester button. The November 16 dashboard reports one opted-in tester. Actual volunteer installation, sustained use and feedback remain unverified.
+The last actual Play Console check is November 29: 1.0.6/code 9 plus listing/privacy in review, managed publishing off, one opted-in tester and production access disabled pending twelve continuous fourteen-day participants. Today's operational Chrome calls timed out, so no new approval, participant or sustained volunteer use is claimed. AAB 12 is prepared for a later queue; inspect current state before upload. Google first approved the closed track November 15.
 
 The closed-test track uses [RARE Air Android Testers](https://groups.google.com/g/rare-air-android-testers). Anyone may join with a Google Account. Only the owner can view the member list. The track now targets all countries and regions offered by Play Console to accommodate international volunteers. Its country targeting is independent of production.
 
@@ -40,7 +40,7 @@ An approval update was posted in that thread after the test release became avail
 
 The app's Play dashboard requires at least 12 testers continuously opted in for 14 days before applying for production access. Google then reviews the production-access application. Keep an accurate record of participation, actual feedback and fixes for that application. Confirm production access, release validation and the current review state before publishing.
 
-The public APK remains available from [GitHub Releases](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.7).
+The public APK remains available from [GitHub Releases](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.9).
 
 Official guidance is available in Google's [testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en) and [test setup instructions](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en).
 
@@ -61,3 +61,10 @@ The happycoin Play dashboard reports 1 opted-in closed-test participant. Its pro
 ## November 29 verification
 
 Actual happycoin Play dashboard still reports one opted-in tester and requires twelve continuous fourteen-day participants; the production application is disabled. Closed1.0.6/code9 plus matching listing/privacy remain under review with managed publishing off. The separate direct APK1.0.7/code10 is publicly verified; direct installs do not satisfy Play enrollment. The matching build10 AAB is prepared for the later queue, not uploaded over9. No comments or new tester feedback were present on recruitment issue2 at this check; no fabricated participation or completion is claimed.
+
+
+## December 1 direct release and dated Play state
+
+Direct APK1.0.9/code12 is public, signed with the existing key and freshly downloaded/verified. It includes Calmer sky and605offline prompts in eleven languages. Its four actual API36 native acceptance cases pass; this does not count as Play volunteer enrollment. The next AAB12 is ready separately. Preserve uploaded/in-review9; inspect current queues before uploading12.
+
+Native happy profile selection succeeded, but subsequent CUA calls timed out, so November29 remains the last actual Play observation: review1.0.6/code9+listing/privacy,managedpublishingOFF,one opted-in tester and disabled production application pending12continuous14days. Recruitment issue2 still has zero comments; no new matching review mail afterNovember29 was found. No volunteer completion, new approval or production availability is inferred.

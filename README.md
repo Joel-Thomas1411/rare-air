@@ -4,7 +4,7 @@ A free daily trivia game where unexpected answers lift a hot-air balloon through
 
 [Play RARE Air](https://krillionunlimited.top/)
 
-Current website: 604 prompts in eleven languages. [Android 1.0.7 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.7) is public; store review and iOS candidate status are tracked in the handoff below.
+Current website: 605 prompts in eleven languages, with a free Calmer sky motion preference. [Android 1.0.9 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.9) is public; store review and iOS candidate status are tracked in the handoff below.
 
 [Collaboration and handoff](COLLABORATION.md) · [Progress](PROGRESS.md) · [Mobile release state](release/mobile-daily.md)
 
@@ -54,6 +54,7 @@ The checked-in database ID identifies the live demo's resource. Cloudflare authe
 
 ## Game
 
+- In How to fly, choose Calmer sky for fewer animated effects. The free preference stays on this device, follows system reduced motion and leaves answers, scoring and the active timer unchanged.
 - Five prompts per daily game, 30 seconds for each; daily reset at midnight UTC (08:00 China time).
 - On the website, choose Pick a topic for free subject-focused practice across nine knowledge areas. Each flight contains five distinct questions, and Take another flight retains the chosen topic.
 - Flight routes contain 150 fixed chapters across nine subjects. World, Movies, Books and Games have 30 chapters each; five other routes have six. Later chapters reuse reviewed questions in distinct fixed combinations. Finish a chapter to unlock the next, retain your best score and earn stars at 1,000, 2,500 and 4,000 meters.
