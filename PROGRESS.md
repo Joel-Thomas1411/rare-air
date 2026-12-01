@@ -170,3 +170,8 @@ All three new messages are translated in ten additional languages. Bank/site/mob
 ## 2026-12-01T09:20+08:00 — December 1 verified content and Calmer sky release recovery
 
 Recovered the incomplete November 30 delivery without changing public Android build 11. Reviewed 20 current US/GB Google Trends signals and selected one bounded NASA-listed dwarf-planet question, with all five accepted objects, numbered-name aliases, ten contextual translations and December 2 UTC daily eligibility. The bank is 605; prior published packs, twenty daily schedules and progression source are unchanged. Bank/site/type/mobile build and all 76 tests plus five real local D1/DO integration groups pass. Updated increasing native candidate 1.0.9/code-build 12; packaging and device/store acceptance continue separately. Google submitted-9 metadata remains unchanged. No advertising or public subscription/reminder feature is enabled.
+
+
+## 2026-12-01T09:27+08:00 — Verified direct Android 1.0.9 and website rollout
+
+Published android-v1.0.9 from61f562aa585de3a96fad0abc244a2e169a9a809d, preserving earlier releases. Fresh anonymous APK download matches SHA-256dc166e6805762da059b29ac15a74a435b8bf311d4a65de5c0c8d3dbe5342e583 and the existing signing certificate. Final Android API36 acceptance passes four actual cases: home/icons/offline-five-round/share, online/background, active-input/timer/preference and ArabicRTL320px. The public screenshot is an actual final Android frame. Central website download URL now points to1.0.9; shared Calmer sky and605-prompt website deployment follows its full validation pipeline. No Google/Apple store approval is inferred from this independent direct delivery.
