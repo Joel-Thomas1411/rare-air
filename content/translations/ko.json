@@ -6543,6 +6543,18 @@
         "호지 추측",
         "양–밀스 존재성과 질량 간극"
       ]
+    },
+    "trend-20261201-nasa-five-dwarf-planets": {
+      "sourceHash": "5396b28956e9b343b78e0f7961b9f4ad1ab89d18ee582e127d615609c76e95d6",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "2026년 12월 1일에 확인한 NASA 목록에 있는 공식 인정 왜소행성 다섯 개 중 하나를 답하세요.",
+      "answers": [
+        "명왕성",
+        "세레스",
+        "에리스",
+        "하우메아",
+        "마케마케"
+      ]
     }
   }
 }

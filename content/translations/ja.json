@@ -7144,6 +7144,18 @@
         "ホッジ予想",
         "ヤン–ミルズ方程式と質量ギャップ問題"
       ]
+    },
+    "trend-20261201-nasa-five-dwarf-planets": {
+      "sourceHash": "5396b28956e9b343b78e0f7961b9f4ad1ab89d18ee582e127d615609c76e95d6",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "2026年12月1日に確認したNASAの一覧にある、正式に認められた5つの準惑星のうち1つを答えてください。",
+      "answers": [
+        "冥王星",
+        "ケレス",
+        "エリス",
+        "ハウメア",
+        "マケマケ"
+      ]
     }
   }
 }

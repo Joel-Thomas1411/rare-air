@@ -6684,6 +6684,18 @@
         "Conjectura de Hodge",
         "Existência de Yang–Mills e intervalo de massa"
       ]
+    },
+    "trend-20261201-nasa-five-dwarf-planets": {
+      "sourceHash": "5396b28956e9b343b78e0f7961b9f4ad1ab89d18ee582e127d615609c76e95d6",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "Cite um dos cinco planetas anões oficialmente reconhecidos listados pela NASA, conforme a consulta de 1 de dezembro de 2026.",
+      "answers": [
+        "Plutão",
+        "Ceres",
+        "Éris",
+        "Haumea",
+        "Makemake"
+      ]
     }
   }
 }

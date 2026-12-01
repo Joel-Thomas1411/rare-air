@@ -6543,6 +6543,18 @@
         "Conjecture de Hodge",
         "Existence de Yang–Mills et écart de masse"
       ]
+    },
+    "trend-20261201-nasa-five-dwarf-planets": {
+      "sourceHash": "5396b28956e9b343b78e0f7961b9f4ad1ab89d18ee582e127d615609c76e95d6",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "Citez l’une des cinq planètes naines officiellement reconnues figurant dans la liste de la NASA, consultée le 1er décembre 2026.",
+      "answers": [
+        "Pluton",
+        "Cérès",
+        "Éris",
+        "Hauméa",
+        "Makémaké"
+      ]
     }
   }
 }

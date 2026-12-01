@@ -7144,6 +7144,18 @@
         "Dugaan Hodge",
         "Eksistensi Yang–Mills dan celah massa"
       ]
+    },
+    "trend-20261201-nasa-five-dwarf-planets": {
+      "sourceHash": "5396b28956e9b343b78e0f7961b9f4ad1ab89d18ee582e127d615609c76e95d6",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "Sebutkan salah satu dari lima planet katai yang diakui secara resmi dalam daftar NASA, berdasarkan pemeriksaan pada 1 Desember 2026.",
+      "answers": [
+        "Pluto",
+        "Ceres",
+        "Eris",
+        "Haumea",
+        "Makemake"
+      ]
     }
   }
 }

@@ -39,6 +39,11 @@ export const batches = [
     "batch": "2026-11-29-daily",
     "releasedOn": "2026-11-30",
     "count": 1
+  },
+  {
+    "batch": "2026-12-01-daily",
+    "releasedOn": "2026-12-02",
+    "count": 1
   }
 ];
 export const bank = [
@@ -26121,5 +26126,60 @@ export const bank = [
     ],
     "releasedOn": "2026-11-30",
     "batch": "2026-11-29-daily"
+  },
+  {
+    "id": "trend-20261201-nasa-five-dwarf-planets",
+    "category": "SPACE",
+    "prompt": "Name one of the five officially recognized dwarf planets listed by NASA, as checked on December 1, 2026.",
+    "explanation": "This question uses the five-object list on NASA Science’s Dwarf Planets page as checked on December 1, 2026: Pluto, Ceres, Eris, Haumea and Makemake. It does not include candidate dwarf planets or a hypothetical Planet Nine. Common names and numbered designations with names are accepted. Rarity tiers are editorial familiarity judgments, not measured player frequencies.",
+    "sources": [
+      "https://science.nasa.gov/dwarf-planets/",
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "answers": [
+      {
+        "label": "Pluto",
+        "aliases": [
+          "134340 Pluto",
+          "(134340) Pluto"
+        ],
+        "tier": 1
+      },
+      {
+        "label": "Ceres",
+        "aliases": [
+          "1 Ceres",
+          "(1) Ceres"
+        ],
+        "tier": 2
+      },
+      {
+        "label": "Eris",
+        "aliases": [
+          "136199 Eris",
+          "(136199) Eris"
+        ],
+        "tier": 3
+      },
+      {
+        "label": "Haumea",
+        "aliases": [
+          "136108 Haumea",
+          "(136108) Haumea"
+        ],
+        "tier": 4
+      },
+      {
+        "label": "Makemake",
+        "aliases": [
+          "136472 Makemake",
+          "(136472) Makemake",
+          "Make Make"
+        ],
+        "tier": 4
+      }
+    ],
+    "releasedOn": "2026-12-02",
+    "batch": "2026-12-01-daily"
   }
 ];

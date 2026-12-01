@@ -6543,6 +6543,18 @@
         "Conjetura de Hodge",
         "Existencia de Yang–Mills y salto de masa"
       ]
+    },
+    "trend-20261201-nasa-five-dwarf-planets": {
+      "sourceHash": "5396b28956e9b343b78e0f7961b9f4ad1ab89d18ee582e127d615609c76e95d6",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "Nombra uno de los cinco planetas enanos oficialmente reconocidos que enumera la NASA, según la consulta del 1 de diciembre de 2026.",
+      "answers": [
+        "Plutón",
+        "Ceres",
+        "Eris",
+        "Haumea",
+        "Makemake"
+      ]
     }
   }
 }

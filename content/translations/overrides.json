@@ -617,6 +617,16 @@
             "质量间隙问题"
           ]
         }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Eris": [
+            "鬩神星"
+          ],
+          "Makemake": [
+            "鳥神星"
+          ]
+        }
       }
     },
     "es": {
@@ -819,6 +829,13 @@
           "Yang–Mills existence and mass gap": [
             "Salto de masa de Yang Mills",
             "Brecha de masa de Yang Mills"
+          ]
+        }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Pluto": [
+            "Pluton"
           ]
         }
       }
@@ -1044,6 +1061,16 @@
             "Lacuna de massa de Yang Mills"
           ]
         }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Pluto": [
+            "Plutao"
+          ],
+          "Eris": [
+            "Eris"
+          ]
+        }
       }
     },
     "fr": {
@@ -1214,6 +1241,19 @@
           ],
           "Yang–Mills existence and mass gap": [
             "Yang Mills et gap de masse"
+          ]
+        }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Ceres": [
+            "Ceres"
+          ],
+          "Haumea": [
+            "Haumea"
+          ],
+          "Makemake": [
+            "Makemake"
           ]
         }
       }
@@ -1680,6 +1720,13 @@
             "質量ギャップ問題"
           ]
         }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Ceres": [
+            "セレス"
+          ]
+        }
       }
     },
     "ru": {
@@ -1889,6 +1936,13 @@
           "Yang–Mills existence and mass gap": [
             "Теория Янга Миллса",
             "Массовый зазор"
+          ]
+        }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Eris": [
+            "Эрис"
           ]
         }
       }
@@ -2259,6 +2313,24 @@
             "فجوة الكتلة"
           ]
         }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Ceres": [
+            "سيريس"
+          ],
+          "Eris": [
+            "إريس",
+            "ايريس"
+          ],
+          "Haumea": [
+            "هاوميا"
+          ],
+          "Makemake": [
+            "ماكي ماكي",
+            "ماكيماكي"
+          ]
+        }
       }
     },
     "id": {
@@ -2515,6 +2587,16 @@
           "Yang–Mills existence and mass gap": [
             "양 밀스 질량 간극",
             "질량 간극 문제"
+          ]
+        }
+      },
+      "trend-20261201-nasa-five-dwarf-planets": {
+        "aliases": {
+          "Pluto": [
+            "플루토"
+          ],
+          "Ceres": [
+            "케레스"
           ]
         }
       }
