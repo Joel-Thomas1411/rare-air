@@ -1,14 +1,14 @@
 # Mobile release preparation
 
-Current direct Android release is **1.0.9 (12)** with 605 offline prompts in eleven languages and a free Calmer sky preference. The signed APK is public. The matching AAB and development-signed iOS archive are validated locally, with store submission pending console/account recovery. Google Play's last actual November 29 observation is review 1.0.6 (9); public Apple Lookup on December 1 remains 1.0.1. See [collaboration status](../COLLABORATION.md) and [release evidence](mobile-daily.md).
+Current direct Android release is **1.0.9 (12)** with605 offline prompts in eleven languages and free Calmer sky. The signed APK is public. Google 12 and its English description/six phone screenshots entered closed Alpha review December 3; explicit review state verified after prechecks, managed publishing off. Apple public 1.0.1 remains available; prepared iOS 12 is not exported/uploaded. See [current handoff](../COLLABORATION.md) and [release evidence](mobile-daily.md).
 
-## Current delivery — December 1, 2026
+## Current delivery — December 3, 2026
 
-The website and signed direct Android 1.0.9/code 12 deliver Calmer sky and 605 prompts in eleven languages. Native source: `61f562a`; website: `06d7960`, Cloudflare `2378ed03-61b4-4626-9a60-b796518e4347`. Package content/signatures, 76 tests, five local integration groups, four Android/four iPhone/one iPad native cases and all 99 live pages/22 download entries pass. See [current handoff](../COLLABORATION.md) for hashes and scope.
+Website source `06d7960`, Cloudflare `2378ed03-61b4-4626-9a60-b796518e4347`, and direct Android 12/native source `61f562a` remain deployed. Fresh bank/site/mobile builds, TypeScript, 76 tests,five local integration groups and all 99public pages/22download entries pass. Immutable12hashes/runtime/signatures match. Reuse actual December 1 Android 4/iPhone 4/iPad 1 acceptance; no new native device run or binary today. Earlier Google 9 publishedDecember 1;12 is inreview, not production. Production still requires12 real continuous 14-day participants.
 
-The 1.0.9/build 12 iOS archive is imported into the December 1 Organizer folder. It is development-signed, with no distribution export or upload. Google's last actual November 29 review 9 is preserved; later AAB 12 is prepared, not uploaded. Current console/analytics access times out after native happy profile selection. Check actual queues and uploaded numbers after recovery. Older sections below are dated historical evidence.
+The development-signed iOS 1.0.9/build12 archive is in theDecember 1 Organizer folder. Fresh ASC still requires sign-in, and the earlier actual Xcode account/export dependency remains. No repeat export/login attempt without recovery. Apple Lookup and directpublicHTTP 200 were freshly verifiedDecember 3. Keep public 1.0.1 separate from prepared 12.
 
-New actual feature captures: Android 1080 × 2400 at `screenshots/android-phone/05-calmer-sky.png`, iPhone 1206 × 2622 at `screenshots/ios-6.3/04-calmer-sky.png`, and Korean iPad landscape 2752 × 2064 at `screenshots/ipad-13/04-calmer-sky-ko.png`. These are prepared source assets, not store-upload receipts.
+[Current Android captures](screenshots/android-current/README.md) show actual final12 home/icons/Calmer sky and are included in the submitted Play gallery with three older question/report/flight images. Actual iPhone 1206×2622 and Korean iPad 2752×2064 feature captures remain prepared, not uploaded to Apple. Exact submitted 12 text and preserved 9 text are in [submission records](store-submissions/android-1.0.9-12.json). Older sections below remain dated historical evidence.
 
 ## Product configuration
 

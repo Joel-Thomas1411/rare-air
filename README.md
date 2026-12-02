@@ -4,7 +4,7 @@ A free daily trivia game where unexpected answers lift a hot-air balloon through
 
 [Play RARE Air](https://krillionunlimited.top/)
 
-Current website: 605 prompts in eleven languages, with a free Calmer sky motion preference. [Android 1.0.9 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.9) is public; store review and iOS candidate status are tracked in the handoff below.
+Current website: 605 prompts in eleven languages, with a free Calmer sky motion preference. [Android 1.0.9 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.9) is public. Google Play 1.0.9/code 12 was submitted to closed Alpha review on December 3; the iOS build-12 candidate remains prepared. Actual channel status is tracked in the handoff below.
 
 [Collaboration and handoff](COLLABORATION.md) · [Progress](PROGRESS.md) · [Mobile release state](release/mobile-daily.md)
 

@@ -1,6 +1,14 @@
 # Daily iOS and Android releases
 
-Updated December 1, 2026, Asia/Shanghai.
+Updated December 3, 2026, Asia/Shanghai.
+
+## December 3 — accepted Android candidate submitted
+
+Recovered already-uploaded immutable 1.0.9/code 12 from Play's content library, attached it to the existing release draft and restored its exact notes. Min SDK 24/target 36 and unchanged supported-device counts verified. The only warning is an optional absent deobfuscation map with minification disabled. Submitted 12, the 605-prompt Calmer sky English description and six real phone screenshots. Three new captures retain truthful generated-artwork labels; old home image replaced. Explicit current review message verified after automated prechecks completed; managed publishing remains off. Earlier 1.0.6/code 9 published December 1. No 12 approval or production claim; one real tester, twelve continuous fourteen-day requirement and disabled production application remain.
+
+Exact current submission and preserved 9 history are in [store metadata](store-metadata.en-US.json) and [submission snapshots](store-submissions/android-1.0.9-12.json). Direct APK 12/web remain unchanged. Apple Lookup/product HTTP 200 still report public 1.0.1; fresh ASC requires sign-in. Prepared iOS 12 remains development-signed, not distribution-exported/uploaded. No repeated Xcode attempt without owner recovery.
+
+Fresh bank/site/mobile-sync/type/76 tests/five local D1/DO groups pass. APK/AAB hashes, existing APK certificate, strict AAB verification and iOS development archive pass; six runtime assets match today's mobile build. Reuse actual final December 1 Android 4/iPhone 4/iPad 1 acceptance; no fresh device run or new binary today. All 605 prompts/eleven catalogs remain packaged, website analytics/ads excluded. Public 99 pages/22 download entries/assets pass. Native Mac locked during reports, but the verified happy extension 2 allowed normal browser work to continue without a security change. Prior dated sections below are historical.
 
 ## December 1 — Calmer sky and verified space question
 

@@ -2,9 +2,9 @@
 
 ## Current status
 
-Updated December 1, 2026. Recruitment remains voluntary and unpaid. The signed direct APK is 1.0.9/code 12, with four actual API 36 acceptance cases passed. Direct installation does not count as Play enrollment.
+Updated December 3, 2026. Recruitment remains voluntary and unpaid. Direct APK 1.0.9/code 12 is public, with actual December 1 four-case API 36 acceptance. Direct installation does not count as Play enrollment.
 
-The last actual Play Console check is November 29: 1.0.6/code 9 plus listing/privacy in review, managed publishing off, one opted-in tester and production access disabled pending twelve continuous fourteen-day participants. Today's operational Chrome calls timed out, so no new approval, participant or sustained volunteer use is claimed. AAB 12 is prepared for a later queue; inspect current state before upload. Google first approved the closed track November 15.
+Fresh console verification: earlier 1.0.6/code 9 published December 1. The immutable 1.0.9/code 12 AAB,605-prompt Calmer sky description and six real phone screenshots were submitted December 3. Explicit in-review state follows completed automated prechecks; managed publishing off permits automatic release after approval to closed Alpha. One opted-in tester remains; production application is disabled pending twelve continuous fourteen-day participants. No 12 approval or new volunteer participation is claimed. Recruitment issue 2 is open with no comments at the current check; private feedback or sustaineduse is not inferred from that absence.
 
 The closed-test track uses [RARE Air Android Testers](https://groups.google.com/g/rare-air-android-testers). Anyone may join with a Google Account. Only the owner can view the member list. The track now targets all countries and regions offered by Play Console to accommodate international volunteers. Its country targeting is independent of production.
 
