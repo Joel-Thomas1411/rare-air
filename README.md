@@ -4,7 +4,7 @@ A free daily trivia game where unexpected answers lift a hot-air balloon through
 
 [Play RARE Air](https://krillionunlimited.top/)
 
-Current website: 605 prompts in eleven languages, with a free Calmer sky motion preference. [Android 1.0.9 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.9) is public. Google Play 1.0.9/code 12 was submitted to closed Alpha review on December 3; the iOS build-12 candidate remains prepared. Actual channel status is tracked in the handoff below.
+Current website: 605 prompts in eleven languages, with free Calmer sky and distinct non-color tier markers. [Android 1.0.10 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.10) is public. Google Play 1.0.9/code 12 is published to closed Alpha (verified December 4); Android/iOS build 13 has not been uploaded to the stores. Actual channel status is tracked in the handoff below.
 
 [Collaboration and handoff](COLLABORATION.md) · [Progress](PROGRESS.md) · [Mobile release state](release/mobile-daily.md)
 
@@ -53,6 +53,8 @@ The SQLite Durable Object binding serializes matchmaking and works with Cloudfla
 The checked-in database ID identifies the live demo's resource. Cloudflare authentication is stored by Wrangler outside the repository. Local development uses a separate ignored database in `.wrangler/`.
 
 ## Game
+
+- Distinct dash, circle, triangle, diamond and star markers distinguish answer tiers without depending on color. Progress and history include localized accessible labels.
 
 - In How to fly, choose Calmer sky for fewer animated effects. The free preference stays on this device, follows system reduced motion and leaves answers, scoring and the active timer unchanged.
 - Five prompts per daily game, 30 seconds for each; daily reset at midnight UTC (08:00 China time).
