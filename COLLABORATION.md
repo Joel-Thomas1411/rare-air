@@ -4,6 +4,8 @@ RARE Air is a free rare-answer trivia game at https://krillionunlimited.top/. So
 
 ## Verified December 3, 2026
 
+December 4 Git checkpoint: the `automation/rare-100-2026-12-04` branch contains the next non-color-dependent flight progress candidate (HUD, reveal, route and history symbols), with native version 1.0.10/build 13 reserved. TypeScript, all 77 tests, the 605-question/eleven-language build and 99-page generation pass. This is a source checkpoint; final visual/native acceptance, website deployment and any build-13 store submission remain separate work. The published channel table below retains its dated December 3 observations. Pull before further edits, then commit/push and verify the remote SHA before reporting completion.
+
 | Channel | Actual state | Language/content coverage |
 | --- | --- | --- |
 | Website | Source `06d7960`, Cloudflare `2378ed03-61b4-4626-9a60-b796518e4347`; unchanged deployment, fresh public audit passes | Eleven languages, 605 prompts, 99 public pages |

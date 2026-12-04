@@ -25,6 +25,7 @@ const api = (path, body) => {
 };
 const $ = (id) => document.getElementById(id);
 const rarityNames = ["No lift", "Common", "Uncommon", "Rare", "Exceptional"];
+const raritySymbols = ["–", "●", "▲", "◆", "✦"];
 let game = null;
 let puzzle = null;
 let busy = false;
@@ -120,14 +121,21 @@ function updateFlight(celebrate = false) {
     ...Array.from({ length: 5 }, (_, index) => {
       const answer = displayView === "home" ? null : game?.answers[index];
       const segment = element("span");
+      const stage = t`STAGE ${index + 1} OF 5`;
+      segment.setAttribute("role", "img");
       if (answer) {
         segment.className = "complete";
         segment.dataset.tier = answer.tier;
-      } else if (
-        ["play", "launch"].includes(displayView) &&
-        index === game?.round
-      )
-        segment.className = "active";
+        segment.textContent = raritySymbols[answer.tier] || raritySymbols[0];
+        segment.setAttribute("aria-label", `${stage} · ${t`${t(rarityNames[answer.tier])}, ${answer.points} meters`}`);
+      } else {
+        segment.setAttribute("aria-label", `${stage} · ${t("Upcoming flight stage")}`);
+        if (["play", "launch"].includes(displayView) && index === game?.round) {
+          segment.className = "active";
+          segment.setAttribute("aria-current", "step");
+          segment.setAttribute("aria-label", stage);
+        }
+      }
       return segment;
     }),
   );
@@ -148,10 +156,14 @@ function show(view) {
   setError();
 }
 
-function flightMarker(tier) {
-  const marker = element("i", tier ? "↑" : "–", "flight-marker");
+function flightMarker(tier, decorative = false) {
+  const marker = literalElement("i", raritySymbols[tier] || raritySymbols[0], "flight-marker");
   marker.dataset.tier = tier;
-  marker.setAttribute("aria-hidden", "true");
+  if (decorative) marker.setAttribute("aria-hidden", "true");
+  else {
+    marker.setAttribute("role", "img");
+    marker.setAttribute("aria-label", t(rarityNames[tier] || rarityNames[0]));
+  }
   return marker;
 }
 
@@ -161,7 +173,7 @@ function renderTray(id) {
     const slot = element("div", undefined, "flight-stop");
     if (answer) {
       slot.append(
-        flightMarker(answer.tier),
+        flightMarker(answer.tier, true),
         element("small", "+" + answer.points + " m"),
       );
       slot.setAttribute(
@@ -555,7 +567,7 @@ function renderReveal(celebrate = true) {
   const answer = game.answers.at(-1);
   const tier = answer?.tier || 0;
   $("reveal").dataset.tier = tier;
-  $("rarity-medal").textContent = t(["–", "↑", "↑", "✧", "✦"][tier]);
+  $("rarity-medal").textContent = raritySymbols[tier] || raritySymbols[0];
   updateFlight(celebrate);
   if (celebrate) { playSound(tier); haptic(tier); }
   $("reveal-kicker").textContent = t(answer?.correct
