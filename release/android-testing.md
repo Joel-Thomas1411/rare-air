@@ -2,9 +2,9 @@
 
 ## Current status
 
-Updated December 3, 2026. Recruitment remains voluntary and unpaid. Direct APK 1.0.9/code 12 is public, with actual December 1 four-case API 36 acceptance. Direct installation does not count as Play enrollment.
+Updated December 5, 2026. Recruitment remains voluntary and unpaid. Direct APK1.0.10/code13 is public, with fresh final five-case AndroidAPI36 acceptance including non-color progress/history, Arabic320 and native sharing. Direct installation does not count as Play enrollment.
 
-Fresh console verification: earlier 1.0.6/code 9 published December 1. The immutable 1.0.9/code 12 AAB,605-prompt Calmer sky description and six real phone screenshots were submitted December 3. Explicit in-review state follows completed automated prechecks; managed publishing off permits automatic release after approval to closed Alpha. One opted-in tester remains; production application is disabled pending twelve continuous fourteen-day participants. No 12 approval or new volunteer participation is claimed. Recruitment issue 2 is open with no comments at the current check; private feedback or sustaineduse is not inferred from that absence.
+Last actual consoleDecember4 shows1.0.9/code12 published to closedAlpha,178regions,managedpublishingOFF (consoleDecember3 07:14, timezone unverified). One real opted-in tester and disabled production application still require12real continuous14day participants. No fresh console read/volunteer participation or production availability is claimed today; Mac locked/happycoin disconnected. Prepared13AAB is not uploaded. Fresh recruitmentissue2 is open/0comments; private feedback absence is not inferred. Existing exact12 submission/description/six screenshots remain preserved.
 
 The closed-test track uses [RARE Air Android Testers](https://groups.google.com/g/rare-air-android-testers). Anyone may join with a Google Account. Only the owner can view the member list. The track now targets all countries and regions offered by Play Console to accommodate international volunteers. Its country targeting is independent of production.
 

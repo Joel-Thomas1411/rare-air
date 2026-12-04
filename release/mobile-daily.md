@@ -1,6 +1,14 @@
 # Daily iOS and Android releases
 
-Updated December 3, 2026, Asia/Shanghai.
+Updated December 5, 2026, Asia/Shanghai.
+
+## December 5 — recovered non-color progress and accepted build 13
+
+Native source `a489f88fc2485db988122ba7b944ea1eed1437ff`, version1.0.10/build-code13, adds distinct tier shapes, localized stage/tier/points labels and a clearer active-stage outline across HUD/reveal/route/history. The signed direct APK is public asandroid-v1.0.10; anonymous download/signature SHA-256 `8c2797e9f85a0aee40d86321355ad24f2c0616a913f8ef0a4db418188252f877` matches. Prepared AAB SHA-256 `dbfcaa0a189d640b927a91b908aba1104ebf60aeaa820aba3eb664929ad88aaa` verifies strictly; not uploaded. Artifacts remain inartifacts/2026-12-04-build13. The development-signed iOS13 archive verifies and is copied intoDecember4 Organizer; no distribution export/upload/submission.
+
+Fresh final13 acceptance passesAndroid5/iPhone4/KoreaniPad1 onAndroid16/API36 andiOS26.5. Actual English/Arabic320/Korean landscape captures were reviewed. Initial private harness failures were resolved by the actual history title, polling the Android native chooser and enabling Calmer sky before iOS input to avoid XCTest animation-idle timeout; product binaries unchanged.77tests/type/eleven-language605bank/99pages and five real localD1/DO groups pass. Bundled30legacy+575expansion/605translated entries/eleven catalogs/100HTML and shared runtime bytes verify; website analytics/ads excluded. Hardware-only feedback/passkeys and full native-speaker review remain unverified.
+
+Website source `4c4ce0443907002aea2b0b98247b2dcb4bb4c351`, Cloudflare `fbcaee29-b7ed-4526-933e-213ebb9c2a31`, now serves symbols and the verifiedAPK13 link.99pages/22download entries/source assets/Apple200 pass. Google12 was directly observed publishedDecember4 (consoleDecember3 07:14, timezone unverified),178regions/managedOFF. Current store read is blocked by lockedMac/disconnectedhappycoin; no13upload/Googleproduction claim. Last actual one real tester and12continuous14day gate remain. ApplepublicLookupDecember5 still1.0.1, earlier ten catalogs. Inspect actual queues before submitting13 after recovery; current12 exact text and submission snapshot are preserved.
 
 ## December 3 — accepted Android candidate submitted
 
