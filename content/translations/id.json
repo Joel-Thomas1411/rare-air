@@ -7156,6 +7156,21 @@
         "Haumea",
         "Makemake"
       ]
+    },
+    "trend-20261206-concacaf-w-eight-teams": {
+      "sourceHash": "cbc55c9bae5877589a6a64e15ca5168a57d6344831612ae6c9e4661a1d8965ec",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "Sebutkan salah satu dari delapan tim nasional peserta Kejuaraan Wanita CONCACAF 2026.",
+      "answers": [
+        "Amerika Serikat",
+        "Kanada",
+        "Kosta Rika",
+        "El Salvador",
+        "Haiti",
+        "Jamaika",
+        "Meksiko",
+        "Panama"
+      ]
     }
   }
 }

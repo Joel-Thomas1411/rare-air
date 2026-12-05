@@ -6555,6 +6555,21 @@
         "Haumea",
         "Makemake"
       ]
+    },
+    "trend-20261206-concacaf-w-eight-teams": {
+      "sourceHash": "cbc55c9bae5877589a6a64e15ca5168a57d6344831612ae6c9e4661a1d8965ec",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "Di una de las ocho selecciones nacionales participantes en el Campeonato W de Concacaf de 2026.",
+      "answers": [
+        "Estados Unidos",
+        "Canadá",
+        "Costa Rica",
+        "El Salvador",
+        "Haití",
+        "Jamaica",
+        "México",
+        "Panamá"
+      ]
     }
   }
 }

@@ -6555,6 +6555,21 @@
         "하우메아",
         "마케마케"
       ]
+    },
+    "trend-20261206-concacaf-w-eight-teams": {
+      "sourceHash": "cbc55c9bae5877589a6a64e15ca5168a57d6344831612ae6c9e4661a1d8965ec",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "2026년 CONCACAF 여자 챔피언십 본선에 참가한 8개 국가대표팀 중 하나를 답하세요.",
+      "answers": [
+        "미국",
+        "캐나다",
+        "코스타리카",
+        "엘살바도르",
+        "아이티",
+        "자메이카",
+        "멕시코",
+        "파나마"
+      ]
     }
   }
 }

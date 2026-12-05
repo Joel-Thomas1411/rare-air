@@ -627,6 +627,13 @@
             "鳥神星"
           ]
         }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "美利坚合众国"
+          ]
+        }
       }
     },
     "es": {
@@ -836,6 +843,15 @@
         "aliases": {
           "Pluto": [
             "Pluton"
+          ]
+        }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "EEUU",
+            "EE. UU.",
+            "Estados Unidos de América"
           ]
         }
       }
@@ -1071,6 +1087,13 @@
             "Eris"
           ]
         }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "EUA"
+          ]
+        }
       }
     },
     "fr": {
@@ -1254,6 +1277,16 @@
           ],
           "Makemake": [
             "Makemake"
+          ]
+        }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "États-Unis d’Amérique"
+          ],
+          "El Salvador": [
+            "El Salvador"
           ]
         }
       }
@@ -1461,6 +1494,13 @@
           "Yang–Mills existence and mass gap": [
             "Yang Mills Massenlücke",
             "Massenlücke"
+          ]
+        }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "Vereinigte Staaten von Amerika"
           ]
         }
       }
@@ -1727,6 +1767,14 @@
             "セレス"
           ]
         }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "アメリカ",
+            "米国"
+          ]
+        }
       }
     },
     "ru": {
@@ -1943,6 +1991,14 @@
         "aliases": {
           "Eris": [
             "Эрис"
+          ]
+        }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "Соединённые Штаты",
+            "Соединенные Штаты Америки"
           ]
         }
       }
@@ -2331,6 +2387,14 @@
             "ماكيماكي"
           ]
         }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "أمريكا",
+            "الولايات المتحدة الأمريكية"
+          ]
+        }
       }
     },
     "id": {
@@ -2510,6 +2574,13 @@
             "Yang Mills dan celah massa"
           ]
         }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "AS"
+          ]
+        }
       }
     },
     "ko": {
@@ -2597,6 +2668,13 @@
           ],
           "Ceres": [
             "케레스"
+          ]
+        }
+      },
+      "trend-20261206-concacaf-w-eight-teams": {
+        "aliases": {
+          "United States": [
+            "미합중국"
           ]
         }
       }
@@ -2882,7 +2960,8 @@
       "On this website, choose your language from the header. Questions and answer review are available in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic and Indonesian. You can answer in your selected language or English. Changing language keeps the same flight and its running clock. Literal code keywords remain unchanged.": "이 웹사이트의 헤더에서 언어를 선택하세요. 질문과 답변 검토는 영어, 중국어, 스페인어, 프랑스어, 포르투갈어, 독일어, 일본어, 한국어, 러시아어, 아랍어, 인도네시아어로 제공됩니다. 선택한 언어 또는 영어로 답변할 수 있습니다. 언어를 변경해도 동일한 비행과 운행 시계가 유지됩니다. 리터럴 코드 키워드는 변경되지 않습니다.",
       "Calmer sky": "차분한 하늘",
       "Your device's reduced-motion setting is active.": "기기의 동작 줄이기 설정이 켜져 있습니다.",
-      "Fewer animated effects. Your flight and timer stay the same.": "애니메이션 효과를 줄입니다. 비행과 타이머는 그대로 유지됩니다."
+      "Fewer animated effects. Your flight and timer stay the same.": "애니메이션 효과를 줄입니다. 비행과 타이머는 그대로 유지됩니다.",
+      "STAGE {0} OF 5": "총 5단계 중 {0}단계"
     }
   },
   "zh": {

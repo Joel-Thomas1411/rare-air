@@ -1,0 +1,109 @@
+{
+  "batch": "2026-12-06-daily",
+  "releasedOn": "2026-12-06",
+  "questions": [
+    {
+      "id": "trend-20261206-concacaf-w-eight-teams",
+      "category": "SPORTS",
+      "prompt": "Name one of the eight national teams in the field for the 2026 Concacaf W Championship.",
+      "explanation": "Use the eight women's national teams explicitly listed in Concacaf's official 2026 championship schedule announcement. Country names and common FIFA country codes are accepted. This asks about the tournament field, not the final winner. Rarity tiers are editorial familiarity judgments, not measured player frequencies.",
+      "sources": [
+        "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-schedule-confirmed-tickets-now-on-sale"
+      ],
+      "answers": [
+        {
+          "label": "United States",
+          "aliases": [
+            "USA",
+            "US",
+            "USWNT",
+            "United States of America",
+            "United States women",
+            "United States women's national team",
+            "United States women's national football team",
+            "United States women's national soccer team"
+          ],
+          "tier": 1
+        },
+        {
+          "label": "Canada",
+          "aliases": [
+            "CAN",
+            "CanWNT",
+            "Canada women",
+            "Canada women's national team",
+            "Canada women's national football team",
+            "Canada women's national soccer team"
+          ],
+          "tier": 1
+        },
+        {
+          "label": "Costa Rica",
+          "aliases": [
+            "CRC",
+            "Costa Rica women",
+            "Costa Rica women's national team",
+            "Costa Rica women's national football team",
+            "Costa Rica women's national soccer team"
+          ],
+          "tier": 3
+        },
+        {
+          "label": "El Salvador",
+          "aliases": [
+            "SLV",
+            "El Salvador women",
+            "El Salvador women's national team",
+            "El Salvador women's national football team",
+            "El Salvador women's national soccer team"
+          ],
+          "tier": 4
+        },
+        {
+          "label": "Haiti",
+          "aliases": [
+            "HAI",
+            "Haiti women",
+            "Haiti women's national team",
+            "Haiti women's national football team",
+            "Haiti women's national soccer team"
+          ],
+          "tier": 3
+        },
+        {
+          "label": "Jamaica",
+          "aliases": [
+            "JAM",
+            "Jamaica women",
+            "Jamaica women's national team",
+            "Jamaica women's national football team",
+            "Jamaica women's national soccer team"
+          ],
+          "tier": 2
+        },
+        {
+          "label": "Mexico",
+          "aliases": [
+            "MEX",
+            "Mexico women",
+            "Mexico women's national team",
+            "Mexico women's national football team",
+            "Mexico women's national soccer team"
+          ],
+          "tier": 2
+        },
+        {
+          "label": "Panama",
+          "aliases": [
+            "PAN",
+            "Panama women",
+            "Panama women's national team",
+            "Panama women's national football team",
+            "Panama women's national soccer team"
+          ],
+          "tier": 4
+        }
+      ]
+    }
+  ]
+}

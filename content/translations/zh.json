@@ -6555,6 +6555,21 @@
         "妊神星",
         "鸟神星"
       ]
+    },
+    "trend-20261206-concacaf-w-eight-teams": {
+      "sourceHash": "cbc55c9bae5877589a6a64e15ca5168a57d6344831612ae6c9e4661a1d8965ec",
+      "translationMethod": "keyed-answer-map-v2",
+      "prompt": "说出参加2026年中北美及加勒比女子足球锦标赛的八支国家队中的一支。",
+      "answers": [
+        "美国",
+        "加拿大",
+        "哥斯达黎加",
+        "萨尔瓦多",
+        "海地",
+        "牙买加",
+        "墨西哥",
+        "巴拿马"
+      ]
     }
   }
 }
