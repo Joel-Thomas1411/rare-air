@@ -1,8 +1,8 @@
 # Mobile release preparation
 
-Current direct Android release is **1.0.10 (13)** with605 offline prompts in eleven languages, free Calmer sky and non-color tier markers. The signed public APK/hash/signature and actual Android5/iPhone4/iPad1 acceptance verify. Google12 is separately published to closed Alpha (direct December4 observation), while13 AAB/iOS archive are prepared, not uploaded. Applepublic1.0.1 remains available. See [current handoff](../COLLABORATION.md) and [release evidence](mobile-daily.md).
+Current direct Android release is **1.0.11 (14)** with606 offline prompts in eleven languages, corrected Korean stage labels, free Calmer sky and non-color tier markers. Accepted final December6 Android5/iPhone4/iPad1 is verified with real screenshots reviewedDecember7. APK/AAB signatures, anonymous APK hash and matched native runtime verify. Google13 is published to closedAlpha;14 and the606 English listing are submitted with automatic prechecks pending. Apple public remains1.0.1; iOS14 uploaded successfully, awaiting browser login for processing verification, build association and review submission. See [handoff](../COLLABORATION.md) and [daily evidence](mobile-daily.md).
 
-Website source4c4ce04/Cloudflarefbcaee29-b7ed-4526-933e-213ebb9c2a31 passes the99-page/22-download-entry audit. Final13 artifacts are inartifacts/2026-12-04-build13; iOS development archive also inDecember4 Organizer. Current Mac locked/happycoin disconnected prevents fresh store work. Preserve immutable12 submission text and inspect queues before13 upload; automatic release authorization remains.
+Website sourceb187979/Cloudflare027b947e-9743-4869-b88e-bb30f2984beb serves606prompts/99pages with22 verified downloadentries. Final14 artifacts are inartifacts/2026-12-06-build14. Xcode cloud signing works; its old empty-account blocker is superseded. BrowserASC authentication is separate. Preserve all immutable uploaded codes and exact submitted text. NewApple versions still require automatic release after approval; Googlemanagedpublishing remainsOFF.
 
 ## Historical delivery — December 3, 2026
 
@@ -17,7 +17,7 @@ The development-signed iOS 1.0.9/build12 archive is in theDecember 1 Organizer f
 - Name `RARE Air: Daily Trivia`
 - Language English (U.S.)
 - Identifier `com.letuzhixing.rareair`
-- Current maintenance version 1.0.10, build/code 13
+- Current maintenance version 1.0.11, build/code 14
 - Minimum iOS 15.4, matching the game’s dialog, array and structured-clone APIs. [WebKit release notes](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/)
 - Games, Trivia and Word on Apple
 - Free to play

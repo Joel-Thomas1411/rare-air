@@ -1,6 +1,19 @@
 # Daily iOS and Android releases
 
-Updated December 5, 2026, Asia/Shanghai.
+Updated December 7, 2026, Asia/Shanghai.
+
+
+## December 7 — recovered content14 and native store uploads
+
+Native source `06313274241a50faedd3e854d55100e47c032610`, version1.0.11/build-code14, contains606 offline prompts/eleven catalogs, the verified eight-team Concacaf field question and corrected Korean stage labels. Recovered final December6 Android5/iPhone4/Korean iPad1 acceptance; actual final captures inspected today. Fresh mobile build matches all six runtime assets, strictAPK/AAB/distributionIPA signatures and actual package content verify. No date-only rebuild or same-code replacement. DirectAPK14 is public and anonymous download/certificate/hash match. Website sourceb187979 deployed asCloudflare027b947e-9743-4869-b88e-bb30f2984beb; live606/latestDec6/99pages/22downloadentries/assets/Apple200 pass.
+
+APK SHA-256 `d024a17bb6b722e5c226672b99e48c239546d1cabf6dea0ede06d959ef3687e1`; AAB `f47b4578c8788f432928245829043b4cf00beb62598523e04e7894835a569750`. Native artifacts remain inartifacts/2026-12-06-build14. Archive/simulator/Android and distribution-export runtime assets match,11catalogs/100HTML/website analytics and ads excluded. Physical haptics/hardware passkeys/full native-speaker review remain pending. Fresh77tests/type/bank/site/five local D1/DO groups pass. Korean320px live practice acceptedPolar bear for100 and displayed fully Korean stage labels with no overflow.
+
+Fresh Play13 is published to closedAlpha (consoleDec6 07:28,timezoneunverified),178regions,managedOFF.14 uploaded, draft/name/notes/100%rollout saved, no supported-device losses, optional deobfuscation warning only. Updated606 full English description and retained six actual screenshots with existing generated-art labels. Submitted two changes; automatic prechecks are pending before review. This is not approval or production. Fresh1tester/12continuous14day requirement and disabled production application remain. Exact13 and14 text is preserved in store-submissions.
+
+Xcode cloud signing recovered without entering credentials. Distribution export14 verifies get-task-allow=false and correct team/version/11languages; certificate/profile expiry2027-08-02. IPA export SHA-256 `6c8e1d1246c8f3254a3e124fe1641adba4a2d0c93fc3c64268706e71ba1677d0`. Organizer independently signed and uploaded that same archive successfully, with a futureApril2027 iOS27/Xcode27 SDK requirement warning. Manage version/build number was unchecked in both workflows. BrowserASC still needs sign-in, so processing/build association/review/automatic-release setting are unverified. PublicApple remains1.0.1. Resume that browser dependency; do not reupload14 or request anotherXcode login from old emptyAccounts evidence.
+
+FreshGA4/GSC/competitor research, zero new daily questions and private membership-design updates are recorded in ignored December7 evidence. All current free features remain free; adsOFF. Prior sections below are historical observations.
 
 ## December 5 — recovered non-color progress and accepted build 13
 

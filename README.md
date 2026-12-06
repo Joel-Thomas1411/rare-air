@@ -4,7 +4,7 @@ A free daily trivia game where unexpected answers lift a hot-air balloon through
 
 [Play RARE Air](https://krillionunlimited.top/)
 
-Current website: 605 prompts in eleven languages, with free Calmer sky and distinct non-color tier markers. [Android 1.0.10 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.10) is public. Google Play 1.0.9/code 12 is published to closed Alpha (verified December 4); Android/iOS build 13 has not been uploaded to the stores. Actual channel status is tracked in the handoff below.
+Current website: 606 prompts in eleven languages, with distinct answer-tier symbols, free Calmer sky and corrected Korean stage labels. [Android 1.0.11 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.11) is public. Google Play 1.0.10/code 13 is published to closed Alpha; 14 and its updated listing are submitted with automated prechecks pending. iOS 14 uploaded successfully; App Store Connect browser sign-in is needed before review submission. Actual channel status is tracked below.
 
 [Collaboration and handoff](COLLABORATION.md) · [Progress](PROGRESS.md) · [Mobile release state](release/mobile-daily.md)
 
@@ -34,7 +34,7 @@ node test/api.integration.mjs
 node test/relay.integration.mjs
 node test/progression.integration.mjs
 node test/social.integration.mjs
-node test/rewards.integration.mjs
+TEST_URL=http://127.0.0.1:8787 node test/rewards.integration.mjs
 ```
 
 The integration test creates local game records. Run against the local URL, not production. Test rules cover every alias, normalized spelling, scoring tiers, deterministic dates and absence of public answer keys.

@@ -1,0 +1,31 @@
+{
+  "version": "1.0.10",
+  "build": 13,
+  "bankSize": 605,
+  "sourceCommit": "a489f88fc2485db988122ba7b944ea1eed1437ff",
+  "submittedOn": "2026-12-06",
+  "track": "Closed Alpha",
+  "state": "Published to closed Alpha; directly verified December7",
+  "managedPublishing": false,
+  "aabSha256": "dbfcaa0a189d640b927a91b908aba1104ebf60aeaa820aba3eb664929ad88aaa",
+  "phoneScreenshots": [
+    "02-question.jpg",
+    "04-report.jpg",
+    "03-updraft.jpg",
+    "02-icons.png",
+    "03-calmer-sky.png",
+    "01-home.png"
+  ],
+  "generatedArtworkLabels": "Existing icon/feature/three older captures retained; three new captures labeled because game artwork includes generated assets.",
+  "publicationObservation": {
+    "observedOn": "2026-12-07",
+    "consoleDateTime": "2026-12-06 07:28",
+    "timezone": "Console UI timezone not independently verified",
+    "regions": 178,
+    "managedPublishing": false
+  },
+  "name": "RARE Air: Daily Trivia",
+  "shortDescription": "Daily trivia. Rare answers lift your balloon. Play online or practice offline.",
+  "googleDescription": "Take your knowledge above the clouds.\n\nRARE Air is a free, open-answer trivia game. Each flight gives you five questions and 30 seconds per question. Type a correct answer to lift your hot-air balloon. Less obvious answers earn a bigger lift, using fixed editorial rarity tiers rather than live player statistics.\n\nDAILY FLIGHTS AND PRACTICE\nEveryone gets the same five daily prompts. A new challenge opens at midnight UTC. Practice freely across nine knowledge topics or revisit earlier daily flights. Offline practice includes 605 prompts, with local history on your device.\n\nEXPLORE 150 FREE CHAPTERS\nFollow nine flight routes with chapter progress, best scores and stars. World, Movies, Books and Games have 30 chapters each; the other five routes have six each. Later chapters reuse reviewed questions in distinct fixed combinations. Each route has an illustrated sky.\n\nYOUR SKY, YOUR STYLE\nChoose three free pilot icons or redeem earned Sky points for six more. Points come from eligible daily flights and chapter progress, with replays rewarding only score improvements. A free flight passport keeps redeemed icons across devices. Earn cosmetic trails and eight companions through daily streak milestones. No purchases are required.\n\nPLAY WITH FRIENDS\nInvite friends to private Sky Relay tables or choose public rooms, quick matching and passport-only rated flights. Tables support two, three, six or ten seats. Rare answers charge extra hearts. Public matches start when full; there are no simulated opponents. Choose a smaller table or invite friends when queues are quiet.\n\nAN OPTIONAL FREE FLIGHT PASSPORT\nCreate a passport with a chosen pilot name, then save its private recovery code. No email address or password is needed. Restore online history on another device, invite friends and compare daily answers after completing the same flight. Block or report other pilots. Delete your passport and linked online history from Recovery and deletion. Import guest history only when you choose to do so. Offline history remains local.\n\nELEVEN LANGUAGES\nPlay in English, Chinese, Spanish, French, Portuguese, German, Japanese, Korean, Russian, Arabic or Indonesian. Answer in your selected language or English.\n\nA SKY THAT RESPONDS\nDrag your balloon to steer and tap it to catch a gust. Rare answers trigger wind rings, cloud breakthroughs and paper-plane companions. Sound is optional. Haptics work on supported devices; reduced-motion settings simplify the flight. Choose Calmer sky in How to fly for fewer animated effects with the same flight, answers and timer. Your choice stays on the device and respects system reduced motion.\n\nSHARE YOUR FLIGHT\nShare a spoiler-free scorecard through your phone\u2019s share sheet. Compare daily altitudes on the anonymous leaderboard.\n\nDaily flights, online practice, chapters, streak progress, multiplayer, passports, the archive and leaderboards require an internet connection. Offline practice works without a connection. The game is free, with no in-app purchases or ads.",
+  "androidReleaseNotes": "Read your flight at a glance: distinct symbols show each answer tier in progress, reveals, reports and history. Includes localized accessibility labels, 605 offline prompts and eleven languages. Existing scores, timers and earned rewards are preserved."
+}

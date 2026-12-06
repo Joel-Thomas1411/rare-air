@@ -2,9 +2,9 @@
 
 ## Current status
 
-Updated December 5, 2026. Recruitment remains voluntary and unpaid. Direct APK1.0.10/code13 is public, with fresh final five-case AndroidAPI36 acceptance including non-color progress/history, Arabic320 and native sharing. Direct installation does not count as Play enrollment.
+Updated December7,2026. Recruitment remains voluntary and unpaid. DirectAPK1.0.11/code14 is public and independently downloaded/verified. Final December6 Android5 acceptance covers non-color progress/history, Arabic320, native sharing and the606 bank. APK installation does not count as GooglePlay enrollment.
 
-Last actual consoleDecember4 shows1.0.9/code12 published to closedAlpha,178regions,managedpublishingOFF (consoleDecember3 07:14, timezone unverified). One real opted-in tester and disabled production application still require12real continuous14day participants. No fresh console read/volunteer participation or production availability is claimed today; Mac locked/happycoin disconnected. Prepared13AAB is not uploaded. Fresh recruitmentissue2 is open/0comments; private feedback absence is not inferred. Existing exact12 submission/description/six screenshots remain preserved.
+Fresh actual Play dashboard shows1real opted-in tester and disabled production application until12real continuously opted-in14day participants. PublishedclosedAlpha13 was verified today (consoleDec6 07:28,time zoneunverified),178regions/managedpublishingOFF.14 plus its606 English description are submitted; automated prechecks pending before review, no approval or production claim. Six existing real screenshots and actual generated-art labels retained. Exact13 and14 submissions are preserved. Fresh recruitmentissue2 isopen/0comments; private feedback absence is not inferred.
 
 The closed-test track uses [RARE Air Android Testers](https://groups.google.com/g/rare-air-android-testers). Anyone may join with a Google Account. Only the owner can view the member list. The track now targets all countries and regions offered by Play Console to accommodate international volunteers. Its country targeting is independent of production.
 
@@ -40,7 +40,7 @@ An approval update was posted in that thread after the test release became avail
 
 The app's Play dashboard requires at least 12 testers continuously opted in for 14 days before applying for production access. Google then reviews the production-access application. Keep an accurate record of participation, actual feedback and fixes for that application. Confirm production access, release validation and the current review state before publishing.
 
-The public APK remains available from [GitHub Releases](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.9).
+The public APK remains available from [GitHub Releases](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.11).
 
 Official guidance is available in Google's [testing requirements](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en) and [test setup instructions](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en).
 
