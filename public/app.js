@@ -1,4 +1,5 @@
 import { motionPreference } from "./motion.js";
+import { sharePreference, formatFlightShare } from "./sharing.js";
 import { initWardrobe } from "./wardrobe.js";
 import { t, language, selectLanguage, initialLanguage, applyLanguage, createLanguageSelector } from "./i18n.js";
 import { localizedPath } from "./locales.js";
@@ -190,10 +191,10 @@ function renderTray(id) {
   $(id).replaceChildren(...slots);
 }
 
-let disposeMotionControl = () => {};
+let disposeHelpControls = () => {};
 function openDialog(title, paragraphs) {
-  disposeMotionControl();
-  disposeMotionControl = () => {};
+  disposeHelpControls();
+  disposeHelpControls = () => {};
   const content = element("div");
   content.append(element("h2", title));
   paragraphs.forEach((text) => content.append(element("p", text)));
@@ -203,7 +204,7 @@ function openDialog(title, paragraphs) {
 }
 
 $("close-modal").onclick = () => $("modal").close();
-$("modal").addEventListener("close", () => disposeMotionControl());
+$("modal").addEventListener("close", () => disposeHelpControls());
 $("modal").addEventListener("click", (event) => {
   // Native keyboards can move the dialog between pointer down and click.
   // Keep dismissal on the explicit close/back controls in the packaged app.
@@ -251,13 +252,37 @@ $("help").onclick = () => {
   copy.append(title, description);
   option.append(copy, toggle);
   content.children[0].after(option);
+  const shareOption = element("label", undefined, "motion-option");
+  const shareCopy = element("span", undefined, "motion-option-copy");
+  const shareTitle = element("strong");
+  const shareDescription = element("span");
+  shareDescription.id = "share-link-description";
+  const shareToggle = document.createElement("input");
+  shareToggle.type = "checkbox";
+  shareToggle.id = "share-link";
+  shareToggle.setAttribute("aria-describedby", shareDescription.id);
+  const refreshShare = () => {
+    shareTitle.textContent = t("Include game link");
+    shareDescription.textContent = t("Add the RARE Air link to shared scorecards. Saved on this device.");
+    shareToggle.setAttribute("aria-label", t("Include game link"));
+    shareToggle.checked = sharePreference.includesLink();
+  };
+  shareToggle.onchange = () => sharePreference.setIncludeLink(shareToggle.checked);
+  shareCopy.append(shareTitle, shareDescription);
+  shareOption.append(shareCopy, shareToggle);
+  option.after(shareOption);
   const unsubscribe = motionPreference.subscribe(refresh);
+  const unsubscribeShare = sharePreference.subscribe(refreshShare);
   window.addEventListener("rare:language", refresh);
-  disposeMotionControl = () => {
+  window.addEventListener("rare:language", refreshShare);
+  disposeHelpControls = () => {
     unsubscribe();
+    unsubscribeShare();
     window.removeEventListener("rare:language", refresh);
+    window.removeEventListener("rare:language", refreshShare);
   };
   refresh();
+  refreshShare();
   const tiers = element("div", undefined, "tier-list");
   [
     "Common · +100 m",
@@ -767,14 +792,13 @@ async function loadLeaderboard(day) {
 $("share").onclick = async () => {
   if (!game) return;
   const symbols = ["⬛", "⬜", "🟩", "🟪", "🟨"];
-  const text = [
+  const text = formatFlightShare([
     t`RARE FLIGHT ↗ · ${game.mode === "daily" ? game.day : t(game.mode === "offline" ? "Offline practice" : practiceLabel())}`,
     game.answers.map((answer) => symbols[answer.tier]).join(""),
     t`${score().toLocaleString(language())} m above the everyday`,
     t`My best updraft: ${t(rarityNames[Math.max(...game.answers.map((answer) => answer.tier))])}`,
     t("How high can you go?"),
-    (native ? publicOrigin : location.origin) + localizedPath("/", language()),
-  ].join("\n");
+  ], (native ? publicOrigin : location.origin) + localizedPath("/", language()), sharePreference.includesLink());
   try {
     const outcome = await shareFlight(text);
     $("share-note").textContent = t(outcome === "cancelled"

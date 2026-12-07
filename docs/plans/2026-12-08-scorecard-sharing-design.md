@@ -1,0 +1,9 @@
+# Optional game link in scorecards
+
+The owner's existing daily feature authorization covers the local share preference identified in the December7 comparison. Preserve the current behavior by default: scorecards include the localized RARE Air homepage. A free checkbox in How to fly lets a player omit that line. Use the existing readable preference-card styling, translate the title, description and accessible label into all eleven languages, and persist only a boolean on the device.
+
+Compared approaches: retaining an unconditional link gives no choice; syncing through a passport adds account/network dependencies; a device-local choice supports web and offline native play with minimal cost. Choose the local option, with session fallback when storage is blocked and normal storage-event synchronization between website tabs. This is independent of analytics consent, reminders, membership and motion settings.
+
+Apply the choice only when building solo completed-flight scorecards. Leave score, tier symbols, date/mode, localized caption, native share sheet, cancellation and clipboard/manual fallback intact. Friend and room invitation links are necessary to join and stay unchanged. Never infer the preference by stripping arbitrary URLs or modify existing game/session state.
+
+Acceptance: default-on compatibility, persisted off/on, malformed/blocked-storage fallback, another-tab changes/clear, unchanged scorecard lines and localized homepage path. Run existing lifecycle and sharing tests plus a focused preference/formatting regression. Native acceptance checks the actual toggle, persistence, completed report, share-sheet text and Arabic narrow/Korean tablet layout. A new runtime needs version1.0.12/code-build15, preserving immutable14 already uploaded to both stores. Do not claim browser/store verification while the owner's App Store Connect takeover remains pending.

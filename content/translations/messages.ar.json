@@ -680,5 +680,7 @@
   "Your device's reduced-motion setting is active.": "إعداد تقليل الحركة مفعّل على جهازك.",
   "Fewer animated effects. Your flight and timer stay the same.": "مؤثرات متحركة أقل. تبقى رحلتك والمؤقّت كما هما.",
   "606 questions.": "606 سؤالًا.",
-  "The current bank contains 606 prompts in eleven languages. Today's daily flight gives everyone the same five questions and resets at midnight UTC. Practice creates another five-question set whenever you want to keep playing. Questions can return across separate practice flights.": "تضم مجموعة الأسئلة الحالية 606 سؤالًا بإحدى عشرة لغة. تقدم الرحلة اليومية الأسئلة الخمسة نفسها لجميع اللاعبين، وتتجدد عند منتصف الليل بتوقيت UTC. ينشئ وضع التدريب مجموعة أخرى من خمسة أسئلة كلما أردت مواصلة اللعب. قد تتكرر بعض الأسئلة بين رحلات تدريب مختلفة."
+  "The current bank contains 606 prompts in eleven languages. Today's daily flight gives everyone the same five questions and resets at midnight UTC. Practice creates another five-question set whenever you want to keep playing. Questions can return across separate practice flights.": "تضم مجموعة الأسئلة الحالية 606 سؤالًا بإحدى عشرة لغة. تقدم الرحلة اليومية الأسئلة الخمسة نفسها لجميع اللاعبين، وتتجدد عند منتصف الليل بتوقيت UTC. ينشئ وضع التدريب مجموعة أخرى من خمسة أسئلة كلما أردت مواصلة اللعب. قد تتكرر بعض الأسئلة بين رحلات تدريب مختلفة.",
+  "Include game link": "تضمين رابط اللعبة",
+  "Add the RARE Air link to shared scorecards. Saved on this device.": "أضف رابط RARE Air إلى بطاقات النتائج التي تشاركها. يُحفظ هذا الخيار على هذا الجهاز."
 }
