@@ -1,8 +1,8 @@
 # Mobile release preparation
 
-Current direct Android release is **1.0.11 (14)** with606 offline prompts in eleven languages, corrected Korean stage labels, free Calmer sky and non-color tier markers. Accepted final December6 Android5/iPhone4/iPad1 is verified with real screenshots reviewedDecember7. APK/AAB signatures, anonymous APK hash and matched native runtime verify. Google13 is published to closedAlpha;14 and the606 English listing are submitted with automatic prechecks pending. Apple public remains1.0.1; iOS14 uploaded successfully, awaiting browser login for processing verification, build association and review submission. See [handoff](../COLLABORATION.md) and [daily evidence](mobile-daily.md).
+Current direct Android release is **1.0.12 (15)**, with 606 offline prompts in eleven languages and a free device-local choice to include the game link in solo scorecards. Seven actual Android 16/API 36 cases, signature/content checks and an anonymous download verify. Native source: `341b891`. APK SHA-256: `eff3905dc485a39158d01db2307e380d1f59e6e4977f316517ab71d1fad6d4bb`. Artifacts are preserved in `artifacts/2026-12-08-build15`; a [real feature capture](screenshots/android-build15/README.md) is prepared. Website source `7c3d50d`, Cloudflare `2a9b0836-f7d5-474c-8ec5-f718116fa6b5`, serves the feature and APK15 link across 22 localized download entries. [Handoff](../COLLABORATION.md) · [Daily evidence](mobile-daily.md).
 
-Website sourceb187979/Cloudflare027b947e-9743-4869-b88e-bb30f2984beb serves606prompts/99pages with22 verified downloadentries. Final14 artifacts are inartifacts/2026-12-06-build14. Xcode cloud signing works; its old empty-account blocker is superseded. BrowserASC authentication is separate. Preserve all immutable uploaded codes and exact submitted text. NewApple versions still require automatic release after approval; Googlemanagedpublishing remainsOFF.
+Last actual Google observation on December7:13 published to closed Alpha;14 and the606 listing submitted with automated prechecks pending. No fresh console read is available while the owner's browser takeover remains pending. AAB15 is prepared, not uploaded. Apple public remains1.0.1; iOS14 was uploaded December7, with processing/review association unverified. iOS15 source/resources are prepared, but archive/simulator builds stalled before SwiftPM manifest execution. No15 archive, native acceptance or upload is claimed. Xcode cloud signing recovered; do not infer another login requirement. Preserve immutable14 and exact submitted text. Apple automatic release and Google managed publishing off remain required.
 
 ## Historical delivery — December 3, 2026
 
@@ -17,7 +17,7 @@ The development-signed iOS 1.0.9/build12 archive is in theDecember 1 Organizer f
 - Name `RARE Air: Daily Trivia`
 - Language English (U.S.)
 - Identifier `com.letuzhixing.rareair`
-- Current maintenance version 1.0.11, build/code 14
+- Current source/direct Android version 1.0.12, build/code 15; iOS15 not archived,uploaded iOS14 preserved
 - Minimum iOS 15.4, matching the game’s dialog, array and structured-clone APIs. [WebKit release notes](https://webkit.org/blog/12445/new-webkit-features-in-safari-15-4/)
 - Games, Trivia and Word on Apple
 - Free to play

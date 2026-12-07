@@ -1,7 +1,17 @@
 # Daily iOS and Android releases
 
-Updated December 7, 2026, Asia/Shanghai.
+Updated December 8, 2026, Asia/Shanghai.
 
+
+## December 8 — optional scorecard link and Android15 direct release
+
+Source `341b891` adds the free device-local Include game link preference in How to fly, with default-on behavior, blocked-storage session fallback, tab synchronization and eleven translations. Solo scorecards change only by the localized homepage line. Invitations, score, tier symbols, date/mode and clocks are unchanged. Version1.0.12/build-code15 reflects that runtime change. Actual packages contain606 offline prompts, eleven catalogs,100HTML files and seven matching runtime assets, with website analytics and advertising excluded.
+
+Seven actual Android16/API36 cases pass, including the preference/input/clock/persistence, Arabic320, home/icons/offline report/system chooser, online background/resume, motion/non-color/history and exact ACTION_SEND text through a QA cancellation monitor. No message was delivered externally by that monitor. The installed APK hash matches. After catching an earlier serial-label mistake, all seven cases were repeated together on the identity-verified owned QA emulator and returned seven passes. The earlier evidence remains, and only this run’s density override on the other instance was restored; other emulators were preserved. Initial fixture failures were preserved and corrected using the existing Calmer sky setting and awaited translated labels; the APK remained unchanged. Actual captures were inspected. Initial picker-transition evidence was retained; final dedicated-device English/Arabic cards and settled Arabic report were inspected. The narrow result-header edge needs follow-up. Physical-device features and full native-speaker review remain pending. Bank/site/mobile builds, TypeScript,80tests and five local D1/DO groups pass.
+
+Signed direct APK15 is public at `android-v1.0.12`, with anonymous hash and certificate verification. APK SHA-256: `eff3905dc485a39158d01db2307e380d1f59e6e4977f316517ab71d1fad6d4bb`. Prepared AAB SHA-256: `a09ac904e1895465fc7b0cf0c9711fcd02a5ddbe7947e77fed0a87f44dba06ee`. Artifacts are preserved in `artifacts/2026-12-08-build15`. A real Android sharing capture is prepared, not uploaded. Website source `7c3d50d`, Cloudflare `2a9b0836-f7d5-474c-8ec5-f718116fa6b5`, includes the feature and central APK15 link. Live606/99pages/22entries/assets verify; ads remain off.
+
+No browser calls were made while the existing owner authentication takeover awaits return. Google13 published/14prechecks and the one-tester production gate are last actual December7 states. AAB15 is not uploaded; immutable14 and exact submitted snapshots remain. iOS14 was uploaded December7. iOS15 archive/simulator attempts stalled at compiled SwiftPM manifest pre-execution; no15 archive, native acceptance, distribution export or upload exists. This is not an account/signing diagnosis. Xcode cloud signing recovered December7; no repeat login request. After browser return, inspect processed14/current queues, choose Apple automatic release and keep Google managed publishing off. Apple Lookup still shows public1.0.1.
 
 ## December 7 — recovered content14 and native store uploads
 

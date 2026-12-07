@@ -4,7 +4,7 @@ A free daily trivia game where unexpected answers lift a hot-air balloon through
 
 [Play RARE Air](https://krillionunlimited.top/)
 
-Current website: 606 prompts in eleven languages, with distinct answer-tier symbols, free Calmer sky and corrected Korean stage labels. [Android 1.0.11 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.11) is public. Google Play 1.0.10/code 13 is published to closed Alpha; 14 and its updated listing are submitted with automated prechecks pending. iOS 14 uploaded successfully; App Store Connect browser sign-in is needed before review submission. Actual channel status is tracked below.
+Current website: 606 prompts in eleven languages, with a free device-local choice to include the game link in shared scorecards. [Android 1.0.12 direct APK](https://github.com/glovenone/rare-air/releases/tag/android-v1.0.12) is public. Last actual Google Play observation on December7:13 published to closed Alpha,14 submitted with automated prechecks pending. iOS14 is already uploaded; browser authentication is still pending before processing/review verification. iOS15 source is prepared, but no successful15 archive is claimed. Actual channel status is tracked below.
 
 [Collaboration and handoff](COLLABORATION.md) · [Progress](PROGRESS.md) · [Mobile release state](release/mobile-daily.md)
 
@@ -56,6 +56,7 @@ The checked-in database ID identifies the live demo's resource. Cloudflare authe
 
 - Distinct dash, circle, triangle, diamond and star markers distinguish answer tiers without depending on color. Progress and history include localized accessible labels.
 
+- In How to fly, choose whether shared solo scorecards include the game link. The free preference stays on this device and works offline. Friend and table invitation links remain intact.
 - In How to fly, choose Calmer sky for fewer animated effects. The free preference stays on this device, follows system reduced motion and leaves answers, scoring and the active timer unchanged.
 - Five prompts per daily game, 30 seconds for each; daily reset at midnight UTC (08:00 China time).
 - On the website, choose Pick a topic for free subject-focused practice across nine knowledge areas. Each flight contains five distinct questions, and Take another flight retains the chosen topic.
