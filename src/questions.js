@@ -1,8 +1,23 @@
-import {questions as legacyQuestions} from './legacy-questions.js';
-import {bank, batches} from './bank.js';
+import wikidataPack from '../content/packs/rare-air-wikidata.json';
 import {withTranslations} from './localization.js';
-export {legacyQuestions};
-export const questions = [...legacyQuestions, ...bank].map(withTranslations);
+
+const tierMap = { 100: 0, 250: 1, 500: 2, 1000: 3 };
+
+export const legacyQuestions = [];
+export const bank = [];
+export const batches = [];
+
+export const questions = Object.values(wikidataPack).map((q) => ({
+  prompt: q.prompt,
+  category: q.category,
+  answers: q.answers.map((a) => ({
+    answer: a.answer.trim(),
+    tier: tierMap[a.tier] ?? 0,
+    aliases: (a.aliases || []).map((x) => x.trim()),
+  })),
+})).map(withTranslations);
+
+export const bankInfo = { bankSize: questions.length, latestBatch: 'wikidata' };
 export const bankInfo = {bankSize:questions.length, latestBatch:batches[batches.length-1]?.batch || 'legacy'};
 export { normalize, evaluate, publicQuestion } from './answers.js';
 const topicGroups = [
