@@ -1,5 +1,5 @@
-// scripts/wikidata/calibrate.mjs - v10.2 FINAL
-// Lists from Wikidata, tiers from Wikipedia pageviews by REAL enwiki title.
+// scripts/wikidata/calibrate.mjs - v10.3 FINAL
+// Lists from Wikidata, tiers from 【entity-Wikipedia¦canonical_name=Wikipedia】 pageviews by REAL enwiki title.
 // 1 SPARQL query per topic + batched pageviews (50 titles per request). No fallback.
 // Cache-first: fetch once, save to cache.json, reuse forever.
 
@@ -64,7 +64,6 @@ const ALIASES = {
 };
 const normalise = (label) => ALIASES[clean(label)] || clean(label);
 
-// FIX for Netherlands / Denmark: Kingdom / Realm articles get far fewer views than the country article
 const ARTICLE_ALIASES = {
   "Kingdom of the Netherlands": "Netherlands",
   "Kingdom of Denmark": "Denmark",
@@ -85,13 +84,25 @@ const ARTICLE_ALIASES = {
   "Republic of Ireland": "Ireland"
 };
 
+// Safe JSON fetch: Wikidata returns plain text "You are making too many requests"
+// on 429, so res.json() would throw SyntaxError. This never throws on bad JSON.
+async function safeJson(res) {
+  const text = await res.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return null;
+  }
+}
+
 async function searchQid(name) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const url = "https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&search=" + encodeURIComponent(name);
       const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
       if (res.status === 429) { await sleep(2000); continue; }
-      const j = await res.json();
+      const j = await safeJson(res);
+      if (!j) { await sleep(2000); continue; }
       return j.search?.[0]?.id || null;
     } catch { await sleep(500); }
   }
@@ -104,8 +115,6 @@ async function resolveSparql(t) {
     for (const [key, name] of Object.entries(t.entities)) {
       const qid = await searchQid(clean(name));
       if (!qid) throw new Error("Could not find QID for " + name);
-      // Templates already have "wd:" before %D% / %A%, so ONLY the bare QID goes here.
-      // "wd:" + qid would make wd:wd:Q123 and return 0 rows.
       q = q.replaceAll("%" + key + "%", qid);
     }
   }
@@ -159,11 +168,9 @@ async function fetchSparql(sparql) {
       console.log("SPARQL body:", (await res.text()).slice(0, 500));
       throw new Error("SPARQL failed: " + res.status);
     }
-    const text = await res.text();
-    try {
-      j = JSON.parse(text);
-    } catch {
-      console.log("SPARQL non-JSON body:", text.slice(0, 500));
+    j = await safeJson(res);
+    if (!j) {
+      console.log("SPARQL non-JSON body, retrying...");
       await sleep(5000);
       continue;
     }
@@ -177,16 +184,31 @@ async function fetchSparql(sparql) {
     return { qid, label: clean(b.itemLabel?.value || ""), sitelinks: Number(b.links?.value || 0), articleTitle: clean(b.articleTitle?.value || "") };
   }).filter(x => x.qid && /^Q\d+$/.test(x.qid));
 
+  // Fix Q-only labels (e.g. label came back as "Q12345"). If this lookup
+  // fails / rate-limits, just drop those items — never crash.
   const broken = items.filter(x => /^Q\d+$/.test(x.label));
   if (broken.length) {
     const ids = broken.map(x => x.qid).join("|");
-    const r = await fetch("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en&ids=" + ids, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
-    const jj = await r.json();
-    for (const it of broken) {
-      const real = jj.entities?.[it.qid]?.labels?.en?.value;
-      if (real) it.label = clean(real);
+    let jj = null;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        const r = await fetch("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en&ids=" + ids, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
+        if (r.status === 429) { await sleep(5000 * (attempt + 1)); continue; }
+        jj = await safeJson(r);
+        if (jj) break;
+        await sleep(5000);
+      } catch {
+        await sleep(5000);
+      }
+    }
+    if (jj) {
+      for (const it of broken) {
+        const real = jj.entities?.[it.qid]?.labels?.en?.value;
+        if (real) it.label = clean(real);
+      }
     }
   }
+
   const seen = new Set();
   const out = [];
   for (const it of items) {
@@ -214,7 +236,8 @@ async function fetchPageviewsBatch(titles) {
           const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
           if (res.status === 429) { await sleep(2000); continue; }
           if (!res.ok) { await sleep(1000); continue; }
-          const j = await res.json();
+          const j = await safeJson(res);
+          if (!j) { await sleep(1000); continue; }
           const m = {};
           for (const page of Object.values(j.query?.pages || {})) {
             const views = Object.values(page.pageviews || {}).reduce((a, b) => a + (b || 0), 0);
@@ -272,8 +295,6 @@ for (const raw of picked) {
     console.log("  manual:", answers.length);
     continue;
   } else if (t.answers) {
-    // Templates use: "string" OR { label, tier: 1-4 } OR { label, title, aliases }
-    // tier 1->100, 2->250, 3->500, 4->1000
     const TIER_MAP = { 1: 100, 2: 250, 3: 500, 4: 1000 };
     const parsed = t.answers.map(a => {
       if (typeof a === "string") return { label: normalise(a), tier: null, aliases: [] };
@@ -313,7 +334,7 @@ for (const raw of picked) {
     }
   } else {
     console.log("  cache miss - 1 SPARQL query for list + pageviews for tiers...");
-    await sleep(1500); // don't hammer Wikidata
+    await sleep(1500);
     const sparql = await resolveSparql(t);
     const items = await fetchSparql(sparql);
     const viewsMap = await fetchPageviewsBatch(items.map(x => x.articleTitle));
