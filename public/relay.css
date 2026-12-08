@@ -150,3 +150,20 @@
 @media (prefers-reduced-motion: reduce) { .relay-pilot img, .relay-pilot { transition: none; } }
 .relay-table-sizes{display:flex;gap:8px;grid-column:1/-1}.relay-table-sizes button{min-width:48px;border:1px solid #24576533;border-radius:50%;padding:12px;color:inherit;background:#fff6}.relay-table-sizes [aria-pressed=true]{background:#245765;color:#fff}.relay-match-actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.relay-public-list{border-top:1px solid #24576530;padding-top:15px;font-size:13px}.relay-room-row{display:flex;gap:15px;align-items:center;padding:8px 0}.relay-room-row strong{flex:1;overflow-wrap:anywhere}.relay-report{border:0;background:none;color:inherit;font-size:10px;text-decoration:underline;cursor:pointer;padding:8px}.relay-buddy{position:absolute;inset-inline-end:18%;bottom:30%;font:26px 'Bricolage Grotesque';animation:buddy-orbit 4s ease-in-out infinite}.relay-queue-note{padding:14px 18px;background:#fff6;border-radius:15px;font-size:13px;line-height:1.6}.relay-rating-result{font-size:24px;font-weight:700;color:#256954}@keyframes buddy-orbit{50%{transform:translateY(-10px) rotate(20deg)}}@media(prefers-reduced-motion:reduce){.relay-buddy{animation:none}}
 .relay-fleet.compact{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:90px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x proximity}.relay-fleet.compact .relay-pilot{scroll-snap-align:start}.relay-fleet.compact .relay-pilot-sky{height:60px}.relay-fleet.compact .relay-pilot-sky>img:not(.relay-buddy-image){width:28px;height:45px;left:calc(50% - 14px)}.relay-fleet.compact .relay-hearts{font-size:12px;letter-spacing:1px}.relay-fleet.compact .relay-pilot small{font-size:9px}
+
+
+
+/* Hide home screen cards while flying in multiplayer */
+body:has(#relay-dialog[data-status="playing"][open]) main,
+body:has(#relay-dialog[data-status="playing"][open]) .home,
+body:has(#relay-dialog[data-status="playing"][open]) [data-home] {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Move balloon to the left flight lane just like solo Daily Climb */
+body:has(#relay-dialog[data-status="playing"][open]) .balloon {
+  left: 24% !important;
+  top: 40% !important;
+  width: 84px !important;
+}
