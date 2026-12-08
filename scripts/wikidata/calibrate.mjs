@@ -1,4 +1,6 @@
-// scripts/wikidata/calibrate.mjs - v5 - FIXED double-SELECT, NO FALLBACK
+// scripts/wikidata/calibrate.mjs - v9 - BEST VERSION
+// Lists from Wikidata (complete), tiers from Wikipedia pageviews (what people actually read).
+// 1 SPARQL query per topic + batched pageviews (50 titles per request). No per-answer calls.
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
 import { loadCache, getCached, addToCache } from "./cache.mjs";
@@ -21,25 +23,44 @@ function stripChips(s) {
   return out;
 }
 const clean = (s) => stripChips(String(s ?? "")).replace(/[\u0000-\u001F\u007F-\u009F]/g, "").trim();
-
-function normalizeAnswers(list) {
-  if (!Array.isArray(list)) return [];
-  const out = [];
-  for (const a of list) {
-    if (typeof a === "string") {
-      const c = clean(a);
-      if (c && c !== "[object Object]") out.push(c);
-    } else if (a && typeof a === "object") {
-      const c = clean(a.answer ?? a.text ?? a.name ?? a.label ?? "");
-      if (c && c !== "[object Object]") out.push(c);
-    }
-  }
-  return [...new Set(out)];
-}
-
 function cleanId(id) {
   return stripChips(String(id)).toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 }
+
+const ALIASES = {
+  "Kingdom of Denmark": "Denmark",
+  "Kingdom of the Netherlands": "Netherlands",
+  "Kingdom of Spain": "Spain",
+  "Kingdom of Sweden": "Sweden",
+  "Kingdom of Norway": "Norway",
+  "Kingdom of Belgium": "Belgium",
+  "The Gambia": "Gambia",
+  "Republic of the Congo": "Congo",
+  "Democratic Republic of the Congo": "DR Congo",
+  "Republic of Ireland": "Ireland",
+  "United States of America": "United States",
+  "United Kingdom of Great Britain and Northern Ireland": "United Kingdom",
+  "Russian Federation": "Russia",
+  "Republic of Korea": "South Korea",
+  "Democratic People's Republic of Korea": "North Korea",
+  "Czechia": "Czech Republic",
+  "Côte d'Ivoire": "Ivory Coast",
+  "State of Palestine": "Palestine",
+  "Swaziland": "Eswatini",
+  "Commonwealth of Australia": "Australia",
+  "Republic of India": "India",
+  "People's Republic of China": "China",
+  "Kingdom of Thailand": "Thailand",
+  "Kingdom of Morocco": "Morocco",
+  "Kingdom of Jordan": "Jordan",
+  "Kingdom of Cambodia": "Cambodia",
+  "Kingdom of Bhutan": "Bhutan",
+  "Kingdom of Bahrain": "Bahrain",
+  "Kingdom of Saudi Arabia": "Saudi Arabia",
+  "Kingdom of Lesotho": "Lesotho",
+  "Kingdom of Eswatini": "Eswatini"
+};
+const normalise = (label) => ALIASES[clean(label)] || clean(label);
 
 async function searchQid(name) {
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -49,7 +70,7 @@ async function searchQid(name) {
       if (res.status === 429) { await sleep(2000); continue; }
       const j = await res.json();
       return j.search?.[0]?.id || null;
-    } catch { await sleep(1000); }
+    } catch { await sleep(500); }
   }
   return null;
 }
@@ -61,31 +82,31 @@ async function resolveSparql(t) {
       const qid = await searchQid(clean(name));
       if (!qid) throw new Error("Could not find QID for " + name);
       q = q.replaceAll("%" + key + "%", "wd:" + qid);
-      await sleep(600);
     }
   }
   return q;
 }
 
-// FIX: if sparql already starts with SELECT, DO NOT wrap it again.
-// Just make sure it selects ?itemLabel and has the label service + LIMIT.
-function buildFullQuery(sparql) {
+function extractInner(sparql) {
   const s = sparql.trim();
-  if (/^SELECT/i.test(s)) {
-    let full = s;
-    // Add ?itemLabel to SELECT if missing
-    if (!/\?itemLabel/.test(full)) {
-      full = full.replace(/SELECT\s+(DISTINCT\s+)?\?item/i, "SELECT DISTINCT ?item ?itemLabel");
+  if (!/^SELECT/i.test(s)) return s;
+  const start = s.indexOf("{");
+  if (start === -1) return s;
+  let depth = 0;
+  for (let i = start; i < s.length; i++) {
+    if (s[i] === "{") depth++;
+    if (s[i] === "}") {
+      depth--;
+      if (depth === 0) return s.slice(start + 1, i);
     }
-    // Add label service before final } if missing
-    if (!/wikibase:label/.test(full)) {
-      full = full.replace(/\}\s*(LIMIT.*)?$/i, ' SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } $1');
-    }
-    if (!/LIMIT/i.test(full)) full += " LIMIT 500";
-    return full;
   }
-  // Fragment case: ?item wdt:P31 ...
-  return "SELECT DISTINCT ?item ?itemLabel WHERE { " + s + " SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } LIMIT 500";
+  return s;
+}
+
+// Lists from Wikidata. Also grab sitelinks as a backup signal if pageviews misses an article.
+function buildFullQuery(sparql) {
+  const inner = extractInner(sparql);
+  return "SELECT DISTINCT ?item ?itemLabel ?links WHERE { " + inner + " ?item wikibase:sitelinks ?links . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?links) LIMIT 500";
 }
 
 async function fetchSparql(sparql) {
@@ -106,20 +127,63 @@ async function fetchSparql(sparql) {
     throw new Error("SPARQL failed: " + res.status);
   }
   const j = await res.json();
-  return j.results.bindings.map(b => clean(b.itemLabel.value)).filter(Boolean);
+  const items = j.results.bindings.map(b => {
+    const uri = b.item?.value || "";
+    const qid = uri.split("/").pop();
+    return { qid, label: clean(b.itemLabel?.value || ""), sitelinks: Number(b.links?.value || 0) };
+  }).filter(x => x.qid && /^Q\d+$/.test(x.qid));
+
+  const broken = items.filter(x => /^Q\d+$/.test(x.label));
+  if (broken.length) {
+    const ids = broken.map(x => x.qid).join("|");
+    const r = await fetch("https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=labels&languages=en&ids=" + ids, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
+    const jj = await r.json();
+    for (const it of broken) {
+      const real = jj.entities?.[it.qid]?.labels?.en?.value;
+      if (real) it.label = clean(real);
+    }
+  }
+  const seen = new Set();
+  const out = [];
+  for (const it of items) {
+    const label = normalise(it.label);
+    if (!label || /^Q\d+$/.test(label)) continue;
+    if (seen.has(label.toLowerCase())) continue;
+    seen.add(label.toLowerCase());
+    out.push({ qid: it.qid, label, sitelinks: it.sitelinks });
+  }
+  return out;
 }
 
-async function fetchSitelinks(qid) {
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try {
-      const url = "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks&ids=" + qid;
-      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
-      if (res.status === 429) { await sleep(2000); continue; }
-      const j = await res.json();
-      return Object.keys(j.entities?.[qid]?.sitelinks || {}).length;
-    } catch { await sleep(1000); }
+// NEW: pageviews in batches of 50 titles. Sum of last 30 days.
+// This is the tier signal. Sitelinks is only a backup if pageviews returns 0 / missing.
+async function fetchPageviewsBatch(titles) {
+  const map = {};
+  const chunks = [];
+  for (let i = 0; i < titles.length; i += 50) chunks.push(titles.slice(i, i + 50));
+  for (let i = 0; i < chunks.length; i += 5) {
+    const batch = chunks.slice(i, i + 5);
+    const results = await Promise.all(batch.map(async (chunk) => {
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          const url = "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageviews&pvipdays=30&titles=" + encodeURIComponent(chunk.join("|"));
+          const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
+          if (res.status === 429) { await sleep(2000); continue; }
+          const j = await res.json();
+          const m = {};
+          for (const page of Object.values(j.query?.pages || {})) {
+            const title = page.title;
+            const views = Object.values(page.pageviews || {}).reduce((a, b) => a + (b || 0), 0);
+            m[title] = views;
+          }
+          return m;
+        } catch { await sleep(500); }
+      }
+      return {};
+    }));
+    for (const m of results) Object.assign(map, m);
   }
-  return -1;
+  return map;
 }
 
 const MANUAL = {
@@ -130,12 +194,15 @@ const MANUAL = {
   "css-properties": { "color": 100, "background": 100, "font-size": 100, "margin": 100, "padding": 100, "display": 100, "position": 250, "width": 100, "height": 100, "border": 250, "flex": 250, "grid": 250, "opacity": 500, "transform": 500, "transition": 500, "animation": 500, "z-index": 500, "overflow": 500, "cursor": 500, "box-shadow": 500 }
 };
 
-function tierFromSitelinks(n) {
-  if (n < 0) return 500;
-  if (n >= 100) return 100;
-  if (n >= 50) return 250;
-  if (n >= 20) return 500;
-  return 1000;
+// Tier by pageviews percentile inside each topic. Backup to sitelinks if pageviews is 0.
+function assignTiers(scored) {
+  const sorted = [...scored].sort((a, b) => (b.pageviews || 0) - (a.pageviews || 0) || b.sitelinks - a.sitelinks);
+  const n = sorted.length;
+  for (let i = 0; i < n; i++) {
+    const p = n === 1 ? 0 : i / (n - 1);
+    sorted[i].tier = p < 0.30 ? 100 : p < 0.60 ? 250 : p < 0.85 ? 500 : 1000;
+  }
+  return scored;
 }
 
 const cache = loadCache();
@@ -146,38 +213,52 @@ const rows = [];
 for (const raw of picked) {
   const t = { ...raw, id: cleanId(raw.id), prompt: clean(raw.prompt), category: clean(raw.category) };
   console.log("==", t.id);
-  let answers = [];
-  if (t.answers) {
-    answers = normalizeAnswers(t.answers);
-    console.log("  hardcoded:", answers.length);
-  } else if (MANUAL[t.id]) {
+  let scored = [];
+  if (MANUAL[t.id]) {
     const map = MANUAL[t.id];
-    answers = Object.keys(map);
+    const answers = Object.keys(map);
     out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
     rows.push([t.id, answers.length, "manual"]);
     continue;
+  } else if (t.answers) {
+    const answers = [...new Set(t.answers.map(a => typeof a === "string" ? normalise(a) : normalise(a.answer ?? a.text ?? ""))).filter(Boolean))];
+    scored = answers.map(a => ({ answer: a, tier: 250, sitelinks: 0, pageviews: 0 }));
+    console.log("  hardcoded:", scored.length);
   } else if (getCached(cache, t.id)) {
-    answers = normalizeAnswers(getCached(cache, t.id).answers);
-    console.log("  cache hit:", answers.length);
+    const cached = getCached(cache, t.id).answers;
+    const items = [];
+    for (const c of cached) {
+      if (typeof c === "string") items.push({ label: normalise(c), sitelinks: 0 });
+      else if (c && typeof c === "object") items.push({ label: normalise(c.label || c.answer || ""), sitelinks: Number(c.sitelinks ?? 0), pageviews: Number(c.pageviews ?? 0) });
+    }
+    // If cache has pageviews already, reuse it. If not, fetch pageviews now.
+    if (items.some(x => x.pageviews > 0)) {
+      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: x.pageviews }));
+      assignTiers(scored);
+      console.log("  cache hit (with pageviews):", scored.length);
+    } else {
+      console.log("  cache hit (no pageviews) - fetching pageviews...");
+      const viewsMap = await fetchPageviewsBatch(items.map(x => x.label));
+      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.label] ?? 0 }));
+      assignTiers(scored);
+      // Save pageviews back to cache so next run is instant
+      addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews })));
+      console.log("  pageviews fetched:", scored.length);
+    }
   } else {
-    console.log("  cache miss - fetching from Wikidata...");
+    console.log("  cache miss - 1 SPARQL query for list + pageviews for tiers...");
     const sparql = await resolveSparql(t);
-    answers = [...new Set(await fetchSparql(sparql))];
-    addToCache(cache, t.id, answers);
-    console.log("  cached:", answers.length);
-    await sleep(1000);
+    const items = await fetchSparql(sparql);
+    const viewsMap = await fetchPageviewsBatch(items.map(x => x.label));
+    scored = items.map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.label] ?? 0 }));
+    assignTiers(scored);
+    addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews })));
+    console.log("  cached:", scored.length);
   }
 
-  const scored = [];
-  for (const a of answers.slice(0, 200)) {
-    const qid = await searchQid(a);
-    let links = -1;
-    if (qid) links = await fetchSitelinks(qid);
-    scored.push({ answer: a, tier: tierFromSitelinks(links), sitelinks: links < 0 ? 0 : links });
-    await sleep(600);
-  }
   out[t.id] = { prompt: t.prompt, category: t.category, answers: scored };
-  rows.push([t.id, scored.length, "cached/sparql"]);
+  rows.push([t.id, scored.length, "wikidata+pageviews"]);
+  console.log("  scored:", scored.length);
 }
 
 fs.writeFileSync(OUT_DIR + "/calibration-full.json", JSON.stringify(out, null, 2));
