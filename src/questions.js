@@ -24,86 +24,16 @@ export const bankInfo = { bankSize: questions.length, latestBatch: 'wikidata' };
 export { normalize, evaluate, publicQuestion } from './answers.js';
 
 const topicGroups = [
-  {
-    id: 'world', label: 'Around the world', description: 'Geography and history',
-    categories: ['GEOGRAPHY', 'HISTORY'],
-  },
-  {
-    id: 'science', label: 'Science & space', description: 'Discoveries, technology and numbers',
-    categories: ['SCIENCE', 'SPACE', 'TECH', 'TECHNOLOGY', 'MATH'],
-  },
-  {
-    id: 'nature', label: 'The natural world', description: 'Animals, plants and the living planet',
-    categories: ['NATURE', 'ANIMALS'],
-  },
-  {
-    id: 'movies', label: 'At the movies', description: 'Films, characters and the big screen',
-    categories: ['MOVIES'],
-  },
-  {
-    id: 'books', label: 'Books & words', description: 'Literature and language',
-    categories: ['BOOKS', 'LITERATURE', 'LANGUAGE'],
-  },
-  {
-    id: 'music', label: 'All about music', description: 'Instruments, artists and musical knowledge',
-    categories: ['MUSIC'],
-  },
-  {
-    id: 'games', label: 'Games & sport', description: 'From the game board to the playing field',
-    categories: ['GAMES', 'SPORT', 'SPORTS'],
-  },
-  {
-    id: 'arts', label: 'Art & culture', description: 'Creative works and cultural knowledge',
-    categories: ['ART', 'ARTS', 'CULTURE'],
-  },
-  {
-    id: 'everyday', label: 'Food & everyday', description: 'Familiar things with surprising answers',
-    categories: ['FOOD', 'EVERYDAY', 'GENERAL'],
-  },
+  { id: 'world', label: 'Around the world', description: 'Geography and history', categories: ['GEOGRAPHY', 'HISTORY'] },
+  { id: 'science', label: 'Science & space', description: 'Discoveries, technology and numbers', categories: ['SCIENCE', 'SPACE', 'TECH', 'TECHNOLOGY', 'MATH'] },
+  { id: 'nature', label: 'The natural world', description: 'Animals, plants and the living planet', categories: ['NATURE', 'ANIMALS'] },
+  { id: 'movies', label: 'At the movies', description: 'Films, characters and the big screen', categories: ['MOVIES'] },
+  { id: 'books', label: 'Books & words', description: 'Literature and language', categories: ['BOOKS', 'LITERATURE', 'LANGUAGE'] },
+  { id: 'music', label: 'All about music', description: 'Instruments, artists and musical knowledge', categories: ['MUSIC'] },
+  { id: 'games', label: 'Games & sport', description: 'From the game board to the playing field', categories: ['GAMES', 'SPORT', 'SPORTS'] },
+  { id: 'arts', label: 'Art & culture', description: 'Creative works and cultural knowledge', categories: ['ART', 'ARTS', 'CULTURE'] },
+  { id: 'everyday', label: 'Food & everyday', description: 'Familiar things with surprising answers', categories: ['FOOD', 'EVERYDAY', 'GENERAL'] },
 ];
-
-function cleanText(str) {
-  return String(str || "")
-    .toLowerCase()
-    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-    .replace(/^(the|a|an)\s+/i, "")
-    .replace(/[^a-z0-9\s]/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function editDistance(a, b) {
-  const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);
-  for (let j = 1; j <= b.length; j++) dp[0][j] = j;
-  for (let i = 1; i <= a.length; i++) {
-    for (let j = 1; j <= b.length; j++) {
-      dp[i][j] = a[i - 1] === b[j - 1]
-        ? dp[i - 1][j - 1]
-        : 1 + Math.min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1]);
-    }
-  }
-  return dp[a.length][b.length];
-}
-
-function isForgivingMatch(rawGuess, rawTarget) {
-  const guess = cleanText(rawGuess);
-  const target = cleanText(rawTarget);
-  if (!guess || !target) return false;
-  if (guess === target) return true;
-  const compactGuess = guess.replace(/\s/g, "");
-  const compactTarget = target.replace(/\s/g, "");
-  if (compactGuess === compactTarget) return true;
-  const targetWords = target.split(" ");
-  if (targetWords.length > 1 && !guess.includes(" ") && guess.length >= 5) {
-    const lastWord = targetWords[targetWords.length - 1];
-    if (editDistance(guess, lastWord) <= 1) return true;
-  }
-  const maxEdits = compactTarget.length >= 10 ? 3
-    : compactTarget.length >= 7 ? 2
-    : compactTarget.length >= 4 ? 1
-    : 0;
-  return maxEdits > 0 && editDistance(compactGuess, compactTarget) <= maxEdits;
-}
 
 export const practiceTopics = topicGroups.map(({ id, label, description, categories }) => ({
   id, label, description, categories,
