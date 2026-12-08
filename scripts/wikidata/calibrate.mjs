@@ -17,7 +17,7 @@ const OVERRIDES = {
   '【entity-nba-teams¦canonical_name=NBA】': { split: [20, 30, 30, 20], note: 'Only 30 teams, need bigger Tier 1 or 【entity-Lakers¦canonical_name=Lakers】/【entity-Celtics¦canonical_name=Celtics】 only' },
   'nba-mvp': { split: [15, 25, 35, 25] },
   'nba-finals-mvp': { split: [15, 25, 35, 25] },
-  '【entity-ballon-dor-men¦canonical_name=Ballon d'Or】': { split: [10, 20, 35, 35], note: '【entity-Messi¦canonical_name=Messi】/【entity-Ronaldo¦canonical_name=Ronaldo】 dominate, push more to Tier 4' },
+  '【entity-ballon-dor-men¦canonical_name=Ballon dOr】': { split: [10, 20, 35, 35], note: '【entity-Messi¦canonical_name=Messi】/【entity-Ronaldo¦canonical_name=Ronaldo】 dominate, push more to Tier 4' },
   'english-league-champions': { split: [15, 25, 35, 25], note: 'Fixed list, use title for pageviews' },
   'atp-world-no-1': { split: [15, 25, 35, 25], note: 'Fixed list, 29 players' },
   'ghibli-films': { split: [20, 30, 30, 20], note: 'Films: use sitelinks not pageviews if Totoro spikes' },
