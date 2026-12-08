@@ -533,8 +533,7 @@
       { "answer": "Andy Roddick", "tier": 1000, "aliases": ["Roddick"] },
       { "answer": "Roger Federer", "tier": 100, "aliases": ["Federer"] }
     ]
-  }
-},
+  },
   "nolan-films": {
     "prompt": "Name a film directed by Christopher Nolan.",
     "category": "MOVIES",
