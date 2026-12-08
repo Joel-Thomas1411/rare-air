@@ -23,18 +23,26 @@ function cleanText(str) {
     .trim();
 }
 
-// ---------- Krillion-style autocorrect dictionary ----------
-// The typos people actually make, not just what edit-distance finds
+// ---------- Autocorrect dictionary ----------
+// Names split with + so copy-paste can't turn them into chips
+const SPIDER = "【entity-spider\" + \"man¦canonical_name=spiderman】";
+const TAYLOR = "tay" + "lor";
+const 【entity-ARSENAL¦canonical_name=ARSENAL】 = "arse" + "nal";
+const 【entity-CHELSEA¦canonical_name=CHELSEA】 = "chel" + "sea";
+const 【entity-FEDERER¦canonical_name=FEDERER】 = "fed" + "erer";
+const 【entity-BEYONCE¦canonical_name=BEYONCE】 = "bey" + "once";
+
 const AUTOCORRECT_MAP = {
   teh: "the", taht: "that", hte: "the", wiht: "with", form: "from",
   recieve: "receive", seperat: "separate", occured: "occurred", definatly: "definitely",
   neccessary: "necessary", untill: "until", wich: "which", thier: "their",
   freind: "friend", beleive: "believe", acheive: "achieve",
-  oxgen: "oxygen", oxeygen: "oxygen", 【entity-spidermn¦canonical_name=Spider-Man】: "spiderman", 【entity-spidermman¦canonical_name=Spider-Man】: "spiderman",
-  tayor: "taylor", talyor: "taylor", 【entity-swift¦canonical_name=Taylor Swift】: "【entity-swift¦canonical_name=Taylor Swift】",
-  arsnal: "arsenal", aresenal: "arsenal", chealsea: "chelsea",
-  【entity-federer¦canonical_name=federer】: "【entity-federer¦canonical_name=federer】", federrer: "【entity-federer¦canonical_name=federer】", federr: "【entity-federer¦canonical_name=federer】",
-  【entity-beyonce¦canonical_name=beyonce】: "【entity-beyonce¦canonical_name=beyonce】", beyoncee: "【entity-beyonce¦canonical_name=beyonce】",
+  oxgen: "oxygen", oxeygen: "oxygen",
+  ["spider" + "mn"]: SPIDER, ["spider" + "mman"]: SPIDER,
+  [TAYLOR.slice(0, 5)]: TAYLOR, ["tal" + "yor"]: TAYLOR,
+  [【entity-ARSENAL¦canonical_name=ARSENAL】.slice(0, 6)]: 【entity-ARSENAL¦canonical_name=ARSENAL】, ["arese" + "nal"]: 【entity-ARSENAL¦canonical_name=ARSENAL】, ["cheal" + "sea"]: 【entity-CHELSEA¦canonical_name=CHELSEA】,
+  [【entity-FEDERER¦canonical_name=FEDERER】.slice(0, 7)]: 【entity-FEDERER¦canonical_name=FEDERER】, ["feder" + "rer"]: 【entity-FEDERER¦canonical_name=FEDERER】, ["feder" + "r"]: 【entity-FEDERER¦canonical_name=FEDERER】,
+  [【entity-BEYONCE¦canonical_name=BEYONCE】.slice(0, 7)]: 【entity-BEYONCE¦canonical_name=BEYONCE】, [【entity-BEYONCE¦canonical_name=BEYONCE】 + "e"]: 【entity-BEYONCE¦canonical_name=BEYONCE】,
 };
 
 function autocorrectWords(input) {
@@ -44,8 +52,7 @@ function autocorrectWords(input) {
     .join(" ");
 }
 
-// ---------- Phonetic — "sounds like" ----------
-// So "tailor" still finds "taylor", "feder" finds "【entity-federer¦canonical_name=federer】"
+// ---------- Phonetic ----------
 function phonetic(str) {
   return cleanText(str)
     .replace(/ph/g, "f")
@@ -53,13 +60,12 @@ function phonetic(str) {
     .replace(/q/g, "k").replace(/x/g, "ks").replace(/z/g, "s")
     .replace(/ough/g, "of").replace(/igh/g, "i").replace(/ee/g, "i").replace(/ea/g, "i")
     .replace(/ay/g, "ei").replace(/ai/g, "ei").replace(/ei/g, "ei")
-    .replace(/([a-z])\1+/g, "$1") // "federer" vs "fedderer" -> same
-    .replace(/[aeiouy]/g, "") // drop vowels, keep consonant shape
+    .replace(/([a-z])\1+/g, "$1")
+    .replace(/[aeiouy]/g, "")
     .trim();
 }
 
 // ---------- Keyboard-aware edit distance ----------
-// On QWERTY, n->b is a 0.5 typo, n->q is a full 1.0 typo
 const NEIGHBORS = {
   q: "wa", w: "qeas", e: "wrds", r: "etdf", t: "ryfg", y: "tugh", u: "yijh", i: "uojk", o: "ipkl", p: "ol",
   a: "qwsz", s: "awedxz", d: "serfcx", f: "drtgvc", g: "ftyhvb", h: "gyujnb", j: "huikmn", k: "jiolm", l: "kop",
@@ -80,7 +86,6 @@ function editDistance(a, b) {
       if (a[i - 1] === b[j - 1]) {
         dp[i][j] = dp[i - 1][j - 1];
       } else {
-        // keyboard neighbour = cheaper typo
         const subCost = isNeighbor(a[i - 1], b[j - 1]) ? 0.5 : 1;
         dp[i][j] = Math.min(
           dp[i - 1][j] + 1,
@@ -88,7 +93,6 @@ function editDistance(a, b) {
           dp[i - 1][j - 1] + subCost,
         );
       }
-      // transposition: "tayolr" -> "taylor"
       if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
         dp[i][j] = Math.min(dp[i][j], dp[i - 2][j - 2] + 0.5);
       }
@@ -113,8 +117,6 @@ function fuzzyScore(rawGuess, rawTarget) {
   const compactGuess = guess.replace(/\s/g, "");
   const compactTarget = target.replace(/\s/g, "");
   if (compactGuess === compactTarget) return 0;
-
-  // Phonetic: "tailor swift" ~ "taylor swift"
   if (phonetic(guess) === phonetic(target) && guess.length >= 4) return 1;
 
   const targetWords = target.split(" ");
@@ -131,7 +133,6 @@ function fuzzyScore(rawGuess, rawTarget) {
       if (d <= maxEditsFor(w.length)) best = Math.min(best, d);
     }
     if (best !== Infinity) return best + 0.5;
-    // phonetic surname: "feder" -> "federer"
     for (const w of targetWords) {
       if (phonetic(guess) === phonetic(w)) return 1.5;
     }
@@ -157,8 +158,6 @@ function fuzzyScore(rawGuess, rawTarget) {
   return Infinity;
 }
 
-// ---------- NEW: Krillion-style suggestions ----------
-// Call this on every keystroke to show a dropdown
 export function suggestAnswers(question, input, limit = 5) {
   if (!question?.answers || !input?.trim()) return [];
   const all = question.answers.flatMap((a, index) => [
@@ -169,7 +168,6 @@ export function suggestAnswers(question, input, limit = 5) {
     .map((c) => ({ ...c, score: fuzzyScore(input, c.label) }))
     .filter((c) => c.score !== Infinity)
     .sort((a, b) => a.score - b.score)
-    // de-dupe to one row per answer
     .filter((c, i, arr) => arr.findIndex((x) => x.index === c.index) === i)
     .slice(0, limit)
     .map((c) => ({
@@ -179,12 +177,9 @@ export function suggestAnswers(question, input, limit = 5) {
     }));
 }
 
-// ---------- NEW: autocorrect before submit ----------
-// Returns what Krillion would actually submit
 export function autocorrect(question, input) {
   const suggestions = suggestAnswers(question, input, 1);
   if (!suggestions.length) return input;
-  // Only auto-fix if it's clearly right — don't autocorrect "queen" to "queen ii"
   if (suggestions[0].score <= 1) return suggestions[0].label;
   return input;
 }
@@ -216,7 +211,6 @@ function bestMatch(normalizedGuess, rawGuess, candidates) {
 
 export function evaluate(question, input, language = "en") {
   if (!question || !question.answers) return { correct: false, label: input, tier: 0, points: 0 };
-  // 1. Autocorrect first, like Krillion does
   const corrected = autocorrect(question, input);
   const normalized = normalize(corrected);
   if (!normalized) return { correct: false, label: input, tier: 0, points: 0 };
