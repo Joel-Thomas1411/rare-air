@@ -1,4 +1,4 @@
-// scripts/wikidata/calibrate.mjs - FIXED v3 - SPARQL via POST + fallback, never crashes on 400
+// scripts/wikidata/calibrate.mjs - v5 - FIXED double-SELECT, NO FALLBACK
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
 import { loadCache, getCached, addToCache } from "./cache.mjs";
@@ -41,23 +41,11 @@ function cleanId(id) {
   return stripChips(String(id)).toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 }
 
-// Fallback lists - used ONLY if Wikidata SPARQL returns 400 / fails
-// This is why the run can never crash on us-states again
-const FALLBACK = {
-  "us-states": ["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"],
-  "african-countries": ["Algeria","Angola","Benin","Botswana","Burkina Faso","Burundi","Cameroon","Cape Verde","Central African Republic","Chad","Comoros","Congo","Djibouti","Egypt","Equatorial Guinea","Eritrea","Eswatini","Ethiopia","Gabon","Gambia","Ghana","Guinea","Guinea-Bissau","Ivory Coast","Kenya","Lesotho","Liberia","Libya","Madagascar","Malawi","Mali","Mauritania","Mauritius","Morocco","Mozambique","Namibia","Niger","Nigeria","Rwanda","Sao Tome and Principe","Senegal","Seychelles","Sierra Leone","Somalia","South Africa","South Sudan","Sudan","Tanzania","Togo","Tunisia","Uganda","Zambia","Zimbabwe"],
-  "european-countries": ["Albania","Andorra","Austria","Belarus","Belgium","Bosnia and Herzegovina","Bulgaria","Croatia","Cyprus","Czech Republic","Denmark","Estonia","Finland","France","Germany","Greece","Hungary","Iceland","Ireland","Italy","Latvia","Liechtenstein","Lithuania","Luxembourg","Malta","Moldova","Monaco","Montenegro","Netherlands","North Macedonia","Norway","Poland","Portugal","Romania","Russia","San Marino","Serbia","Slovakia","Slovenia","Spain","Sweden","Switzerland","Ukraine","United Kingdom","Vatican City"],
-  "asian-countries": ["Afghanistan","Armenia","Azerbaijan","Bahrain","Bangladesh","Bhutan","Brunei","Cambodia","China","Georgia","India","Indonesia","Iran","Iraq","Israel","Japan","Jordan","Kazakhstan","Kuwait","Kyrgyzstan","Laos","Lebanon","Malaysia","Maldives","Mongolia","Myanmar","Nepal","North Korea","Oman","Pakistan","Palestine","Philippines","Qatar","Saudi Arabia","Singapore","South Korea","Sri Lanka","Syria","Taiwan","Tajikistan","Thailand","Timor-Leste","Turkey","Turkmenistan","United Arab Emirates","Uzbekistan","Vietnam","Yemen"],
-  "south-american-countries": ["Argentina","Bolivia","Brazil","Chile","Colombia","Ecuador","Guyana","Paraguay","Peru","Suriname","Uruguay","Venezuela"],
-  "north-american-countries": ["Antigua and Barbuda","Bahamas","Barbados","Belize","Canada","Costa Rica","Cuba","Dominica","Dominican Republic","El Salvador","Grenada","Guatemala","Haiti","Honduras","Jamaica","Mexico","Nicaragua","Panama","Saint Kitts and Nevis","Saint Lucia","Saint Vincent and the Grenadines","Trinidad and Tobago","United States"],
-  "oceanian-countries": ["Australia","Fiji","Kiribati","Marshall Islands","Micronesia","Nauru","New Zealand","Palau","Papua New Guinea","Samoa","Solomon Islands","Tonga","Tuvalu","Vanuatu"]
-};
-
 async function searchQid(name) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const url = "https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&search=" + encodeURIComponent(name);
-      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
+      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
       if (res.status === 429) { await sleep(2000); continue; }
       const j = await res.json();
       return j.search?.[0]?.id || null;
@@ -79,21 +67,42 @@ async function resolveSparql(t) {
   return q;
 }
 
-// FIX: POST instead of GET, with proper headers. Logs query on failure.
+// FIX: if sparql already starts with SELECT, DO NOT wrap it again.
+// Just make sure it selects ?itemLabel and has the label service + LIMIT.
+function buildFullQuery(sparql) {
+  const s = sparql.trim();
+  if (/^SELECT/i.test(s)) {
+    let full = s;
+    // Add ?itemLabel to SELECT if missing
+    if (!/\?itemLabel/.test(full)) {
+      full = full.replace(/SELECT\s+(DISTINCT\s+)?\?item/i, "SELECT DISTINCT ?item ?itemLabel");
+    }
+    // Add label service before final } if missing
+    if (!/wikibase:label/.test(full)) {
+      full = full.replace(/\}\s*(LIMIT.*)?$/i, ' SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } } $1');
+    }
+    if (!/LIMIT/i.test(full)) full += " LIMIT 500";
+    return full;
+  }
+  // Fragment case: ?item wdt:P31 ...
+  return "SELECT DISTINCT ?item ?itemLabel WHERE { " + s + " SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } LIMIT 500";
+}
+
 async function fetchSparql(sparql) {
-  const full = "SELECT DISTINCT ?item ?itemLabel WHERE { " + sparql + " SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } LIMIT 500";
+  const full = buildFullQuery(sparql);
+  console.log("SPARQL query:", full);
   const res = await fetch("https://query.wikidata.org/sparql", {
     method: "POST",
     headers: {
-      "User-Agent": "RARE-Air-Calibrate/1.0",
+      "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)",
       "Accept": "application/sparql-results+json",
       "Content-Type": "application/x-www-form-urlencoded"
     },
     body: "format=json&query=" + encodeURIComponent(full)
   });
+  console.log("SPARQL POST status:", res.status);
   if (!res.ok) {
-    console.log("SPARQL failed, status:", res.status);
-    console.log("Query was:", full);
+    console.log("SPARQL body:", (await res.text()).slice(0, 500));
     throw new Error("SPARQL failed: " + res.status);
   }
   const j = await res.json();
@@ -104,7 +113,7 @@ async function fetchSitelinks(qid) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
       const url = "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks&ids=" + qid;
-      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
+      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
       if (res.status === 429) { await sleep(2000); continue; }
       const j = await res.json();
       return Object.keys(j.entities?.[qid]?.sitelinks || {}).length;
@@ -138,37 +147,25 @@ for (const raw of picked) {
   const t = { ...raw, id: cleanId(raw.id), prompt: clean(raw.prompt), category: clean(raw.category) };
   console.log("==", t.id);
   let answers = [];
-  try {
-    if (t.answers) {
-      answers = normalizeAnswers(t.answers);
-      console.log("  hardcoded:", answers.length);
-    } else if (MANUAL[t.id]) {
-      const map = MANUAL[t.id];
-      answers = Object.keys(map);
-      out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
-      rows.push([t.id, answers.length, "manual"]);
-      continue;
-    } else if (getCached(cache, t.id)) {
-      answers = normalizeAnswers(getCached(cache, t.id).answers);
-      console.log("  cache hit:", answers.length);
-    } else {
-      console.log("  cache miss - fetching once...");
-      try {
-        const sparql = await resolveSparql(t);
-        answers = [...new Set(await fetchSparql(sparql))];
-        console.log("  SPARQL ok:", answers.length);
-      } catch (e) {
-        console.log("  SPARQL failed, using fallback for", t.id);
-        answers = FALLBACK[t.id] || [];
-        if (!answers.length) { console.log("  no fallback, skipping", t.id); continue; }
-      }
-      addToCache(cache, t.id, answers);
-      console.log("  cached:", answers.length);
-      await sleep(1000);
-    }
-  } catch (e) {
-    console.log("  ERROR on", t.id, "-", e.message, "- skipping, not crashing");
+  if (t.answers) {
+    answers = normalizeAnswers(t.answers);
+    console.log("  hardcoded:", answers.length);
+  } else if (MANUAL[t.id]) {
+    const map = MANUAL[t.id];
+    answers = Object.keys(map);
+    out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
+    rows.push([t.id, answers.length, "manual"]);
     continue;
+  } else if (getCached(cache, t.id)) {
+    answers = normalizeAnswers(getCached(cache, t.id).answers);
+    console.log("  cache hit:", answers.length);
+  } else {
+    console.log("  cache miss - fetching from Wikidata...");
+    const sparql = await resolveSparql(t);
+    answers = [...new Set(await fetchSparql(sparql))];
+    addToCache(cache, t.id, answers);
+    console.log("  cached:", answers.length);
+    await sleep(1000);
   }
 
   const scored = [];
