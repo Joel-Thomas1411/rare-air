@@ -1,31 +1,29 @@
-import manifest from "../content/routes.json" with { type: "json" };
 import { questions, practiceTopics } from "./questions.js";
 
-const bank = new Map(questions.map((question) => [question.id, question]));
-export const chapterRoutes = manifest.routes.map((route) => {
-  const topic = practiceTopics.find((topic) => topic.id === route.id);
-  if (!topic) throw new Error("Unknown chapter route: " + route.id);
-  const chapters = route.chapters.map((chapter, index) => {
-    if (
-      chapter.questions.length !== 5 ||
-      chapter.questions.some((id) => !bank.has(id)) ||
-      new Set(chapter.questions).size !== 5
-    ) {
-      throw new Error("Invalid or repeated chapter question: " + chapter.id);
-    }
-    return {
-      id: chapter.id,
-      number: index + 1,
-      questionIds: chapter.questions,
-    };
-  });
+function chunk(arr, size) {
+  const out = [];
+  for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));
+  return out;
+}
+
+export const chapterRoutes = practiceTopics.map((topic) => {
+  const topicQuestions = questions.filter((q) =>
+    topic.categories.includes(q.category)
+  );
+  const chapters = chunk(topicQuestions, 5).map((group, index) => ({
+    id: `${topic.id}-${String(index + 1).padStart(2, "0")}`,
+    number: index + 1,
+    questionIds: group.map((q) => q.id),
+  }));
   return {
-    id: route.id,
+    id: topic.id,
     label: topic.label,
     description: topic.description,
     chapters,
   };
 });
+
+const bank = new Map(questions.map((question) => [question.id, question]));
 
 export function chapterInfo(id) {
   for (const route of chapterRoutes) {
