@@ -148,7 +148,14 @@ export function initRelay({
     }
   }
   function updateControls() {
-    const selfTurn = room?.status === "playing" && room.self === room.current;
+    const selfPlayer = room?.players.find((p) => p.id === room.self);
+    const selfTurn =
+      room?.status === "playing" &&
+      selfPlayer &&
+      !selfPlayer.left &&
+      selfPlayer.hearts > 0 &&
+      !selfPlayer.submitted;
+
     for (const control of dialog.querySelectorAll(
       "button[data-action], input",
     )) {
@@ -387,7 +394,8 @@ export function initRelay({
     field.setAttribute("aria-label", t("Pilots in this room"));
     for (const player of room.players) {
       const card = node("article", undefined, "relay-pilot");
-      if (player.id === room.current) card.classList.add("active");
+      if (player.submitted) card.classList.add("active");
+
       if (player.left || player.hearts === 0) card.classList.add("grounded");
       const sky = node("div", undefined, "relay-pilot-sky");
       const balloon = node("img");
@@ -419,7 +427,14 @@ export function initRelay({
           "relay-pilot-score",
         ),
       );
-      card.append(node("small", t`Heart charge ${player.charge || 0}/1,500`));
+      card.append(
+        node(
+          "small",
+          player.submitted ? "✓ Locked in" : "Flying...",
+          "relay-pilot-status",
+        ),
+      );
+
       if (player.id === room.self) card.append(node("small", t("You")));
       else
         card.append(
@@ -498,8 +513,8 @@ export function initRelay({
     dialog.append(rules());
   }
   function play() {
-    const pilot = room.players.find((player) => player.id === room.current);
-    const mine = room.current === room.self;
+    const pilot = room.players.find((player) => player.id === room.self);
+    const mine = Boolean(pilot && !pilot.left && pilot.hearts > 0 && !pilot.submitted);
     const status = node("div", undefined, "relay-stage");
     const timer = node("div", undefined, "relay-timer");
     const seconds = node("strong");
@@ -514,9 +529,12 @@ export function initRelay({
     question.dir = "auto";
     const turn = node(
       "p",
-      mine ? t("Your turn. Catch the breeze.") : t`${pilot.name} is flying.`,
+      mine
+        ? t("Everyone fly! Catch the breeze.")
+        : t("Locked in! Waiting for other pilots..."),
       "relay-turn",
     );
+
     dialog.append(status, question, turn);
     const form = node("form", undefined, "relay-answer-form");
     const label = node("label", t("Your answer"), "sr-only");
