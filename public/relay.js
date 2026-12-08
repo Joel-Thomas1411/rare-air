@@ -633,6 +633,7 @@ export function initRelay({
     paintedTurn = room?.turn;
     paintedCode = room?.code;
     clearInterval(clock);
+    dialog.replaceChildren(shell());
     dialog.dataset.status = room?.status || "setup";
 
     if (!room) setup();
