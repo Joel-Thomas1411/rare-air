@@ -5,7 +5,7 @@
 // Format per template:
 //   "us-states": {
 //     "updated": "2026-12-08T...",
- //     "answers": [
+//     "answers": [
 //       { "label": "California", "sitelinks": 312, "pageviews": 182340, "articleTitle": "California", "aliases": [] }
 //     ]
 //   }
@@ -24,7 +24,6 @@ function readRaw() {
 }
 
 function normaliseEntry(entry) {
-  // Accept old formats: array of strings, array of { answer }, or { answers: [...] }
   if (Array.isArray(entry)) {
     return { answers: entry, updated: null };
   }
@@ -83,7 +82,6 @@ export function addToCache(cache, id, answers) {
     }).filter((a) => a.label),
   };
   fs.mkdirSync(path.dirname(PATH), { recursive: true });
-  // Write atomically so a crashed run can't corrupt the cache
   const tmp = PATH + ".tmp";
   fs.writeFileSync(tmp, JSON.stringify(cache, null, 2));
   fs.renameSync(tmp, PATH);
