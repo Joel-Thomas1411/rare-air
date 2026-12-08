@@ -221,7 +221,7 @@ for (const raw of picked) {
     rows.push([t.id, answers.length, "manual"]);
     continue;
   } else if (t.answers) {
-    const answers = [...new Set(t.answers.map(a => typeof a === "string" ? normalise(a) : normalise(a.answer ?? a.text ?? ""))).filter(Boolean))];
+    const answers = [...new Set(t.answers.map(a => typeof a === "string" ? normalise(a) : normalise(a.answer ?? a.text ?? "")))].filter(Boolean);
     scored = answers.map(a => ({ answer: a, tier: 250, sitelinks: 0, pageviews: 0 }));
     console.log("  hardcoded:", scored.length);
   } else if (getCached(cache, t.id)) {
