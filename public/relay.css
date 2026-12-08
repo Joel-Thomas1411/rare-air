@@ -3,11 +3,11 @@
 #relay-dialog {
   width: min(860px, calc(100vw - 28px)); max-height: calc(100dvh - 32px);
   padding: clamp(20px, 4vw, 40px); color: #163b47;
-  background: linear-gradient(150deg, #f7f5eaeF, #e0eff1f5);
+  background: rgba(255, 253, 245, 0.56); backdrop-filter: blur(18px) saturate(1.2);
   border: 1px solid #fff9; border-radius: 28px;
   box-shadow: 0 28px 100px #10384455; overflow-y: auto;
 }
-#relay-dialog::backdrop { background: #123a4555; backdrop-filter: blur(8px); }
+#relay-dialog::backdrop { background: rgba(18, 58, 69, 0.12); backdrop-filter: blur(2px); }
 .relay-header { display: flex; align-items: start; justify-content: space-between; gap: 20px; }
 .relay-header h2 { font: 700 clamp(32px, 6vw, 52px)/1.05 "Bricolage Grotesque", sans-serif; margin: 8px 0 16px; letter-spacing: -.04em; }
 .relay-close { border: 1px solid #173e4720; border-radius: 50%; width: 36px; height: 36px; background: #fff6; color: inherit; font-size: 26px; }
@@ -23,10 +23,10 @@
 .relay-room-code > span { font-size: 12px; }
 .relay-room-code > strong { font-size: 28px; letter-spacing: .12em; direction: ltr; }
 .relay-fleet { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 8px; margin: 18px 0 24px; }
-.relay-pilot { position: relative; min-width: 0; display: flex; flex-direction: column; align-items: center; padding: 8px 8px 12px; border: 1px solid #1d4c5810; border-radius: 20px; background: #ffffff44; transition: background .3s, border-color .3s; }
-.relay-pilot.active { background: #fff9; border-color: #db865d; box-shadow: 0 4px 16px #db865d20; }
+.relay-pilot { position: relative; min-width: 0; display: flex; flex-direction: column; align-items: center; padding: 8px 8px 12px; border: 1px solid #1d4c5810; border-radius: 24px; background: rgba(255, 255, 255, 0.72); transition: background .3s, border-color .3s; }
+.relay-pilot.active { background: #fffdf5; transform: translateY(-4px);; border-color: #db865d; box-shadow: 0 4px 16px #db865d20; }
 .relay-pilot.grounded { opacity: .45; }
-.relay-pilot-sky { position: relative; height: 116px; width: 100%; border-bottom: 1px solid #1d4c5815; margin-bottom: 10px; background: radial-gradient(ellipse at 50% 80%, #d2e6e8, transparent 65%); }
+.relay-pilot-sky { position: relative; height: 165px; width: 100%; border-bottom: 1px solid #1d4c5815; margin-bottom: 10px; background: radial-gradient(ellipse at 50% 80%, #d2e6e8, transparent 65%); }
 .relay-pilot img { position: absolute; left: calc(50% - 23px); width: 46px; height: 72px; object-fit: contain; transition: bottom 1s ease; filter: drop-shadow(2px 5px 4px #173c4722); }
 .relay-pilot strong { font-size: 13px; overflow-wrap: anywhere; text-align: center; }
 .relay-hearts { color: #ca704f; letter-spacing: 3px; font-size: 17px; margin: 7px 0 3px; }
@@ -35,17 +35,17 @@
 .relay-rank { margin-top: 10px; font-size: 13px; }
 .relay-rules { margin: 20px 0; border-top: 1px solid #173b471b; padding-top: 14px; font-size: 13px; }
 .relay-rules summary { cursor: pointer; }
-.relay-stage { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid #173b471b; padding-top: 14px; font-size: 12px; }
+.relay-stage { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: rgba(255, 255, 255, 0.72); border-radius: 999px; padding: 8px 18px; border-top: 0; font-size: 12px; }
 .relay-timer { display: flex; align-items: baseline; gap: 6px; font-variant-numeric: tabular-nums; }
 .relay-timer strong { font-size: 32px; line-height: 1; }
 .relay-timer.urgent { color: #b24b31; }
 .relay-question { font: 600 clamp(21px, 4vw, 30px)/1.3 "Bricolage Grotesque", sans-serif; margin: 18px 0 10px; text-wrap: balance; }
-.relay-turn { margin: 0; font-weight: 600; font-size: 13px; }
+.relay-turn {margin: 0 0 14px; display: inline-block; padding: 5px 14px; border-radius: 999px; background: rgba(202, 97, 73, 0.14); color: #9e3f29; font-weight: 600; font-size: 13px; }
 .relay-answer-form { display: flex; gap: 10px; }
 .relay-answer-form input { flex: 1; }
 .relay-used { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 14px 0; font-size: 12px; }
 .relay-used > span:first-child { margin-inline-end: 6px; opacity: .7; }
-.relay-answer-chip { padding: 5px 9px; background: #fff7; border: 1px solid #173b4715; border-radius: 20px; }
+.relay-answer-chip { padding: 5px 9px; background: rgba(255, 255, 255, 0.85); border: 1px solid #173b4715; border-radius: 20px; }
 .relay-event { font-size: 12px; min-height: 1.5em; }
 .relay-leave { border: 0; padding: 10px 0; background: transparent; color: inherit; text-decoration: underline; font-size: 12px; }
 .relay-feedback { min-height: 1.5em; margin: 10px 0 0; font-size: 13px; color: #944d35; }
