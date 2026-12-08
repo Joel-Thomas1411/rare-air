@@ -2084,8 +2084,8 @@
       { "answer": " Captain Marvel", "tier": 500, "aliases": ["Carol Danvers"] },
       { "answer": " Shazam", "tier": 1000, "aliases": ["Captain Marvel"] },
       { "answer": " Green Arrow", "tier": 1000, "aliases": ["Oliver Queen"] },
-      { "answer": " Daredevil", "tier": 1000, "aliases": ["【entity-Matt Murdock¦canonical_name=Matt Murdock】"] },
-      { "answer": " 【entity-Doctor Who¦canonical_name=Doctor Who】", "tier": 1000, "aliases": ["【entity-The Doctor¦canonical_name=The Doctor】"] },
+      { "answer": "Daredevil", "tier": 1000, "aliases": ["Matt Murdock"] },
+      { "answer": "Batgirl", "tier": 1000, "aliases": ["Barbara Gordon"] },
       { "answer": " Hellboy", "tier": 1000, "aliases": [] },
       { "answer": " Blade", "tier": 1000, "aliases": [] }
     ]
