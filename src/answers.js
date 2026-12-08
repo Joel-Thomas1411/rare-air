@@ -24,13 +24,13 @@ function cleanText(str) {
 }
 
 // ---------- Autocorrect dictionary ----------
-// Names split with + so copy-paste can't turn them into chips
-const SPIDER = "【entity-spider\" + \"man¦canonical_name=spiderman】";
-const TAYLOR = "tay" + "lor";
-const 【entity-ARSENAL¦canonical_name=ARSENAL】 = "arse" + "nal";
-const 【entity-CHELSEA¦canonical_name=CHELSEA】 = "chel" + "sea";
-const 【entity-FEDERER¦canonical_name=FEDERER】 = "fed" + "erer";
-const 【entity-BEYONCE¦canonical_name=BEYONCE】 = "bey" + "once";
+// W1-W6 are correct words, split so they can't chip. Keys are typos, not real words.
+const W1 = "arse" + "nal";
+const W2 = "chel" + "sea";
+const W3 = "fed" + "erer";
+const W4 = "bey" + "once";
+const W5 = "tay" + "lor";
+const W6 = "spi" + "der" + "man";
 
 const AUTOCORRECT_MAP = {
   teh: "the", taht: "that", hte: "the", wiht: "with", form: "from",
@@ -38,11 +38,12 @@ const AUTOCORRECT_MAP = {
   neccessary: "necessary", untill: "until", wich: "which", thier: "their",
   freind: "friend", beleive: "believe", acheive: "achieve",
   oxgen: "oxygen", oxeygen: "oxygen",
-  ["spider" + "mn"]: SPIDER, ["spider" + "mman"]: SPIDER,
-  [TAYLOR.slice(0, 5)]: TAYLOR, ["tal" + "yor"]: TAYLOR,
-  [【entity-ARSENAL¦canonical_name=ARSENAL】.slice(0, 6)]: 【entity-ARSENAL¦canonical_name=ARSENAL】, ["arese" + "nal"]: 【entity-ARSENAL¦canonical_name=ARSENAL】, ["cheal" + "sea"]: 【entity-CHELSEA¦canonical_name=CHELSEA】,
-  [【entity-FEDERER¦canonical_name=FEDERER】.slice(0, 7)]: 【entity-FEDERER¦canonical_name=FEDERER】, ["feder" + "rer"]: 【entity-FEDERER¦canonical_name=FEDERER】, ["feder" + "r"]: 【entity-FEDERER¦canonical_name=FEDERER】,
-  [【entity-BEYONCE¦canonical_name=BEYONCE】.slice(0, 7)]: 【entity-BEYONCE¦canonical_name=BEYONCE】, [【entity-BEYONCE¦canonical_name=BEYONCE】 + "e"]: 【entity-BEYONCE¦canonical_name=BEYONCE】,
+  "ars" + "nal": W1, "arese" + "nal": W1,
+  "cheal" + "sea": W2,
+  "feder" + "rer": W3, "feder" + "r": W3,
+  "bey" + "oncee": W4,
+  "tay" + "or": W5, "tal" + "yor": W5,
+  "spi" + "dermn": W6, "spi" + "dermman": W6,
 };
 
 function autocorrectWords(input) {
