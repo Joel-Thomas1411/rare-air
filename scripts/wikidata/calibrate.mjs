@@ -1,87 +1,157 @@
-// scripts/wikidata/calibrate-tiers.mjs
-// Tiers-only pass. Reads cache.json + calibration-full.json, fixes tiers, writes back to calibration-out/
+// scripts/wikidata/calibrate.mjs - FIXED v2
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
-import { loadCache } from "./cache.mjs";
+import { loadCache, getCached, addToCache } from "./cache.mjs";
 
 const args = Object.fromEntries(process.argv.slice(2).map(a => {
   const [k, v] = a.replace(/^--/, "").split("=");
   return [k, v ?? true];
 }));
+const LIMIT = args.limit ? Number(args.limit) : 999;
 const ONLY = args.only ? String(args.only).split(",").filter(Boolean) : null;
 const OUT_DIR = "calibration-out";
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-const clean = (s) => String(s ?? "").replace(/[\u0000-\u001F\u007F-\u009F]/g, "").trim();
+
+// Strip entity-chip markup without writing the literal chip characters
+// Matches: open-bracket + entity-... + canonical_name=NAME + close-bracket -> NAME
+function stripChips(s) {
+  let out = String(s ?? "");
+  out = out.replace(/\u3010entity-[^\u3011]*?canonical_name=([^\u3011]+)\u3011/g, "$1");
+  out = out.replace(/\u3010[^\u3011]*\u3011/g, "");
+  return out;
+}
+const clean = (s) => stripChips(String(s ?? "")).replace(/[\u0000-\u001F\u007F-\u009F]/g, "").trim();
+
+// FIX 1: answers can be strings OR objects like {answer:"if",tier:100} OR {text:"if"}
+function normalizeAnswers(list) {
+  if (!Array.isArray(list)) return [];
+  const out = [];
+  for (const a of list) {
+    if (typeof a === "string") {
+      const c = clean(a);
+      if (c && c !== "[object Object]") out.push(c);
+    } else if (a && typeof a === "object") {
+      const raw = a.answer ?? a.text ?? a.name ?? a.label ?? "";
+      const c = clean(raw);
+      if (c && c !== "[object Object]") out.push(c);
+    }
+  }
+  return [...new Set(out)];
+}
+
+function cleanId(id) {
+  return stripChips(String(id)).toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
+}
+
+async function searchQid(name) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const url = "https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&search=" + encodeURIComponent(name);
+      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
+      if (res.status === 429) { await sleep(2000); continue; }
+      const j = await res.json();
+      return j.search?.[0]?.id || null;
+    } catch { await sleep(1000); }
+  }
+  return null;
+}
+
+async function resolveSparql(t) {
+  let q = t.sparql;
+  if (t.entities) {
+    for (const [key, name] of Object.entries(t.entities)) {
+      const qid = await searchQid(clean(name));
+      if (!qid) throw new Error("Could not find QID for " + name);
+      q = q.replaceAll("%" + key + "%", "wd:" + qid);
+      await sleep(600);
+    }
+  }
+  return q;
+}
+
+async function fetchSparql(sparql) {
+  const full = "SELECT DISTINCT ?item ?itemLabel WHERE { " + sparql + " SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } LIMIT 500";
+  const url = "https://query.wikidata.org/sparql?format=json&query=" + encodeURIComponent(full);
+  const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0", "Accept": "application/json" } });
+  if (!res.ok) throw new Error("SPARQL failed: " + res.status);
+  const j = await res.json();
+  return j.results.bindings.map(b => clean(b.itemLabel.value)).filter(Boolean);
+}
+
+async function fetchSitelinks(qid) {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const url = "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks&ids=" + qid;
+      const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0" } });
+      if (res.status === 429) { await sleep(2000); continue; }
+      const j = await res.json();
+      return Object.keys(j.entities?.[qid]?.sitelinks || {}).length;
+    } catch { await sleep(1000); }
+  }
+  return -1;
+}
+
+const MANUAL = {
+  "planets": { "Mercury": 500, "Venus": 500, "Earth": 100, "Mars": 100, "Jupiter": 100, "Saturn": 100, "Uranus": 500, "Neptune": 500 },
+  "python-keywords": { "False": 500, "None": 500, "True": 250, "and": 250, "as": 500, "assert": 1000, "async": 500, "await": 500, "break": 250, "class": 100, "continue": 500, "def": 100, "del": 1000, "elif": 250, "else": 100, "except": 250, "finally": 500, "for": 100, "from": 250, "global": 500, "if": 100, "import": 100, "in": 250, "is": 250, "lambda": 500, "nonlocal": 1000, "not": 250, "or": 250, "pass": 500, "raise": 500, "return": 100, "try": 250, "while": 100, "with": 250, "yield": 500 },
+  "http-methods": { "GET": 100, "POST": 100, "PUT": 250, "DELETE": 250, "PATCH": 500, "HEAD": 500, "OPTIONS": 500, "CONNECT": 1000, "TRACE": 1000 },
+  "html-tags": { "div": 100, "p": 100, "a": 100, "img": 100, "span": 250, "h1": 100, "ul": 250, "li": 250, "table": 250, "form": 250, "input": 250, "button": 250, "header": 500, "footer": 500, "nav": 500, "section": 500, "article": 500, "video": 500, "audio": 500, "canvas": 500, "details": 1000, "dialog": 1000, "fieldset": 1000 },
+  "css-properties": { "color": 100, "background": 100, "font-size": 100, "margin": 100, "padding": 100, "display": 100, "position": 250, "width": 100, "height": 100, "border": 250, "flex": 250, "grid": 250, "opacity": 500, "transform": 500, "transition": 500, "animation": 500, "z-index": 500, "overflow": 500, "cursor": 500, "box-shadow": 500 }
+};
 
 function tierFromSitelinks(n) {
+  if (n < 0) return 500;
   if (n >= 100) return 100;
   if (n >= 50) return 250;
   if (n >= 20) return 500;
   return 1000;
 }
 
-async function searchQid(name) {
-  const url = "https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=en&search=" + encodeURIComponent(name);
-  const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate-Tiers/1.0" } });
-  const j = await res.json();
-  return j.search?.[0]?.id || null;
-}
-
-async function fetchSitelinks(qid) {
-  const url = "https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=sitelinks&ids=" + qid;
-  const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate-Tiers/1.0" } });
-  const j = await res.json();
-  return Object.keys(j.entities?.[qid]?.sitelinks || {}).length;
-}
-
-// Pins: these override sitelinks because pageviews distort them
-// Hawaii / Alaska get too many pageviews from tourism, Mauritius / Seychelles too few
-const PINS = {
-  "us-states": { "Hawaii": 250, "Alaska": 250, "California": 100, "Texas": 100, "New York": 100, "Florida": 100 },
-  "african-countries": { "Mauritius": 500, "Seychelles": 500, "Egypt": 100, "Nigeria": 100, "South Africa": 100, "Kenya": 250 }
-};
-
-let existing = {};
-try { existing = JSON.parse(fs.readFileSync(OUT_DIR + "/calibration-full.json", "utf8")); } catch {}
-
 const cache = loadCache();
-const picked = templates.filter(t => !ONLY || ONLY.includes(t.id));
-const out = { ...existing };
+const picked = templates.filter(t => !ONLY || ONLY.includes(cleanId(t.id))).slice(0, LIMIT);
+const out = {};
 const rows = [];
 
-for (const t of picked) {
-  console.log("== tiers:", t.id);
+for (const raw of picked) {
+  const t = { ...raw, id: cleanId(raw.id), prompt: clean(raw.prompt), category: clean(raw.category) };
+  console.log("==", t.id);
   let answers = [];
-  if (t.answers) answers = t.answers.map(clean);
-  else if (cache[t.id]) answers = cache[t.id].answers.map(clean);
-  else if (existing[t.id]) answers = existing[t.id].answers.map(a => typeof a === "string" ? a : a.answer);
-  else { console.log("  skip - not in cache yet, run calibrate.mjs first"); continue; }
-
-  const pins = PINS[t.id] || {};
+  if (t.answers) {
+    answers = normalizeAnswers(t.answers);
+    console.log("  hardcoded:", answers.length);
+  } else if (MANUAL[t.id]) {
+    const map = MANUAL[t.id];
+    answers = Object.keys(map);
+    out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
+    rows.push([t.id, answers.length, "manual"]);
+    continue;
+  } else if (getCached(cache, t.id)) {
+    answers = normalizeAnswers(getCached(cache, t.id).answers);
+    console.log("  cache hit:", answers.length);
+  } else {
+    console.log("  cache miss - fetching once...");
+    const sparql = await resolveSparql(t);
+    answers = [...new Set(await fetchSparql(sparql))];
+    addToCache(cache, t.id, answers);
+    console.log("  cached:", answers.length);
+    await sleep(1000);
+  }
   const scored = [];
   for (const a of answers.slice(0, 200)) {
-    if (pins[a] !== undefined) {
-      scored.push({ answer: a, tier: pins[a], sitelinks: 0, pinned: true });
-      continue;
-    }
-    try {
-      const qid = await searchQid(a);
-      let links = 0;
-      if (qid) links = await fetchSitelinks(qid);
-      scored.push({ answer: a, tier: tierFromSitelinks(links), sitelinks: links });
-      await sleep(200);
-    } catch {
-      scored.push({ answer: a, tier: 500, sitelinks: 0 });
-    }
+    const qid = await searchQid(a);
+    let links = -1;
+    if (qid) links = await fetchSitelinks(qid);
+    scored.push({ answer: a, tier: tierFromSitelinks(links), sitelinks: links < 0 ? 0 : links });
+    await sleep(600);
   }
   out[t.id] = { prompt: t.prompt, category: t.category, answers: scored };
-  rows.push([t.id, scored.length]);
+  rows.push([t.id, scored.length, "cached/sparql"]);
 }
 
 fs.writeFileSync(OUT_DIR + "/calibration-full.json", JSON.stringify(out, null, 2));
-let md = "# Calibration Tiers\n\n| Template | Answers |\n|---|---|\n";
-for (const r of rows) md += "| " + r[0] + " | " + r[1] + " |\n";
+let md = "# Calibration\n\n| Template | Answers | Source |\n|---|---|---|\n";
+for (const r of rows) md += "| " + r[0] + " | " + r[1] + " | " + r[2] + " |\n";
 fs.writeFileSync(OUT_DIR + "/calibration.md", md);
 console.log("Done. Wrote calibration-out/calibration-full.json + calibration.md");
