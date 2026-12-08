@@ -1,6 +1,4 @@
-// scripts/wikidata/calibrate.mjs - v9 - BEST VERSION
-// Lists from Wikidata (complete), tiers from Wikipedia pageviews (what people actually read).
-// 1 SPARQL query per topic + batched pageviews (50 titles per request). No per-answer calls.
+// scripts/wikidata/calibrate.mjs - v10 - use real enwiki title for pageviews, absolute tier bands. No percentile forcing.
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
 import { loadCache, getCached, addToCache } from "./cache.mjs";
@@ -103,10 +101,11 @@ function extractInner(sparql) {
   return s;
 }
 
-// Lists from Wikidata. Also grab sitelinks as a backup signal if pageviews misses an article.
+// FIX: also fetch ?articleTitle - the real enwiki title, not the label.
+// New York (state), Georgia (U.S. state), Washington (state), The Gambia, etc.
 function buildFullQuery(sparql) {
   const inner = extractInner(sparql);
-  return "SELECT DISTINCT ?item ?itemLabel ?links WHERE { " + inner + " ?item wikibase:sitelinks ?links . SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?links) LIMIT 500";
+  return "SELECT DISTINCT ?item ?itemLabel ?links ?articleTitle WHERE { " + inner + " ?item wikibase:sitelinks ?links . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?articleTitle . } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?links) LIMIT 500";
 }
 
 async function fetchSparql(sparql) {
@@ -130,7 +129,7 @@ async function fetchSparql(sparql) {
   const items = j.results.bindings.map(b => {
     const uri = b.item?.value || "";
     const qid = uri.split("/").pop();
-    return { qid, label: clean(b.itemLabel?.value || ""), sitelinks: Number(b.links?.value || 0) };
+    return { qid, label: clean(b.itemLabel?.value || ""), sitelinks: Number(b.links?.value || 0), articleTitle: clean(b.articleTitle?.value || "") };
   }).filter(x => x.qid && /^Q\d+$/.test(x.qid));
 
   const broken = items.filter(x => /^Q\d+$/.test(x.label));
@@ -150,13 +149,11 @@ async function fetchSparql(sparql) {
     if (!label || /^Q\d+$/.test(label)) continue;
     if (seen.has(label.toLowerCase())) continue;
     seen.add(label.toLowerCase());
-    out.push({ qid: it.qid, label, sitelinks: it.sitelinks });
+    out.push({ qid: it.qid, label, sitelinks: it.sitelinks, articleTitle: it.articleTitle || label });
   }
   return out;
 }
 
-// NEW: pageviews in batches of 50 titles. Sum of last 30 days.
-// This is the tier signal. Sitelinks is only a backup if pageviews returns 0 / missing.
 async function fetchPageviewsBatch(titles) {
   const map = {};
   const chunks = [];
@@ -172,9 +169,8 @@ async function fetchPageviewsBatch(titles) {
           const j = await res.json();
           const m = {};
           for (const page of Object.values(j.query?.pages || {})) {
-            const title = page.title;
             const views = Object.values(page.pageviews || {}).reduce((a, b) => a + (b || 0), 0);
-            m[title] = views;
+            m[page.title] = views;
           }
           return m;
         } catch { await sleep(500); }
@@ -194,14 +190,22 @@ const MANUAL = {
   "css-properties": { "color": 100, "background": 100, "font-size": 100, "margin": 100, "padding": 100, "display": 100, "position": 250, "width": 100, "height": 100, "border": 250, "flex": 250, "grid": 250, "opacity": 500, "transform": 500, "transition": 500, "animation": 500, "z-index": 500, "overflow": 500, "cursor": 500, "box-shadow": 500 }
 };
 
-// Tier by pageviews percentile inside each topic. Backup to sitelinks if pageviews is 0.
-function assignTiers(scored) {
-  const sorted = [...scored].sort((a, b) => (b.pageviews || 0) - (a.pageviews || 0) || b.sitelinks - a.sitelinks);
-  const n = sorted.length;
-  for (let i = 0; i < n; i++) {
-    const p = n === 1 ? 0 : i / (n - 1);
-    sorted[i].tier = p < 0.30 ? 100 : p < 0.60 ? 250 : p < 0.85 ? 500 : 1000;
+// FIX: absolute bands, not percentile. 93k views should be 250/500, not forced to 1000.
+// If pageviews is 0 (article missing), fall back to sitelinks.
+function tierFor(item) {
+  const pv = item.pageviews || 0;
+  if (pv > 0) {
+    if (pv >= 150000) return 100;
+    if (pv >= 90000) return 250;
+    if (pv >= 60000) return 500;
+    return 1000;
   }
+  if (item.sitelinks >= 200) return 250;
+  if (item.sitelinks >= 100) return 500;
+  return 1000;
+}
+function assignTiers(scored) {
+  for (const s of scored) s.tier = tierFor(s);
   return scored;
 }
 
@@ -228,31 +232,29 @@ for (const raw of picked) {
     const cached = getCached(cache, t.id).answers;
     const items = [];
     for (const c of cached) {
-      if (typeof c === "string") items.push({ label: normalise(c), sitelinks: 0 });
-      else if (c && typeof c === "object") items.push({ label: normalise(c.label || c.answer || ""), sitelinks: Number(c.sitelinks ?? 0), pageviews: Number(c.pageviews ?? 0) });
+      if (typeof c === "string") items.push({ label: normalise(c), sitelinks: 0, articleTitle: normalise(c) });
+      else if (c && typeof c === "object") items.push({ label: normalise(c.label || c.answer || ""), sitelinks: Number(c.sitelinks ?? 0), pageviews: Number(c.pageviews ?? 0), articleTitle: c.articleTitle || normalise(c.label || c.answer || "") });
     }
-    // If cache has pageviews already, reuse it. If not, fetch pageviews now.
     if (items.some(x => x.pageviews > 0)) {
-      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: x.pageviews }));
+      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: x.pageviews, articleTitle: x.articleTitle }));
       assignTiers(scored);
       console.log("  cache hit (with pageviews):", scored.length);
     } else {
-      console.log("  cache hit (no pageviews) - fetching pageviews...");
-      const viewsMap = await fetchPageviewsBatch(items.map(x => x.label));
-      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.label] ?? 0 }));
+      console.log("  cache hit (no pageviews) - fetching pageviews by article title...");
+      const viewsMap = await fetchPageviewsBatch(items.map(x => x.articleTitle));
+      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.articleTitle] ?? 0, articleTitle: x.articleTitle }));
       assignTiers(scored);
-      // Save pageviews back to cache so next run is instant
-      addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews })));
+      addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews, articleTitle: s.articleTitle })));
       console.log("  pageviews fetched:", scored.length);
     }
   } else {
     console.log("  cache miss - 1 SPARQL query for list + pageviews for tiers...");
     const sparql = await resolveSparql(t);
     const items = await fetchSparql(sparql);
-    const viewsMap = await fetchPageviewsBatch(items.map(x => x.label));
-    scored = items.map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.label] ?? 0 }));
+    const viewsMap = await fetchPageviewsBatch(items.map(x => x.articleTitle));
+    scored = items.map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.articleTitle] ?? 0, articleTitle: x.articleTitle }));
     assignTiers(scored);
-    addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews })));
+    addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews, articleTitle: s.articleTitle })));
     console.log("  cached:", scored.length);
   }
 
