@@ -43,7 +43,7 @@ export function createRelay(code, name, token, now, options = {}) {
     ).flat(),
     stage: 0,
     turn: 0,
-    current: 0,
+    submitted: {},
     deadline: null,
     used: [],
     events: [],
@@ -80,25 +80,26 @@ function finishIfNeeded(room) {
 function nextStage(room, now) {
   room.stage++;
   room.used = [];
-  room.current = nextPilot(room);
+  for (const p of room.players) p.submitted = false;
   if (!finishIfNeeded(room)) room.deadline = now + relayLimits.clock;
 }
 
-// Deadlines advance from the expired deadline, so sleeping clients cannot pause
-// a room. At most five stages can expire before the final result is reached.
 export function settleRelay(room, now) {
   while (room.status === "playing" && now >= room.deadline) {
     const expiredAt = room.deadline;
-    const pilot = room.players[room.current];
-    pilot.hearts--;
+    for (const p of active(room)) {
+      if (!p.submitted) {
+        p.hearts--;
+        record(room, { kind: "timeout", pilot: p.id });
+      }
+    }
     room.turn++;
-    record(room, { kind: "timeout", pilot: pilot.id });
     nextStage(room, expiredAt);
   }
 }
 
+
 export function relayAction(room, action, token, body, language, now) {
-  const previousTurn = room.turn;
   settleRelay(room, now);
   const pilot = room.players.find((player) => player.token === token);
   if (action === "join") {
@@ -127,6 +128,7 @@ export function relayAction(room, action, token, body, language, now) {
       rating: body.rating || 1000,
       buddy: body.buddy || "swallow",
       left: false,
+      submitted: false,
     });
     room.turn++;
     return {};
@@ -143,10 +145,9 @@ export function relayAction(room, action, token, body, language, now) {
     if (
       room.status === "playing" &&
       !finishIfNeeded(room) &&
-      room.players[room.current] === pilot
+      active(room).every((p) => p.submitted)
     ) {
-      room.current = nextPilot(room);
-      room.deadline = Math.max(room.deadline, now + relayLimits.floor);
+      nextStage(room, now);
     }
     if (room.status === "waiting" && active(room).length === 0)
       room.status = "finished";
@@ -162,30 +163,20 @@ export function relayAction(room, action, token, body, language, now) {
       return { error: "Invite at least one other pilot." };
     room.status = "playing";
     room.startedAt = now;
-    room.current = room.players.findIndex(
-      (player) => !player.left && player.hearts > 0,
-    );
+    for (const p of room.players) p.submitted = false;
     room.deadline = now + relayLimits.clock;
     room.turn++;
     return {};
   }
   if (action !== "answer") return { error: "Choose an available room action." };
-  if (
-    room.status !== "playing" ||
-    body.turn !== room.turn ||
-    previousTurn !== room.turn
-  )
-    return {};
-  if (room.players[room.current] !== pilot)
-    return { error: "Wait for your turn." };
+  if (room.status !== "playing") return {};
+  if (pilot.submitted)
+    return { feedback: "You already locked in for this stage." };
   const question = room.questions[room.stage];
   const result = evaluate(question, body.answer, language);
   if (!result.correct)
-    return { feedback: "Try another answer before the breeze passes." };
-  // Canonical labels deduplicate spelling variants and different languages.
-  if (room.used.includes(result.label))
-    return { feedback: "That answer has already been used in this stage." };
-  room.used.push(result.label);
+    return { feedback: "Try another answer before the clock runs out." };
+  pilot.submitted = true;
   pilot.score += result.points;
   pilot.charge = (pilot.charge || 0) + (result.tier >= 3 ? result.points : 0);
   if (pilot.charge >= 1500) {
@@ -199,13 +190,10 @@ export function relayAction(room, action, token, body, language, now) {
     label: result.label,
     points: result.points,
   });
-  if (room.used.length === question.answers.length) nextStage(room, now);
-  else {
-    room.current = nextPilot(room);
-    room.deadline = Math.max(room.deadline, now + relayLimits.floor);
-  }
+  if (active(room).every((p) => p.submitted)) nextStage(room, now);
   return {};
 }
+
 
 export function publicRelay(room, token, language, now) {
   const self = room.players.find(
