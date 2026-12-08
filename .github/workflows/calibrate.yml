@@ -1,0 +1,30 @@
+name: Calibrate tiers
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max questions to sample (0 = all)"
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run calibration
+        run: node scripts/wikidata/calibrate.mjs
+        env:
+          LIMIT: ${{ inputs.limit }}
+          OUT_DIR: calibration-out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calibration
+          path: calibration-out
