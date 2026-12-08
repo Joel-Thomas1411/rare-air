@@ -6,8 +6,8 @@ const tierMap = { 100: 0, 250: 1, 500: 2, 1000: 3 };
 export const legacyQuestions = [];
 export const bank = [];
 export const batches = [];
-
-export const questions = Object.values(wikidataPack).map((q) => ({
+export const questions = Object.entries(wikidataPack).map(([id, q]) => ({
+  id,
   prompt: q.prompt,
   category: q.category,
   answers: q.answers.map((a) => ({
