@@ -1,26 +1,60 @@
+# .github/workflows/calibrate.yml
+# Run from Actions tab -> Calibrate -> Run workflow
+# limit = 3 for test, 999 for full run
+# only = comma-separated ids, e.g. us-states,african-countries (empty = all)
+
 name: Calibrate
+
 on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "How many templates"
-        default: "5"
+        description: "How many templates to calibrate (3 = test, 999 = all)"
+        required: true
+        default: "3"
+        type: string
       only:
-        description: "Comma list, e.g. us-states,【entity-nba¦canonical_name=NBA】-teams - leave empty for all"
+        description: "Only these template ids, comma-separated (empty = all)"
+        required: false
         default: ""
+        type: string
+
+permissions:
+  contents: write
+
 jobs:
   calibrate:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Run calibrate
-        run: node scripts/wikidata/calibrate.mjs --limit=${{ inputs.limit }} --only=${{ inputs.only }}
-      - name: Upload calibration
+
+      - name: Calibrate
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            node scripts/wikidata/calibrate.mjs --limit=${{ inputs.limit }} --only=${{ inputs.only }}
+          else
+            node scripts/wikidata/calibrate.mjs --limit=${{ inputs.limit }}
+          fi
+
+      - name: Upload calibration output
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: calibration-out
           path: calibration-out/
           if-no-files-found: error
+
+      - name: Commit cache + calibration
+        if: success()
+        run: |
+          git config user.name "calibrate-bot"
+          git config user.email "calibrate-bot@users.noreply.github.com"
+          git add scripts/wikidata/cache.json calibration-out/ || true
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "calibrate: update cache + calibration-out"
+          git push
