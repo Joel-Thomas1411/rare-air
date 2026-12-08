@@ -1,0 +1,1788 @@
+[
+  {
+    "id": "us-states",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "african-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "european-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "asian-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "south-american-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "us-presidents",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "chemical-elements",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "planets",
+    "prompt": "Name a planet in our solar system.",
+    "category": "GEOGRAPHY",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "nba-teams",
+    "prompt": "Name a team in the NBA.",
+    "category": "SPORTS",
+    "count": 30,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 11,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Atlanta Hawks (0 langs)",
+        "Boston Celtics (0 langs)",
+        "Brooklyn Nets (0 langs)"
+      ],
+      "2": [
+        "Cleveland Cavaliers (0 langs)",
+        "Dallas Mavericks (0 langs)",
+        "Denver Nuggets (0 langs)"
+      ],
+      "3": [
+        "Los Angeles Lakers (0 langs)",
+        "Memphis Grizzlies (0 langs)",
+        "Miami Heat (0 langs)"
+      ],
+      "4": [
+        "Portland Trail Blazers (0 langs)",
+        "Sacramento Kings (0 langs)",
+        "San Antonio Spurs (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "nfl-teams",
+    "prompt": "Name a team in the NFL.",
+    "category": "SPORTS",
+    "count": 32,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 11,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Arizona Cardinals (0 langs)",
+        "Atlanta Falcons (0 langs)",
+        "Baltimore Ravens (0 langs)"
+      ],
+      "2": [
+        "Chicago Bears (0 langs)",
+        "Cincinnati Bengals (0 langs)",
+        "Cleveland Browns (0 langs)"
+      ],
+      "3": [
+        "Indianapolis Colts (0 langs)",
+        "Jacksonville Jaguars (0 langs)",
+        "Kansas City Chiefs (0 langs)"
+      ],
+      "4": [
+        "New York Jets (0 langs)",
+        "Philadelphia Eagles (0 langs)",
+        "Pittsburgh Steelers (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "premier-league-clubs",
+    "prompt": "Name a club that has played in the Premier League.",
+    "category": "SPORTS",
+    "count": 49,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 17,
+      "4": 13
+    },
+    "tierExamples": {
+      "1": [
+        "Arsenal (0 langs)",
+        "Aston Villa (0 langs)",
+        "Bournemouth (0 langs)"
+      ],
+      "2": [
+        "Everton (0 langs)",
+        "Fulham (0 langs)",
+        "Leeds United (0 langs)"
+      ],
+      "3": [
+        "Blackburn Rovers (0 langs)",
+        "Leicester City (0 langs)",
+        "Southampton (0 langs)"
+      ],
+      "4": [
+        "Wigan Athletic (0 langs)",
+        "Portsmouth (0 langs)",
+        "Derby County (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "【entity-nba¦canonical_name=NBA】-mvp",
+    "prompt": "Name a player who has won the 【entity-NBA¦canonical_name=NBA】 MVP award.",
+    "category": "SPORTS",
+    "count": 33,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 12,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "LeBron James (0 langs)",
+        "Michael Jordan (0 langs)",
+        "Kareem Abdul-Jabbar (0 langs)"
+      ],
+      "2": [
+        "Magic Johnson (0 langs)",
+        "Larry Bird (0 langs)",
+        "Tim Duncan (0 langs)"
+      ],
+      "3": [
+        "Nikola Jokic (0 langs)",
+        "Joel Embiid (0 langs)",
+        "James Harden (0 langs)"
+      ],
+      "4": [
+        "Moses Malone (0 langs)",
+        "Bob Pettit (0 langs)",
+        "Dave Cowens (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "【entity-nba¦canonical_name=NBA】-finals-mvp",
+    "prompt": "Name a player who has won 【entity-NBA¦canonical_name=NBA】 Finals MVP.",
+    "category": "SPORTS",
+    "count": 32,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 11,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Michael Jordan (0 langs)",
+        "LeBron James (0 langs)",
+        "Magic Johnson (0 langs)"
+      ],
+      "2": [
+        "Kobe Bryant (0 langs)",
+        "Larry Bird (0 langs)",
+        "Kareem Abdul-Jabbar (0 langs)"
+      ],
+      "3": [
+        "Dirk Nowitzki (0 langs)",
+        "Dwyane Wade (0 langs)",
+        "Tony Parker (0 langs)"
+      ],
+      "4": [
+        "Rick Barry (0 langs)",
+        "Wes Unseld (0 langs)",
+        "Dennis Johnson (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "ballon-dor-men",
+    "prompt": "Name a man who has won the 【entity-Ballon d'Or¦canonical_name=Ballon d'Or】.",
+    "category": "SPORTS",
+    "count": 42,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      10,
+      20,
+      35,
+      35
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 8,
+      "3": 15,
+      "4": 15
+    },
+    "tierExamples": {
+      "1": [
+        "Lionel Messi (0 langs)",
+        "Cristiano Ronaldo (0 langs)",
+        "Johan Cruyff (0 langs)"
+      ],
+      "2": [
+        "Marco van Basten (0 langs)",
+        "Ronaldo (0 langs)",
+        "Zinedine Zidane (0 langs)"
+      ],
+      "3": [
+        "Ousmane Dembele (0 langs)",
+        "George Best (0 langs)",
+        "Bobby Charlton (0 langs)"
+      ],
+      "4": [
+        "George Weah (0 langs)",
+        "Rivaldo (0 langs)",
+        "Luis Figo (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "english-league-champions",
+    "prompt": "Name a club that has won the English top-flight league title.",
+    "category": "SPORTS",
+    "count": 24,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 6,
+      "3": 8,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Arsenal (0 langs)",
+        "Aston Villa (0 langs)",
+        "Blackburn Rovers (0 langs)"
+      ],
+      "2": [
+        "Chelsea (0 langs)",
+        "Derby County (0 langs)",
+        "Everton (0 langs)"
+      ],
+      "3": [
+        "Leicester City (0 langs)",
+        "Liverpool (0 langs)",
+        "Manchester City (0 langs)"
+      ],
+      "4": [
+        "Sheffield United (0 langs)",
+        "Sheffield Wednesday (0 langs)",
+        "Sunderland (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "atp-world-no-1",
+    "prompt": "Name a man who has been world No. 1 in the ATP singles rankings.",
+    "category": "SPORTS",
+    "count": 29,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 10,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Ilie Nastase (0 langs)",
+        "John Newcombe (0 langs)",
+        "Jimmy Connors (0 langs)"
+      ],
+      "2": [
+        "John McEnroe (0 langs)",
+        "Ivan Lendl (0 langs)",
+        "Mats Wilander (0 langs)"
+      ],
+      "3": [
+        "Andre Agassi (0 langs)",
+        "Thomas Muster (0 langs)",
+        "Marcelo Rios (0 langs)"
+      ],
+      "4": [
+        "Andy Roddick (0 langs)",
+        "Roger Federer (0 langs)",
+        "Rafael Nadal (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "wta-world-no-1",
+    "prompt": "Name a woman who has been world No. 1 in the WTA singles rankings.",
+    "category": "SPORTS",
+    "count": 29,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 10,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Chris Evert (0 langs)",
+        "Martina Navratilova (0 langs)",
+        "Steffi Graf (0 langs)"
+      ],
+      "2": [
+        "Arantxa Sanchez Vicario (0 langs)",
+        "Martina Hingis (0 langs)",
+        "Lindsay Davenport (0 langs)"
+      ],
+      "3": [
+        "Justine Henin (0 langs)",
+        "Amelie Mauresmo (0 langs)",
+        "Maria Sharapova (0 langs)"
+      ],
+      "4": [
+        "Simona Halep (0 langs)",
+        "Naomi Osaka (0 langs)",
+        "Ashleigh Barty (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "f1-world-champions",
+    "prompt": "Name a driver who has won the Formula 1 World Championship.",
+    "category": "SPORTS",
+    "count": 34,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 12,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Lewis Hamilton (0 langs)",
+        "Michael Schumacher (0 langs)",
+        "Juan Manuel Fangio (0 langs)"
+      ],
+      "2": [
+        "Ayrton Senna (0 langs)",
+        "Max Verstappen (0 langs)",
+        "Jack Brabham (0 langs)"
+      ],
+      "3": [
+        "Emerson Fittipaldi (0 langs)",
+        "Mario Andretti (0 langs)",
+        "Jenson Button (0 langs)"
+      ],
+      "4": [
+        "Alberto Ascari (0 langs)",
+        "Mike Hawthorn (0 langs)",
+        "Phil Hill (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "olympic-sports",
+    "prompt": "Name a sport at the Summer Olympics.",
+    "category": "SPORTS",
+    "count": 35,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 12,
+      "4": 9
+    },
+    "tierExamples": {
+      "1": [
+        "Athletics (0 langs)",
+        "Swimming (0 langs)",
+        "Gymnastics (0 langs)"
+      ],
+      "2": [
+        "Tennis (0 langs)",
+        "Boxing (0 langs)",
+        "Judo (0 langs)"
+      ],
+      "3": [
+        "Shooting (0 langs)",
+        "Archery (0 langs)",
+        "Fencing (0 langs)"
+      ],
+      "4": [
+        "Surfing (0 langs)",
+        "Sport Climbing (0 langs)",
+        "Breaking (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "super-bowl-winners",
+    "prompt": "Name a team that has won the Super Bowl.",
+    "category": "SPORTS",
+    "count": 21,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 5,
+      "3": 7,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "New England Patriots (0 langs)",
+        "Pittsburgh Steelers (0 langs)",
+        "Dallas Cowboys (0 langs)"
+      ],
+      "2": [
+        "San Francisco 49ers (0 langs)",
+        "Green Bay Packers (0 langs)",
+        "New York Giants (0 langs)"
+      ],
+      "3": [
+        "Philadelphia Eagles (0 langs)",
+        "Baltimore Ravens (0 langs)",
+        "Tampa Bay Buccaneers (0 langs)"
+      ],
+      "4": [
+        "Chicago Bears (0 langs)",
+        "Washington Commanders (0 langs)",
+        "Miami Dolphins (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "nolan-films",
+    "error": "Could not resolve entity \"Christopher Nolan\""
+  },
+  {
+    "id": "spielberg-films",
+    "error": "Could not resolve entity \"Steven Spielberg\""
+  },
+  {
+    "id": "tarantino-films",
+    "error": "Could not resolve entity \"Quentin Tarantino\""
+  },
+  {
+    "id": "kubrick-films",
+    "error": "Could not resolve entity \"Stanley Kubrick\""
+  },
+  {
+    "id": "hitchcock-films",
+    "error": "Could not resolve entity \"Alfred Hitchcock\""
+  },
+  {
+    "id": "scorsese-films",
+    "error": "Could not resolve entity \"Martin Scorsese\""
+  },
+  {
+    "id": "cameron-films",
+    "error": "Could not resolve entity \"James Cameron\""
+  },
+  {
+    "id": "ridley-scott-films",
+    "error": "Could not resolve entity \"Ridley Scott\""
+  },
+  {
+    "id": "peter-jackson-films",
+    "error": "Could not resolve entity \"Peter Jackson\""
+  },
+  {
+    "id": "tim-burton-films",
+    "error": "Could not resolve entity \"Tim Burton\""
+  },
+  {
+    "id": "wes-anderson-films",
+    "error": "Could not resolve entity \"Wes Anderson\""
+  },
+  {
+    "id": "coen-films",
+    "error": "Could not resolve entity \"Joel Coen\""
+  },
+  {
+    "id": "fincher-films",
+    "error": "Could not resolve entity \"David Fincher\""
+  },
+  {
+    "id": "villeneuve-films",
+    "error": "Could not resolve entity \"Denis Villeneuve\""
+  },
+  {
+    "id": "nolan-films-2",
+    "error": "Could not resolve entity \"Christopher Nolan\""
+  },
+  {
+    "id": "pixar-films",
+    "error": "Could not resolve entity \"John Lasseter\""
+  },
+  {
+    "id": "lucas-films",
+    "error": "Could not resolve entity \"George Lucas\""
+  },
+  {
+    "id": "zombie-films",
+    "error": "Could not resolve entity \"【entity-Rob Zombie¦canonical_name=Rob Zombie】\""
+  },
+  {
+    "id": "shyamalan-films",
+    "error": "Could not resolve entity \"【entity-M. Night Shyamalan¦canonical_name=M. Night Shyamalan】\""
+  },
+  {
+    "id": "zemeckis-films",
+    "error": "Could not resolve entity \"Robert Zemeckis\""
+  },
+  {
+    "id": "【entity-ghibli¦canonical_name=Ghibli】-films",
+    "prompt": "Name a film made by Studio 【entity-Ghibli¦canonical_name=Ghibli】.",
+    "category": "MOVIES",
+    "count": 22,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 6,
+      "3": 8,
+      "4": 5
+    },
+    "tierExamples": {
+      "1": [
+        "Spirited Away (0 langs)",
+        "My Neighbor Totoro (0 langs)",
+        "Princess Mononoke (0 langs)"
+      ],
+      "2": [
+        "Howl's Moving Castle (0 langs)",
+        "Kiki's Delivery Service (0 langs)",
+        "Grave of the Fireflies (0 langs)"
+      ],
+      "3": [
+        "The Boy and the Heron (0 langs)",
+        "The Tale of the Princess Kaguya (0 langs)",
+        "Whisper of the Heart (0 langs)"
+      ],
+      "4": [
+        "From Up on Poppy Hill (0 langs)",
+        "Pom Poko (0 langs)",
+        "My Neighbors the Yamadas (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "pixar-films-list",
+    "prompt": "Name a film made by Pixar.",
+    "category": "MOVIES",
+    "count": 28,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 10,
+      "4": 7
+    },
+    "tierExamples": {
+      "1": [
+        "Toy Story (0 langs)",
+        "Toy Story 2 (0 langs)",
+        "Toy Story 3 (0 langs)"
+      ],
+      "2": [
+        "Finding Nemo (0 langs)",
+        "Finding Dory (0 langs)",
+        "The Incredibles (0 langs)"
+      ],
+      "3": [
+        "Inside Out (0 langs)",
+        "Inside Out 2 (0 langs)",
+        "Coco (0 langs)"
+      ],
+      "4": [
+        "Cars (0 langs)",
+        "Cars 2 (0 langs)",
+        "Cars 3 (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "disney-animated",
+    "prompt": "Name a Walt Disney animated film.",
+    "category": "MOVIES",
+    "count": 42,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 6,
+      "2": 11,
+      "3": 15,
+      "4": 10
+    },
+    "tierExamples": {
+      "1": [
+        "Snow White and the Seven Dwarfs (0 langs)",
+        "Pinocchio (0 langs)",
+        "Fantasia (0 langs)"
+      ],
+      "2": [
+        "Alice in Wonderland (0 langs)",
+        "Peter Pan (0 langs)",
+        "Lady and the Tramp (0 langs)"
+      ],
+      "3": [
+        "The Lion King (0 langs)",
+        "Pocahontas (0 langs)",
+        "Mulan (0 langs)"
+      ],
+      "4": [
+        "Big Hero 6 (0 langs)",
+        "Wreck-It Ralph (0 langs)",
+        "The Princess and the Frog (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "marvel-films",
+    "prompt": "Name a film in the Marvel Cinematic Universe.",
+    "category": "MOVIES",
+    "count": 36,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 13,
+      "4": 9
+    },
+    "tierExamples": {
+      "1": [
+        "Iron Man (0 langs)",
+        "The Incredible Hulk (0 langs)",
+        "Iron Man 2 (0 langs)"
+      ],
+      "2": [
+        "The Avengers (0 langs)",
+        "Iron Man 3 (0 langs)",
+        "Thor: The Dark World (0 langs)"
+      ],
+      "3": [
+        "Guardians of the Galaxy Vol. 2 (0 langs)",
+        "Spider-Man: Homecoming (0 langs)",
+        "Thor: Ragnarok (0 langs)"
+      ],
+      "4": [
+        "Doctor Strange in the Multiverse of Madness (0 langs)",
+        "Thor: Love and Thunder (0 langs)",
+        "Black Panther: Wakanda Forever (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "star-wars-films",
+    "prompt": "Name a Star Wars film.",
+    "category": "MOVIES",
+    "count": 11,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Star Wars: Episode IV - A New Hope (0 langs)",
+        "Star Wars: Episode V - The Empire Strikes Back (0 langs)"
+      ],
+      "2": [
+        "Star Wars: Episode VI - Return of the Jedi (0 langs)",
+        "Star Wars: Episode I - The Phantom Menace (0 langs)",
+        "Star Wars: Episode II - Attack of the Clones (0 langs)"
+      ],
+      "3": [
+        "Star Wars: Episode III - Revenge of the Sith (0 langs)",
+        "Star Wars: Episode VII - The Force Awakens (0 langs)",
+        "Star Wars: Episode VIII - The Last Jedi (0 langs)"
+      ],
+      "4": [
+        "Rogue One: A Star Wars Story (0 langs)",
+        "Solo: A Star Wars Story (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 11 answers",
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "harry-potter-films",
+    "prompt": "Name a Harry Potter film.",
+    "category": "MOVIES",
+    "count": 8,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Harry Potter and the Philosopher's Stone (0 langs)"
+      ],
+      "2": [
+        "Harry Potter and the Chamber of Secrets (0 langs)",
+        "Harry Potter and the Prisoner of Azkaban (0 langs)"
+      ],
+      "3": [
+        "Harry Potter and the Goblet of Fire (0 langs)",
+        "Harry Potter and the Order of the Phoenix (0 langs)",
+        "Harry Potter and the Half-Blood Prince (0 langs)"
+      ],
+      "4": [
+        "Harry Potter and the Deathly Hallows - Part 1 (0 langs)",
+        "Harry Potter and the Deathly Hallows - Part 2 (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 8 answers",
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "james-bond-films",
+    "prompt": "Name a James Bond film.",
+    "category": "MOVIES",
+    "count": 25,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 6,
+      "3": 9,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Dr. No (0 langs)",
+        "From Russia with Love (0 langs)",
+        "Goldfinger (0 langs)"
+      ],
+      "2": [
+        "You Only Live Twice (0 langs)",
+        "On Her Majesty's Secret Service (0 langs)",
+        "Diamonds Are Forever (0 langs)"
+      ],
+      "3": [
+        "Moonraker (0 langs)",
+        "For Your Eyes Only (0 langs)",
+        "Octopussy (0 langs)"
+      ],
+      "4": [
+        "Die Another Day (0 langs)",
+        "Casino Royale (0 langs)",
+        "Quantum of Solace (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "beatles-studio-albums",
+    "error": "Could not resolve entity \"【entity-The Beatles¦canonical_name=The Beatles】\""
+  },
+  {
+    "id": "taylor-swift-studio-albums",
+    "error": "Could not resolve entity \"【entity-Taylor Swift¦canonical_name=Taylor Swift】\""
+  },
+  {
+    "id": "【entity-beyonce¦canonical_name=Beyonce】-albums",
+    "error": "Could not resolve entity \"【entity-Beyonce¦canonical_name=Beyonce】\""
+  },
+  {
+    "id": "【entity-drake¦canonical_name=Drake】-albums",
+    "error": "Could not resolve entity \"【entity-Drake¦canonical_name=Drake】\""
+  },
+  {
+    "id": "kendrick-albums",
+    "error": "Could not resolve entity \"【entity-Kendrick Lamar¦canonical_name=Kendrick Lamar】\""
+  },
+  {
+    "id": "【entity-eminem¦canonical_name=Eminem】-albums",
+    "error": "Could not resolve entity \"【entity-Eminem¦canonical_name=Eminem】\""
+  },
+  {
+    "id": "coldplay-albums",
+    "error": "Could not resolve entity \"Coldplay\""
+  },
+  {
+    "id": "queen-albums",
+    "error": "Could not resolve entity \"Queen\""
+  },
+  {
+    "id": "abba-albums",
+    "error": "Could not resolve entity \"ABBA\""
+  },
+  {
+    "id": "pink-floyd-albums",
+    "error": "Could not resolve entity \"Pink Floyd\""
+  },
+  {
+    "id": "led-zeppelin-albums",
+    "error": "Could not resolve entity \"Led Zeppelin\""
+  },
+  {
+    "id": "metallica-albums",
+    "error": "Could not resolve entity \"Metallica\""
+  },
+  {
+    "id": "radiohead-albums",
+    "error": "Could not resolve entity \"Radiohead\""
+  },
+  {
+    "id": "oasis-albums",
+    "error": "Could not resolve entity \"Oasis\""
+  },
+  {
+    "id": "arctic-monkeys-albums",
+    "error": "Could not resolve entity \"Arctic Monkeys\""
+  },
+  {
+    "id": "billie-eilish-albums",
+    "error": "Could not resolve entity \"Billie Eilish\""
+  },
+  {
+    "id": "olivia-rodrigo-albums",
+    "error": "Could not resolve entity \"Olivia Rodrigo\""
+  },
+  {
+    "id": "adele-albums",
+    "error": "Could not resolve entity \"Adele\""
+  },
+  {
+    "id": "ed-sheeran-albums",
+    "error": "Could not resolve entity \"Ed Sheeran\""
+  },
+  {
+    "id": "the-weeknd-albums",
+    "error": "Could not resolve entity \"The Weeknd\""
+  },
+  {
+    "id": "beatles-songs",
+    "prompt": "Name a song by The Beatles.",
+    "category": "MUSIC",
+    "count": 51,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 8,
+      "2": 13,
+      "3": 18,
+      "4": 12
+    },
+    "tierExamples": {
+      "1": [
+        "Hey Jude (0 langs)",
+        "Let It Be (0 langs)",
+        "Yesterday (0 langs)"
+      ],
+      "2": [
+        "A Hard Day's Night (0 langs)",
+        "Yellow Submarine (0 langs)",
+        "Eleanor Rigby (0 langs)"
+      ],
+      "3": [
+        "Norwegian Wood (0 langs)",
+        "Ticket to Ride (0 langs)",
+        "Day Tripper (0 langs)"
+      ],
+      "4": [
+        "From Me to You (0 langs)",
+        "She's Leaving Home (0 langs)",
+        "When I'm Sixty-Four (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "queen-songs",
+    "prompt": "Name a song by Queen.",
+    "category": "MUSIC",
+    "count": 26,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 9,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Bohemian Rhapsody (0 langs)",
+        "We Will Rock You (0 langs)",
+        "We Are the Champions (0 langs)"
+      ],
+      "2": [
+        "Somebody to Love (0 langs)",
+        "Another One Bites the Dust (0 langs)",
+        "Killer Queen (0 langs)"
+      ],
+      "3": [
+        "The Show Must Go On (0 langs)",
+        "A Kind of Magic (0 langs)",
+        "Who Wants to Live Forever (0 langs)"
+      ],
+      "4": [
+        "Hammer to Fall (0 langs)",
+        "One Vision (0 langs)",
+        "Princes of the Universe (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "taylor-swift-songs",
+    "prompt": "Name a song by Taylor Swift.",
+    "category": "MUSIC",
+    "count": 46,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 16,
+      "4": 11
+    },
+    "tierExamples": {
+      "1": [
+        "Shake It Off (0 langs)",
+        "Blank Space (0 langs)",
+        "Love Story (0 langs)"
+      ],
+      "2": [
+        "Cardigan (0 langs)",
+        "Willow (0 langs)",
+        "August (0 langs)"
+      ],
+      "3": [
+        "The Man (0 langs)",
+        "Midnight Rain (0 langs)",
+        "Bejeweled (0 langs)"
+      ],
+      "4": [
+        "Fearless (0 langs)",
+        "Mine (0 langs)",
+        "Sparks Fly (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "mario-kart-games",
+    "prompt": "Name a game in the Mario Kart series.",
+    "category": "GAMES",
+    "count": 15,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      20,
+      30,
+      30,
+      20
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 5,
+      "3": 5,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Super Mario Kart (0 langs)",
+        "Mario Kart 64 (0 langs)",
+        "Mario Kart: Super Circuit (0 langs)"
+      ],
+      "2": [
+        "Mario Kart: Double Dash (0 langs)",
+        "Mario Kart DS (0 langs)",
+        "Mario Kart Wii (0 langs)"
+      ],
+      "3": [
+        "Mario Kart 8 Deluxe (0 langs)",
+        "Mario Kart Tour (0 langs)",
+        "Mario Kart Live: Home Circuit (0 langs)"
+      ],
+      "4": [
+        "Mario Kart Arcade GP 2 (0 langs)",
+        "Mario Kart Arcade GP DX (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "pokemon-games",
+    "prompt": "Name a mainline Pokemon game.",
+    "category": "GAMES",
+    "count": 34,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 12,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Pokemon Red (0 langs)",
+        "Pokemon Blue (0 langs)",
+        "Pokemon Yellow (0 langs)"
+      ],
+      "2": [
+        "Pokemon Crystal (0 langs)",
+        "Pokemon Ruby (0 langs)",
+        "Pokemon Sapphire (0 langs)"
+      ],
+      "3": [
+        "Pokemon Black (0 langs)",
+        "Pokemon White (0 langs)",
+        "Pokemon Black 2 (0 langs)"
+      ],
+      "4": [
+        "Pokemon Sword (0 langs)",
+        "Pokemon Shield (0 langs)",
+        "Pokemon Scarlet (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "zelda-games",
+    "prompt": "Name a game in The Legend of Zelda series.",
+    "category": "GAMES",
+    "count": 21,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 5,
+      "3": 7,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "The Legend of Zelda (0 langs)",
+        "Zelda II: The Adventure of Link (0 langs)",
+        "A Link to the Past (0 langs)"
+      ],
+      "2": [
+        "Link's Awakening (0 langs)",
+        "Ocarina of Time (0 langs)",
+        "Majora's Mask (0 langs)"
+      ],
+      "3": [
+        "The Wind Waker (0 langs)",
+        "Four Swords Adventures (0 langs)",
+        "The Minish Cap (0 langs)"
+      ],
+      "4": [
+        "A Link Between Worlds (0 langs)",
+        "Tri Force Heroes (0 langs)",
+        "Breath of the Wild (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "minecraft-biomes",
+    "prompt": "Name a biome in Minecraft.",
+    "category": "GAMES",
+    "count": 43,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 6,
+      "2": 11,
+      "3": 15,
+      "4": 11
+    },
+    "tierExamples": {
+      "1": [
+        "Plains (0 langs)",
+        "Forest (0 langs)",
+        "Birch Forest (0 langs)"
+      ],
+      "2": [
+        "Desert (0 langs)",
+        "Savanna (0 langs)",
+        "Badlands (0 langs)"
+      ],
+      "3": [
+        "Beach (0 langs)",
+        "River (0 langs)",
+        "Frozen River (0 langs)"
+      ],
+      "4": [
+        "Nether Wastes (0 langs)",
+        "Soul Sand Valley (0 langs)",
+        "Crimson Forest (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "【entity-fortnite¦canonical_name=Fortnite】-seasons",
+    "prompt": "Name a 【entity-Fortnite¦canonical_name=Fortnite】 Chapter 1 season.",
+    "category": "GAMES",
+    "count": 13,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 2,
+      "2": 3,
+      "3": 5,
+      "4": 3
+    },
+    "tierExamples": {
+      "1": [
+        "Season 1 (0 langs)",
+        "Season 2 (0 langs)"
+      ],
+      "2": [
+        "Season 3 (0 langs)",
+        "Season 4 (0 langs)",
+        "Season 5 (0 langs)"
+      ],
+      "3": [
+        "Season 6 (0 langs)",
+        "Season 7 (0 langs)",
+        "Season 8 (0 langs)"
+      ],
+      "4": [
+        "Chapter 2 Season 1 (0 langs)",
+        "Chapter 2 Season 2 (0 langs)",
+        "Chapter 2 Season 3 (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 13 answers",
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "gta-games",
+    "prompt": "Name a Grand Theft Auto game.",
+    "category": "GAMES",
+    "count": 13,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 2,
+      "2": 3,
+      "3": 5,
+      "4": 3
+    },
+    "tierExamples": {
+      "1": [
+        "Grand Theft Auto (0 langs)",
+        "Grand Theft Auto II (0 langs)"
+      ],
+      "2": [
+        "Grand Theft Auto III (0 langs)",
+        "Grand Theft Auto: Vice City (0 langs)",
+        "Grand Theft Auto: San Andreas (0 langs)"
+      ],
+      "3": [
+        "Grand Theft Auto: Liberty City Stories (0 langs)",
+        "Grand Theft Auto: Vice City Stories (0 langs)",
+        "Grand Theft Auto IV (0 langs)"
+      ],
+      "4": [
+        "Grand Theft Auto: Chinatown Wars (0 langs)",
+        "Grand Theft Auto V (0 langs)",
+        "Grand Theft Auto VI (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 13 answers",
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "fifa-world-cup-winners",
+    "prompt": "Name a country that has won the FIFA World Cup.",
+    "category": "GAMES",
+    "count": 8,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Brazil (0 langs)"
+      ],
+      "2": [
+        "Germany (0 langs)",
+        "Italy (0 langs)"
+      ],
+      "3": [
+        "Argentina (0 langs)",
+        "France (0 langs)",
+        "Uruguay (0 langs)"
+      ],
+      "4": [
+        "England (0 langs)",
+        "Spain (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 8 answers",
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "dog-breeds",
+    "prompt": "Name a breed of dog.",
+    "category": "GAMES",
+    "count": 51,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 8,
+      "2": 13,
+      "3": 18,
+      "4": 12
+    },
+    "tierExamples": {
+      "1": [
+        "Labrador Retriever (0 langs)",
+        "German Shepherd (0 langs)",
+        "Golden Retriever (0 langs)"
+      ],
+      "2": [
+        "German Shorthaired Pointer (0 langs)",
+        "Dachshund (0 langs)",
+        "Pembroke Welsh Corgi (0 langs)"
+      ],
+      "3": [
+        "Pomeranian (0 langs)",
+        "Havanese (0 langs)",
+        "Shetland Sheepdog (0 langs)"
+      ],
+      "4": [
+        "Samoyed (0 langs)",
+        "Alaskan Malamute (0 langs)",
+        "Chow Chow (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "cat-breeds",
+    "prompt": "Name a breed of cat.",
+    "category": "GAMES",
+    "count": 37,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 6,
+      "2": 9,
+      "3": 13,
+      "4": 9
+    },
+    "tierExamples": {
+      "1": [
+        "British Shorthair (0 langs)",
+        "Persian (0 langs)",
+        "Maine Coon (0 langs)"
+      ],
+      "2": [
+        "Sphynx (0 langs)",
+        "Abyssinian (0 langs)",
+        "Birman (0 langs)"
+      ],
+      "3": [
+        "Devon Rex (0 langs)",
+        "Cornish Rex (0 langs)",
+        "Exotic Shorthair (0 langs)"
+      ],
+      "4": [
+        "Selkirk Rex (0 langs)",
+        "Japanese Bobtail (0 langs)",
+        "Siberian (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "fruits",
+    "prompt": "Name a fruit.",
+    "category": "GEOGRAPHY",
+    "count": 49,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 17,
+      "4": 13
+    },
+    "tierExamples": {
+      "1": [
+        "Apple (0 langs)",
+        "Banana (0 langs)",
+        "Orange (0 langs)"
+      ],
+      "2": [
+        "Pineapple (0 langs)",
+        "Pear (0 langs)",
+        "Peach (0 langs)"
+      ],
+      "3": [
+        "Passion Fruit (0 langs)",
+        "Dragon Fruit (0 langs)",
+        "Lychee (0 langs)"
+      ],
+      "4": [
+        "Gooseberry (0 langs)",
+        "Elderberry (0 langs)",
+        "Boysenberry (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "vegetables",
+    "prompt": "Name a vegetable.",
+    "category": "GEOGRAPHY",
+    "count": 44,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 11,
+      "3": 15,
+      "4": 11
+    },
+    "tierExamples": {
+      "1": [
+        "Carrot (0 langs)",
+        "Potato (0 langs)",
+        "Broccoli (0 langs)"
+      ],
+      "2": [
+        "Kale (0 langs)",
+        "Onion (0 langs)",
+        "Garlic (0 langs)"
+      ],
+      "3": [
+        "Beetroot (0 langs)",
+        "Turnip (0 langs)",
+        "Parsnip (0 langs)"
+      ],
+      "4": [
+        "Chard (0 langs)",
+        "Bok Choy (0 langs)",
+        "Spring Onion (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "countries-capital",
+    "prompt": "Name a capital city in Europe.",
+    "category": "GEOGRAPHY",
+    "count": 49,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 17,
+      "4": 13
+    },
+    "tierExamples": {
+      "1": [
+        "London (0 langs)",
+        "Paris (0 langs)",
+        "Berlin (0 langs)"
+      ],
+      "2": [
+        "Brussels (0 langs)",
+        "Vienna (0 langs)",
+        "Prague (0 langs)"
+      ],
+      "3": [
+        "Bern (0 langs)",
+        "Luxembourg City (0 langs)",
+        "Monaco (0 langs)"
+      ],
+      "4": [
+        "Podgorica (0 langs)",
+        "Pristina (0 langs)",
+        "Sarajevo (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ]
+  },
+  {
+    "id": "python-keywords",
+    "prompt": "Name a reserved keyword in the Python language.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "http-methods",
+    "prompt": "Name a standard HTTP request method.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "js-keywords",
+    "prompt": "Name a reserved keyword in JavaScript.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "html-tags",
+    "prompt": "Name an HTML tag.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "css-properties",
+    "prompt": "Name a CSS property.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  }
+]

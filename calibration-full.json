@@ -1,0 +1,7166 @@
+[
+  {
+    "id": "us-states",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "african-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "european-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "asian-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "south-american-countries",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "us-presidents",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "chemical-elements",
+    "error": "Cannot convert argument to a ByteString because the character at index 81 has a value of 12304 which is greater than 255."
+  },
+  {
+    "id": "planets",
+    "prompt": "Name a planet in our solar system.",
+    "category": "GEOGRAPHY",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "nba-teams",
+    "prompt": "Name a team in the NBA.",
+    "category": "SPORTS",
+    "count": 30,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 11,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Atlanta Hawks (0 langs)",
+        "Boston Celtics (0 langs)",
+        "Brooklyn Nets (0 langs)"
+      ],
+      "2": [
+        "Cleveland Cavaliers (0 langs)",
+        "Dallas Mavericks (0 langs)",
+        "Denver Nuggets (0 langs)"
+      ],
+      "3": [
+        "Los Angeles Lakers (0 langs)",
+        "Memphis Grizzlies (0 langs)",
+        "Miami Heat (0 langs)"
+      ],
+      "4": [
+        "Portland Trail Blazers (0 langs)",
+        "Sacramento Kings (0 langs)",
+        "San Antonio Spurs (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Atlanta Hawks",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Boston Celtics",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Brooklyn Nets",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Charlotte Hornets",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Chicago Bulls",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cleveland Cavaliers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Dallas Mavericks",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Denver Nuggets",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Detroit Pistons",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Golden State Warriors",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Houston Rockets",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Indiana Pacers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Los Angeles Clippers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Los Angeles Lakers",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Memphis Grizzlies",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Miami Heat",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Milwaukee Bucks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Minnesota Timberwolves",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New Orleans Pelicans",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New York Knicks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Oklahoma City Thunder",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Orlando Magic",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Philadelphia 76ers",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Phoenix Suns",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Portland Trail Blazers",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sacramento Kings",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "San Antonio Spurs",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Toronto Raptors",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Utah Jazz",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Washington Wizards",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "nfl-teams",
+    "prompt": "Name a team in the NFL.",
+    "category": "SPORTS",
+    "count": 32,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 11,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Arizona Cardinals (0 langs)",
+        "Atlanta Falcons (0 langs)",
+        "Baltimore Ravens (0 langs)"
+      ],
+      "2": [
+        "Chicago Bears (0 langs)",
+        "Cincinnati Bengals (0 langs)",
+        "Cleveland Browns (0 langs)"
+      ],
+      "3": [
+        "Indianapolis Colts (0 langs)",
+        "Jacksonville Jaguars (0 langs)",
+        "Kansas City Chiefs (0 langs)"
+      ],
+      "4": [
+        "New York Jets (0 langs)",
+        "Philadelphia Eagles (0 langs)",
+        "Pittsburgh Steelers (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Arizona Cardinals",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Atlanta Falcons",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Baltimore Ravens",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Buffalo Bills",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Carolina Panthers",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Chicago Bears",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Cincinnati Bengals",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Cleveland Browns",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Dallas Cowboys",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Denver Broncos",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Detroit Lions",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Green Bay Packers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Houston Texans",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Indianapolis Colts",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jacksonville Jaguars",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Kansas City Chiefs",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Las Vegas Raiders",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Los Angeles Chargers",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Los Angeles Rams",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Miami Dolphins",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Minnesota Vikings",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New England Patriots",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New Orleans Saints",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New York Giants",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New York Jets",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Philadelphia Eagles",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pittsburgh Steelers",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "San Francisco 49ers",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Seattle Seahawks",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tampa Bay Buccaneers",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tennessee Titans",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Washington Commanders",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "premier-league-clubs",
+    "prompt": "Name a club that has played in the Premier League.",
+    "category": "SPORTS",
+    "count": 49,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 17,
+      "4": 13
+    },
+    "tierExamples": {
+      "1": [
+        "Arsenal (0 langs)",
+        "Aston Villa (0 langs)",
+        "Bournemouth (0 langs)"
+      ],
+      "2": [
+        "Everton (0 langs)",
+        "Fulham (0 langs)",
+        "Leeds United (0 langs)"
+      ],
+      "3": [
+        "Blackburn Rovers (0 langs)",
+        "Leicester City (0 langs)",
+        "Southampton (0 langs)"
+      ],
+      "4": [
+        "Wigan Athletic (0 langs)",
+        "Portsmouth (0 langs)",
+        "Derby County (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Arsenal",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Aston Villa",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bournemouth",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Brentford",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Brighton & Hove Albion",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Chelsea",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Crystal Palace",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Everton",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Fulham",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Leeds United",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Liverpool",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Manchester City",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Manchester United",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Newcastle United",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Nottingham Forest",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Sunderland",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Tottenham Hotspur",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "West Ham United",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Wolverhampton Wanderers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Blackburn Rovers",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Leicester City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Southampton",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "West Bromwich Albion",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Stoke City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Swansea City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Norwich City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Watford",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Burnley",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Sheffield United",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cardiff City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Huddersfield Town",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Hull City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Middlesbrough",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Queens Park Rangers",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Reading",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Birmingham City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Wigan Athletic",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Portsmouth",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Derby County",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Charlton Athletic",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bolton Wanderers",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Blackpool",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Luton Town",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Ipswich Town",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sheffield Wednesday",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Coventry City",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Oldham Athletic",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Swindon Town",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Barnsley",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "【entity-nba¦canonical_name=NBA】-mvp",
+    "prompt": "Name a player who has won the 【entity-NBA¦canonical_name=NBA】 MVP award.",
+    "category": "SPORTS",
+    "count": 33,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 12,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "LeBron James (0 langs)",
+        "Michael Jordan (0 langs)",
+        "Kareem Abdul-Jabbar (0 langs)"
+      ],
+      "2": [
+        "Magic Johnson (0 langs)",
+        "Larry Bird (0 langs)",
+        "Tim Duncan (0 langs)"
+      ],
+      "3": [
+        "Nikola Jokic (0 langs)",
+        "Joel Embiid (0 langs)",
+        "James Harden (0 langs)"
+      ],
+      "4": [
+        "Moses Malone (0 langs)",
+        "Bob Pettit (0 langs)",
+        "Dave Cowens (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "LeBron James",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Michael Jordan",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Kareem Abdul-Jabbar",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bill Russell",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Wilt Chamberlain",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Magic Johnson",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Larry Bird",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Tim Duncan",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kobe Bryant",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Shaquille O'Neal",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Stephen Curry",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kevin Durant",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Giannis Antetokounmpo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Nikola Jokic",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Joel Embiid",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "James Harden",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Russell Westbrook",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Dirk Nowitzki",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Steve Nash",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Allen Iverson",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Kevin Garnett",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Karl Malone",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Charles Barkley",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Hakeem Olajuwon",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "David Robinson",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Moses Malone",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bob Pettit",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Dave Cowens",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Wes Unseld",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Willis Reed",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bill Walton",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Derrick Rose",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bob Cousy",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "【entity-nba¦canonical_name=NBA】-finals-mvp",
+    "prompt": "Name a player who has won 【entity-NBA¦canonical_name=NBA】 Finals MVP.",
+    "category": "SPORTS",
+    "count": 32,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 8,
+      "3": 11,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Michael Jordan (0 langs)",
+        "LeBron James (0 langs)",
+        "Magic Johnson (0 langs)"
+      ],
+      "2": [
+        "Kobe Bryant (0 langs)",
+        "Larry Bird (0 langs)",
+        "Kareem Abdul-Jabbar (0 langs)"
+      ],
+      "3": [
+        "Dirk Nowitzki (0 langs)",
+        "Dwyane Wade (0 langs)",
+        "Tony Parker (0 langs)"
+      ],
+      "4": [
+        "Rick Barry (0 langs)",
+        "Wes Unseld (0 langs)",
+        "Dennis Johnson (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Michael Jordan",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "LeBron James",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Magic Johnson",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Shaquille O'Neal",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Tim Duncan",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Kobe Bryant",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Larry Bird",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kareem Abdul-Jabbar",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Stephen Curry",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kevin Durant",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kawhi Leonard",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Giannis Antetokounmpo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Nikola Jokic",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Dirk Nowitzki",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Dwyane Wade",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tony Parker",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Paul Pierce",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Chauncey Billups",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Andre Iguodala",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jaylen Brown",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jerry West",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Wilt Chamberlain",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Willis Reed",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "John Havlicek",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Rick Barry",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Wes Unseld",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Dennis Johnson",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "James Worthy",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Joe Dumars",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Hakeem Olajuwon",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Cedric Maxwell",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Jo Jo White",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "ballon-dor-men",
+    "prompt": "Name a man who has won the 【entity-Ballon d'Or¦canonical_name=Ballon d'Or】.",
+    "category": "SPORTS",
+    "count": 42,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      10,
+      20,
+      35,
+      35
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 8,
+      "3": 15,
+      "4": 15
+    },
+    "tierExamples": {
+      "1": [
+        "Lionel Messi (0 langs)",
+        "Cristiano Ronaldo (0 langs)",
+        "Johan Cruyff (0 langs)"
+      ],
+      "2": [
+        "Marco van Basten (0 langs)",
+        "Ronaldo (0 langs)",
+        "Zinedine Zidane (0 langs)"
+      ],
+      "3": [
+        "Ousmane Dembele (0 langs)",
+        "George Best (0 langs)",
+        "Bobby Charlton (0 langs)"
+      ],
+      "4": [
+        "George Weah (0 langs)",
+        "Rivaldo (0 langs)",
+        "Luis Figo (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Lionel Messi",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cristiano Ronaldo",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Johan Cruyff",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Michel Platini",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Marco van Basten",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ronaldo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Zinedine Zidane",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ronaldinho",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kaka",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Luka Modric",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Karim Benzema",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Rodri",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ousmane Dembele",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "George Best",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bobby Charlton",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Eusebio",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Gerd Muller",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Franz Beckenbauer",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Kevin Keegan",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Karl-Heinz Rummenigge",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Paolo Rossi",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ruud Gullit",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lothar Matthaus",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jean-Pierre Papin",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Roberto Baggio",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Hristo Stoichkov",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Matthias Sammer",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "George Weah",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Rivaldo",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Luis Figo",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pavel Nedved",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Andriy Shevchenko",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Fabio Cannavaro",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Alfredo Di Stefano",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Raymond Kopa",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Lev Yashin",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Oleg Blokhin",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Allan Simonsen",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Florian Albert",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Gianni Rivera",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Denis Law",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Stanley Matthews",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "english-league-champions",
+    "prompt": "Name a club that has won the English top-flight league title.",
+    "category": "SPORTS",
+    "count": 24,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 6,
+      "3": 8,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Arsenal (0 langs)",
+        "Aston Villa (0 langs)",
+        "Blackburn Rovers (0 langs)"
+      ],
+      "2": [
+        "Chelsea (0 langs)",
+        "Derby County (0 langs)",
+        "Everton (0 langs)"
+      ],
+      "3": [
+        "Leicester City (0 langs)",
+        "Liverpool (0 langs)",
+        "Manchester City (0 langs)"
+      ],
+      "4": [
+        "Sheffield United (0 langs)",
+        "Sheffield Wednesday (0 langs)",
+        "Sunderland (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Arsenal",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Aston Villa",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Blackburn Rovers",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Burnley",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Chelsea",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Derby County",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Everton",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Huddersfield Town",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ipswich Town",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Leeds United",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Leicester City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Liverpool",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Manchester City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Manchester United",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Newcastle United",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Nottingham Forest",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Portsmouth",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Preston North End",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Sheffield United",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sheffield Wednesday",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sunderland",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tottenham Hotspur",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "West Bromwich Albion",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Wolverhampton Wanderers",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "atp-world-no-1",
+    "prompt": "Name a man who has been world No. 1 in the ATP singles rankings.",
+    "category": "SPORTS",
+    "count": 29,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 10,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Ilie Nastase (0 langs)",
+        "John Newcombe (0 langs)",
+        "Jimmy Connors (0 langs)"
+      ],
+      "2": [
+        "John McEnroe (0 langs)",
+        "Ivan Lendl (0 langs)",
+        "Mats Wilander (0 langs)"
+      ],
+      "3": [
+        "Andre Agassi (0 langs)",
+        "Thomas Muster (0 langs)",
+        "Marcelo Rios (0 langs)"
+      ],
+      "4": [
+        "Andy Roddick (0 langs)",
+        "Roger Federer (0 langs)",
+        "Rafael Nadal (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Ilie Nastase",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "John Newcombe",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Jimmy Connors",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bjorn Borg",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "John McEnroe",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ivan Lendl",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mats Wilander",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Stefan Edberg",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Boris Becker",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Jim Courier",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pete Sampras",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Andre Agassi",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Thomas Muster",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Marcelo Rios",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Carlos Moya",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Yevgeny Kafelnikov",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Patrick Rafter",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Marat Safin",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Gustavo Kuerten",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lleyton Hewitt",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Juan Carlos Ferrero",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Andy Roddick",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Roger Federer",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Rafael Nadal",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Novak Djokovic",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Andy Murray",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Daniil Medvedev",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Carlos Alcaraz",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Jannik Sinner",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "wta-world-no-1",
+    "prompt": "Name a woman who has been world No. 1 in the WTA singles rankings.",
+    "category": "SPORTS",
+    "count": 29,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 10,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Chris Evert (0 langs)",
+        "Martina Navratilova (0 langs)",
+        "Steffi Graf (0 langs)"
+      ],
+      "2": [
+        "Arantxa Sanchez Vicario (0 langs)",
+        "Martina Hingis (0 langs)",
+        "Lindsay Davenport (0 langs)"
+      ],
+      "3": [
+        "Justine Henin (0 langs)",
+        "Amelie Mauresmo (0 langs)",
+        "Maria Sharapova (0 langs)"
+      ],
+      "4": [
+        "Simona Halep (0 langs)",
+        "Naomi Osaka (0 langs)",
+        "Ashleigh Barty (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Chris Evert",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Martina Navratilova",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Steffi Graf",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Monica Seles",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Arantxa Sanchez Vicario",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Martina Hingis",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Lindsay Davenport",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Jennifer Capriati",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Venus Williams",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Serena Williams",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kim Clijsters",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Justine Henin",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Amelie Mauresmo",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Maria Sharapova",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ana Ivanovic",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jelena Jankovic",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Dinara Safina",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Caroline Wozniacki",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Victoria Azarenka",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Angelique Kerber",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Karolina Pliskova",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Simona Halep",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Naomi Osaka",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Ashleigh Barty",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Iga Swiatek",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Aryna Sabalenka",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Coco Gauff",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tracy Austin",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Evonne Goolagong",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "f1-world-champions",
+    "prompt": "Name a driver who has won the Formula 1 World Championship.",
+    "category": "SPORTS",
+    "count": 34,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 12,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Lewis Hamilton (0 langs)",
+        "Michael Schumacher (0 langs)",
+        "Juan Manuel Fangio (0 langs)"
+      ],
+      "2": [
+        "Ayrton Senna (0 langs)",
+        "Max Verstappen (0 langs)",
+        "Jack Brabham (0 langs)"
+      ],
+      "3": [
+        "Emerson Fittipaldi (0 langs)",
+        "Mario Andretti (0 langs)",
+        "Jenson Button (0 langs)"
+      ],
+      "4": [
+        "Alberto Ascari (0 langs)",
+        "Mike Hawthorn (0 langs)",
+        "Phil Hill (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Lewis Hamilton",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Michael Schumacher",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Juan Manuel Fangio",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Alain Prost",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Sebastian Vettel",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Ayrton Senna",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Max Verstappen",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Jack Brabham",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Jackie Stewart",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Niki Lauda",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Nelson Piquet",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Fernando Alonso",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mika Hakkinen",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Jim Clark",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Emerson Fittipaldi",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mario Andretti",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jenson Button",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Nico Rosberg",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Kimi Raikkonen",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Damon Hill",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jacques Villeneuve",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Nigel Mansell",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Alan Jones",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jody Scheckter",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "James Hunt",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Giuseppe Farina",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Alberto Ascari",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Mike Hawthorn",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Phil Hill",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "John Surtees",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Denny Hulme",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Jochen Rindt",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Keke Rosberg",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Graham Hill",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "olympic-sports",
+    "prompt": "Name a sport at the Summer Olympics.",
+    "category": "SPORTS",
+    "count": 35,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 12,
+      "4": 9
+    },
+    "tierExamples": {
+      "1": [
+        "Athletics (0 langs)",
+        "Swimming (0 langs)",
+        "Gymnastics (0 langs)"
+      ],
+      "2": [
+        "Tennis (0 langs)",
+        "Boxing (0 langs)",
+        "Judo (0 langs)"
+      ],
+      "3": [
+        "Shooting (0 langs)",
+        "Archery (0 langs)",
+        "Fencing (0 langs)"
+      ],
+      "4": [
+        "Surfing (0 langs)",
+        "Sport Climbing (0 langs)",
+        "Breaking (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Athletics",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Swimming",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Gymnastics",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Basketball",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Football",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Tennis",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Boxing",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Judo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Wrestling",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Weightlifting",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Cycling",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Rowing",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Canoeing",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Sailing",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Shooting",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Archery",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Fencing",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Equestrian",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Volleyball",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Handball",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Hockey",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Badminton",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Table Tennis",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Golf",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Rugby Sevens",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Skateboarding",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Surfing",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sport Climbing",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Breaking",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Triathlon",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Modern Pentathlon",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Diving",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Water Polo",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Synchronised Swimming",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Taekwondo",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "super-bowl-winners",
+    "prompt": "Name a team that has won the Super Bowl.",
+    "category": "SPORTS",
+    "count": 21,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 5,
+      "3": 7,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "New England Patriots (0 langs)",
+        "Pittsburgh Steelers (0 langs)",
+        "Dallas Cowboys (0 langs)"
+      ],
+      "2": [
+        "San Francisco 49ers (0 langs)",
+        "Green Bay Packers (0 langs)",
+        "New York Giants (0 langs)"
+      ],
+      "3": [
+        "Philadelphia Eagles (0 langs)",
+        "Baltimore Ravens (0 langs)",
+        "Tampa Bay Buccaneers (0 langs)"
+      ],
+      "4": [
+        "Chicago Bears (0 langs)",
+        "Washington Commanders (0 langs)",
+        "Miami Dolphins (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "New England Patriots",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pittsburgh Steelers",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Dallas Cowboys",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "San Francisco 49ers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Green Bay Packers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "New York Giants",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Denver Broncos",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kansas City Chiefs",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Philadelphia Eagles",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Baltimore Ravens",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tampa Bay Buccaneers",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Seattle Seahawks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Indianapolis Colts",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "New Orleans Saints",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Los Angeles Rams",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Chicago Bears",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Washington Commanders",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Miami Dolphins",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Oakland Raiders",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Minnesota Vikings",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Buffalo Bills",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "nolan-films",
+    "error": "Could not resolve entity \"Christopher Nolan\""
+  },
+  {
+    "id": "spielberg-films",
+    "error": "Could not resolve entity \"Steven Spielberg\""
+  },
+  {
+    "id": "tarantino-films",
+    "error": "Could not resolve entity \"Quentin Tarantino\""
+  },
+  {
+    "id": "kubrick-films",
+    "error": "Could not resolve entity \"Stanley Kubrick\""
+  },
+  {
+    "id": "hitchcock-films",
+    "error": "Could not resolve entity \"Alfred Hitchcock\""
+  },
+  {
+    "id": "scorsese-films",
+    "error": "Could not resolve entity \"Martin Scorsese\""
+  },
+  {
+    "id": "cameron-films",
+    "error": "Could not resolve entity \"James Cameron\""
+  },
+  {
+    "id": "ridley-scott-films",
+    "error": "Could not resolve entity \"Ridley Scott\""
+  },
+  {
+    "id": "peter-jackson-films",
+    "error": "Could not resolve entity \"Peter Jackson\""
+  },
+  {
+    "id": "tim-burton-films",
+    "error": "Could not resolve entity \"Tim Burton\""
+  },
+  {
+    "id": "wes-anderson-films",
+    "error": "Could not resolve entity \"Wes Anderson\""
+  },
+  {
+    "id": "coen-films",
+    "error": "Could not resolve entity \"Joel Coen\""
+  },
+  {
+    "id": "fincher-films",
+    "error": "Could not resolve entity \"David Fincher\""
+  },
+  {
+    "id": "villeneuve-films",
+    "error": "Could not resolve entity \"Denis Villeneuve\""
+  },
+  {
+    "id": "nolan-films-2",
+    "error": "Could not resolve entity \"Christopher Nolan\""
+  },
+  {
+    "id": "pixar-films",
+    "error": "Could not resolve entity \"John Lasseter\""
+  },
+  {
+    "id": "lucas-films",
+    "error": "Could not resolve entity \"George Lucas\""
+  },
+  {
+    "id": "zombie-films",
+    "error": "Could not resolve entity \"【entity-Rob Zombie¦canonical_name=Rob Zombie】\""
+  },
+  {
+    "id": "shyamalan-films",
+    "error": "Could not resolve entity \"【entity-M. Night Shyamalan¦canonical_name=M. Night Shyamalan】\""
+  },
+  {
+    "id": "zemeckis-films",
+    "error": "Could not resolve entity \"Robert Zemeckis\""
+  },
+  {
+    "id": "【entity-ghibli¦canonical_name=Ghibli】-films",
+    "prompt": "Name a film made by Studio 【entity-Ghibli¦canonical_name=Ghibli】.",
+    "category": "MOVIES",
+    "count": 22,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 6,
+      "3": 8,
+      "4": 5
+    },
+    "tierExamples": {
+      "1": [
+        "Spirited Away (0 langs)",
+        "My Neighbor Totoro (0 langs)",
+        "Princess Mononoke (0 langs)"
+      ],
+      "2": [
+        "Howl's Moving Castle (0 langs)",
+        "Kiki's Delivery Service (0 langs)",
+        "Grave of the Fireflies (0 langs)"
+      ],
+      "3": [
+        "The Boy and the Heron (0 langs)",
+        "The Tale of the Princess Kaguya (0 langs)",
+        "Whisper of the Heart (0 langs)"
+      ],
+      "4": [
+        "From Up on Poppy Hill (0 langs)",
+        "Pom Poko (0 langs)",
+        "My Neighbors the Yamadas (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Spirited Away",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "My Neighbor Totoro",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Princess Mononoke",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Howl's Moving Castle",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kiki's Delivery Service",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Grave of the Fireflies",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Castle in the Sky",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Nausicaa of the Valley of the Wind",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ponyo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Boy and the Heron",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The Tale of the Princess Kaguya",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Whisper of the Heart",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Only Yesterday",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Porco Rosso",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The Cat Returns",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "When Marnie Was There",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Arrietty",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "From Up on Poppy Hill",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pom Poko",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "My Neighbors the Yamadas",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tales from Earthsea",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Earwig and the Witch",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "pixar-films-list",
+    "prompt": "Name a film made by Pixar.",
+    "category": "MOVIES",
+    "count": 28,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 10,
+      "4": 7
+    },
+    "tierExamples": {
+      "1": [
+        "Toy Story (0 langs)",
+        "Toy Story 2 (0 langs)",
+        "Toy Story 3 (0 langs)"
+      ],
+      "2": [
+        "Finding Nemo (0 langs)",
+        "Finding Dory (0 langs)",
+        "The Incredibles (0 langs)"
+      ],
+      "3": [
+        "Inside Out (0 langs)",
+        "Inside Out 2 (0 langs)",
+        "Coco (0 langs)"
+      ],
+      "4": [
+        "Cars (0 langs)",
+        "Cars 2 (0 langs)",
+        "Cars 3 (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Toy Story",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Toy Story 2",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Toy Story 3",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Toy Story 4",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Finding Nemo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Finding Dory",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Incredibles",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Incredibles 2",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Monsters Inc",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Monsters University",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Up",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Inside Out",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Inside Out 2",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Coco",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Soul",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Luca",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Turning Red",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Elemental",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ratatouille",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "WALL-E",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Brave",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cars",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Cars 2",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Cars 3",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "A Bug's Life",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Onward",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Lightyear",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Elio",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "disney-animated",
+    "prompt": "Name a Walt Disney animated film.",
+    "category": "MOVIES",
+    "count": 42,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 6,
+      "2": 11,
+      "3": 15,
+      "4": 10
+    },
+    "tierExamples": {
+      "1": [
+        "Snow White and the Seven Dwarfs (0 langs)",
+        "Pinocchio (0 langs)",
+        "Fantasia (0 langs)"
+      ],
+      "2": [
+        "Alice in Wonderland (0 langs)",
+        "Peter Pan (0 langs)",
+        "Lady and the Tramp (0 langs)"
+      ],
+      "3": [
+        "The Lion King (0 langs)",
+        "Pocahontas (0 langs)",
+        "Mulan (0 langs)"
+      ],
+      "4": [
+        "Big Hero 6 (0 langs)",
+        "Wreck-It Ralph (0 langs)",
+        "The Princess and the Frog (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Snow White and the Seven Dwarfs",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pinocchio",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Fantasia",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Dumbo",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bambi",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cinderella",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Alice in Wonderland",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Peter Pan",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Lady and the Tramp",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Sleeping Beauty",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "101 Dalmatians",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Jungle Book",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Aristocats",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Robin Hood",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Little Mermaid",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Beauty and the Beast",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Aladdin",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Lion King",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pocahontas",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mulan",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tarzan",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lilo & Stitch",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The Emperor's New Groove",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tangled",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Frozen",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Frozen II",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Moana",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Zootopia",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Encanto",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Wish",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Strange World",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Raya and the Last Dragon",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Big Hero 6",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Wreck-It Ralph",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The Princess and the Frog",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bolt",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Chicken Little",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Meet the Robinsons",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Atlantis: The Lost Empire",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Dinosaur",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Hercules",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The Hunchback of Notre Dame",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "marvel-films",
+    "prompt": "Name a film in the Marvel Cinematic Universe.",
+    "category": "MOVIES",
+    "count": 36,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 13,
+      "4": 9
+    },
+    "tierExamples": {
+      "1": [
+        "Iron Man (0 langs)",
+        "The Incredible Hulk (0 langs)",
+        "Iron Man 2 (0 langs)"
+      ],
+      "2": [
+        "The Avengers (0 langs)",
+        "Iron Man 3 (0 langs)",
+        "Thor: The Dark World (0 langs)"
+      ],
+      "3": [
+        "Guardians of the Galaxy Vol. 2 (0 langs)",
+        "Spider-Man: Homecoming (0 langs)",
+        "Thor: Ragnarok (0 langs)"
+      ],
+      "4": [
+        "Doctor Strange in the Multiverse of Madness (0 langs)",
+        "Thor: Love and Thunder (0 langs)",
+        "Black Panther: Wakanda Forever (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Iron Man",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "The Incredible Hulk",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Iron Man 2",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Thor",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Captain America: The First Avenger",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "The Avengers",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Iron Man 3",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Thor: The Dark World",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Captain America: The Winter Soldier",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Guardians of the Galaxy",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Avengers: Age of Ultron",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ant-Man",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Captain America: Civil War",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Doctor Strange",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Guardians of the Galaxy Vol. 2",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Spider-Man: Homecoming",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Thor: Ragnarok",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Black Panther",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Avengers: Infinity War",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ant-Man and the Wasp",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Captain Marvel",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Avengers: Endgame",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Spider-Man: Far From Home",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Black Widow",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Shang-Chi",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Eternals",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Spider-Man: No Way Home",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Doctor Strange in the Multiverse of Madness",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Thor: Love and Thunder",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Black Panther: Wakanda Forever",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Ant-Man and the Wasp: Quantumania",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Guardians of the Galaxy Vol. 3",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The Marvels",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Deadpool & Wolverine",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Captain America: Brave New World",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Thunderbolts*",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "star-wars-films",
+    "prompt": "Name a Star Wars film.",
+    "category": "MOVIES",
+    "count": 11,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Star Wars: Episode IV - A New Hope (0 langs)",
+        "Star Wars: Episode V - The Empire Strikes Back (0 langs)"
+      ],
+      "2": [
+        "Star Wars: Episode VI - Return of the Jedi (0 langs)",
+        "Star Wars: Episode I - The Phantom Menace (0 langs)",
+        "Star Wars: Episode II - Attack of the Clones (0 langs)"
+      ],
+      "3": [
+        "Star Wars: Episode III - Revenge of the Sith (0 langs)",
+        "Star Wars: Episode VII - The Force Awakens (0 langs)",
+        "Star Wars: Episode VIII - The Last Jedi (0 langs)"
+      ],
+      "4": [
+        "Rogue One: A Star Wars Story (0 langs)",
+        "Solo: A Star Wars Story (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 11 answers",
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Star Wars: Episode IV - A New Hope",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Star Wars: Episode V - The Empire Strikes Back",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Star Wars: Episode VI - Return of the Jedi",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Star Wars: Episode I - The Phantom Menace",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Star Wars: Episode II - Attack of the Clones",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Star Wars: Episode III - Revenge of the Sith",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Star Wars: Episode VII - The Force Awakens",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Star Wars: Episode VIII - The Last Jedi",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Star Wars: Episode IX - The Rise of Skywalker",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Rogue One: A Star Wars Story",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Solo: A Star Wars Story",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-films",
+    "prompt": "Name a Harry Potter film.",
+    "category": "MOVIES",
+    "count": 8,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Harry Potter and the Philosopher's Stone (0 langs)"
+      ],
+      "2": [
+        "Harry Potter and the Chamber of Secrets (0 langs)",
+        "Harry Potter and the Prisoner of Azkaban (0 langs)"
+      ],
+      "3": [
+        "Harry Potter and the Goblet of Fire (0 langs)",
+        "Harry Potter and the Order of the Phoenix (0 langs)",
+        "Harry Potter and the Half-Blood Prince (0 langs)"
+      ],
+      "4": [
+        "Harry Potter and the Deathly Hallows - Part 1 (0 langs)",
+        "Harry Potter and the Deathly Hallows - Part 2 (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 8 answers",
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Harry Potter and the Philosopher's Stone",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Harry Potter and the Chamber of Secrets",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Harry Potter and the Prisoner of Azkaban",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Harry Potter and the Goblet of Fire",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Harry Potter and the Order of the Phoenix",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Harry Potter and the Half-Blood Prince",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Harry Potter and the Deathly Hallows - Part 1",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Harry Potter and the Deathly Hallows - Part 2",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "james-bond-films",
+    "prompt": "Name a James Bond film.",
+    "category": "MOVIES",
+    "count": 25,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 6,
+      "3": 9,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Dr. No (0 langs)",
+        "From Russia with Love (0 langs)",
+        "Goldfinger (0 langs)"
+      ],
+      "2": [
+        "You Only Live Twice (0 langs)",
+        "On Her Majesty's Secret Service (0 langs)",
+        "Diamonds Are Forever (0 langs)"
+      ],
+      "3": [
+        "Moonraker (0 langs)",
+        "For Your Eyes Only (0 langs)",
+        "Octopussy (0 langs)"
+      ],
+      "4": [
+        "Die Another Day (0 langs)",
+        "Casino Royale (0 langs)",
+        "Quantum of Solace (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Dr. No",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "From Russia with Love",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Goldfinger",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Thunderball",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "You Only Live Twice",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "On Her Majesty's Secret Service",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Diamonds Are Forever",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Live and Let Die",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Man with the Golden Gun",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Spy Who Loved Me",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Moonraker",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "For Your Eyes Only",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Octopussy",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "A View to a Kill",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The Living Daylights",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Licence to Kill",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "GoldenEye",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tomorrow Never Dies",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The World Is Not Enough",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Die Another Day",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Casino Royale",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Quantum of Solace",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Skyfall",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Spectre",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "No Time to Die",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "beatles-studio-albums",
+    "error": "Could not resolve entity \"【entity-The Beatles¦canonical_name=The Beatles】\""
+  },
+  {
+    "id": "taylor-swift-studio-albums",
+    "error": "Could not resolve entity \"【entity-Taylor Swift¦canonical_name=Taylor Swift】\""
+  },
+  {
+    "id": "【entity-beyonce¦canonical_name=Beyonce】-albums",
+    "error": "Could not resolve entity \"【entity-Beyonce¦canonical_name=Beyonce】\""
+  },
+  {
+    "id": "【entity-drake¦canonical_name=Drake】-albums",
+    "error": "Could not resolve entity \"【entity-Drake¦canonical_name=Drake】\""
+  },
+  {
+    "id": "kendrick-albums",
+    "error": "Could not resolve entity \"【entity-Kendrick Lamar¦canonical_name=Kendrick Lamar】\""
+  },
+  {
+    "id": "【entity-eminem¦canonical_name=Eminem】-albums",
+    "error": "Could not resolve entity \"【entity-Eminem¦canonical_name=Eminem】\""
+  },
+  {
+    "id": "coldplay-albums",
+    "error": "Could not resolve entity \"Coldplay\""
+  },
+  {
+    "id": "queen-albums",
+    "error": "Could not resolve entity \"Queen\""
+  },
+  {
+    "id": "abba-albums",
+    "error": "Could not resolve entity \"ABBA\""
+  },
+  {
+    "id": "pink-floyd-albums",
+    "error": "Could not resolve entity \"Pink Floyd\""
+  },
+  {
+    "id": "led-zeppelin-albums",
+    "error": "Could not resolve entity \"Led Zeppelin\""
+  },
+  {
+    "id": "metallica-albums",
+    "error": "Could not resolve entity \"Metallica\""
+  },
+  {
+    "id": "radiohead-albums",
+    "error": "Could not resolve entity \"Radiohead\""
+  },
+  {
+    "id": "oasis-albums",
+    "error": "Could not resolve entity \"Oasis\""
+  },
+  {
+    "id": "arctic-monkeys-albums",
+    "error": "Could not resolve entity \"Arctic Monkeys\""
+  },
+  {
+    "id": "billie-eilish-albums",
+    "error": "Could not resolve entity \"Billie Eilish\""
+  },
+  {
+    "id": "olivia-rodrigo-albums",
+    "error": "Could not resolve entity \"Olivia Rodrigo\""
+  },
+  {
+    "id": "adele-albums",
+    "error": "Could not resolve entity \"Adele\""
+  },
+  {
+    "id": "ed-sheeran-albums",
+    "error": "Could not resolve entity \"Ed Sheeran\""
+  },
+  {
+    "id": "the-weeknd-albums",
+    "error": "Could not resolve entity \"The Weeknd\""
+  },
+  {
+    "id": "beatles-songs",
+    "prompt": "Name a song by The Beatles.",
+    "category": "MUSIC",
+    "count": 51,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 8,
+      "2": 13,
+      "3": 18,
+      "4": 12
+    },
+    "tierExamples": {
+      "1": [
+        "Hey Jude (0 langs)",
+        "Let It Be (0 langs)",
+        "Yesterday (0 langs)"
+      ],
+      "2": [
+        "A Hard Day's Night (0 langs)",
+        "Yellow Submarine (0 langs)",
+        "Eleanor Rigby (0 langs)"
+      ],
+      "3": [
+        "Norwegian Wood (0 langs)",
+        "Ticket to Ride (0 langs)",
+        "Day Tripper (0 langs)"
+      ],
+      "4": [
+        "From Me to You (0 langs)",
+        "She's Leaving Home (0 langs)",
+        "When I'm Sixty-Four (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Hey Jude",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Let It Be",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Yesterday",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Come Together",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Here Comes the Sun",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Twist and Shout",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Love Me Do",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Help!",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "A Hard Day's Night",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Yellow Submarine",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Eleanor Rigby",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Penny Lane",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Strawberry Fields Forever",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "All You Need Is Love",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Blackbird",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "While My Guitar Gently Weeps",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Something",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Get Back",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Don't Let Me Down",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Across the Universe",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "In My Life",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Norwegian Wood",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ticket to Ride",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Day Tripper",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "We Can Work It Out",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Paperback Writer",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lucy in the Sky with Diamonds",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Sgt. Pepper's Lonely Hearts Club Band",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "With a Little Help from My Friends",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "A Day in the Life",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Revolution",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Back in the U.S.S.R.",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ob-La-Di, Ob-La-Da",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The Long and Winding Road",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Eight Days a Week",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Can't Buy Me Love",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "I Want to Hold Your Hand",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "She Loves You",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Please Please Me",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "From Me to You",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "She's Leaving Home",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "When I'm Sixty-Four",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Good Day Sunshine",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Got to Get You into My Life",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Lady Madonna",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Hello, Goodbye",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "I Am the Walrus",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "All My Loving",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "And I Love Her",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "If I Fell",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Things We Said Today",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "queen-songs",
+    "prompt": "Name a song by Queen.",
+    "category": "MUSIC",
+    "count": 26,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 4,
+      "2": 7,
+      "3": 9,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "Bohemian Rhapsody (0 langs)",
+        "We Will Rock You (0 langs)",
+        "We Are the Champions (0 langs)"
+      ],
+      "2": [
+        "Somebody to Love (0 langs)",
+        "Another One Bites the Dust (0 langs)",
+        "Killer Queen (0 langs)"
+      ],
+      "3": [
+        "The Show Must Go On (0 langs)",
+        "A Kind of Magic (0 langs)",
+        "Who Wants to Live Forever (0 langs)"
+      ],
+      "4": [
+        "Hammer to Fall (0 langs)",
+        "One Vision (0 langs)",
+        "Princes of the Universe (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Bohemian Rhapsody",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "We Will Rock You",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "We Are the Champions",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Don't Stop Me Now",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Somebody to Love",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Another One Bites the Dust",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Killer Queen",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Under Pressure",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Crazy Little Thing Called Love",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Radio Ga Ga",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "I Want to Break Free",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Show Must Go On",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "A Kind of Magic",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Who Wants to Live Forever",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "I Want It All",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Innuendo",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Love of My Life",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "You're My Best Friend",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bicycle Race",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Fat Bottomed Girls",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Hammer to Fall",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "One Vision",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Princes of the Universe",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The Miracle",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "In My Defence",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Too Much Love Will Kill You",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "taylor-swift-songs",
+    "prompt": "Name a song by Taylor Swift.",
+    "category": "MUSIC",
+    "count": 46,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 16,
+      "4": 11
+    },
+    "tierExamples": {
+      "1": [
+        "Shake It Off (0 langs)",
+        "Blank Space (0 langs)",
+        "Love Story (0 langs)"
+      ],
+      "2": [
+        "Cardigan (0 langs)",
+        "Willow (0 langs)",
+        "August (0 langs)"
+      ],
+      "3": [
+        "The Man (0 langs)",
+        "Midnight Rain (0 langs)",
+        "Bejeweled (0 langs)"
+      ],
+      "4": [
+        "Fearless (0 langs)",
+        "Mine (0 langs)",
+        "Sparks Fly (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Shake It Off",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Blank Space",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Love Story",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "You Belong with Me",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Anti-Hero",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cruel Summer",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "All Too Well",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cardigan",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Willow",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "August",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Enchanted",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "I Knew You Were Trouble",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "We Are Never Ever Getting Back Together",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "22",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Red",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Style",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Wildest Dreams",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Delicate",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Lover",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Man",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Midnight Rain",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bejeweled",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Karma",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lavender Haze",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Snow on the Beach",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Champagne Problems",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tolerate It",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Right Where You Left Me",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mr. Perfectly Fine",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Teardrops on My Guitar",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "【entity-Tim McGraw¦canonical_name=Tim McGraw】",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Our Song",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Picture to Burn",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Should've Said No",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Fifteen",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Fearless",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Mine",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sparks Fly",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Back to December",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Mean",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The Story of Us",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Speak Now",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Dear John",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Better Than Revenge",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Haunted",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Long Live",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "mario-kart-games",
+    "prompt": "Name a game in the Mario Kart series.",
+    "category": "GAMES",
+    "count": 15,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      20,
+      30,
+      30,
+      20
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 5,
+      "3": 5,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Super Mario Kart (0 langs)",
+        "Mario Kart 64 (0 langs)",
+        "Mario Kart: Super Circuit (0 langs)"
+      ],
+      "2": [
+        "Mario Kart: Double Dash (0 langs)",
+        "Mario Kart DS (0 langs)",
+        "Mario Kart Wii (0 langs)"
+      ],
+      "3": [
+        "Mario Kart 8 Deluxe (0 langs)",
+        "Mario Kart Tour (0 langs)",
+        "Mario Kart Live: Home Circuit (0 langs)"
+      ],
+      "4": [
+        "Mario Kart Arcade GP 2 (0 langs)",
+        "Mario Kart Arcade GP DX (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Super Mario Kart",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Mario Kart 64",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Mario Kart: Super Circuit",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Mario Kart: Double Dash",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mario Kart DS",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mario Kart Wii",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mario Kart 7",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mario Kart 8",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mario Kart 8 Deluxe",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mario Kart Tour",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mario Kart Live: Home Circuit",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mario Kart World",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mario Kart Arcade GP",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mario Kart Arcade GP 2",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Mario Kart Arcade GP DX",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "pokemon-games",
+    "prompt": "Name a mainline Pokemon game.",
+    "category": "GAMES",
+    "count": 34,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 5,
+      "2": 9,
+      "3": 12,
+      "4": 8
+    },
+    "tierExamples": {
+      "1": [
+        "Pokemon Red (0 langs)",
+        "Pokemon Blue (0 langs)",
+        "Pokemon Yellow (0 langs)"
+      ],
+      "2": [
+        "Pokemon Crystal (0 langs)",
+        "Pokemon Ruby (0 langs)",
+        "Pokemon Sapphire (0 langs)"
+      ],
+      "3": [
+        "Pokemon Black (0 langs)",
+        "Pokemon White (0 langs)",
+        "Pokemon Black 2 (0 langs)"
+      ],
+      "4": [
+        "Pokemon Sword (0 langs)",
+        "Pokemon Shield (0 langs)",
+        "Pokemon Scarlet (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Pokemon Red",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pokemon Blue",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pokemon Yellow",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pokemon Gold",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pokemon Silver",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pokemon Crystal",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Ruby",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Sapphire",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Emerald",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon FireRed",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon LeafGreen",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Diamond",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Pearl",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Platinum",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pokemon Black",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon White",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Black 2",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon White 2",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon X",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Y",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Omega Ruby",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Alpha Sapphire",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Sun",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Moon",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Ultra Sun",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Ultra Moon",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pokemon Sword",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Shield",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Scarlet",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Violet",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Legends: Arceus",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Legends: Z-A",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Let's Go Pikachu",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pokemon Let's Go Eevee",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "zelda-games",
+    "prompt": "Name a game in The Legend of Zelda series.",
+    "category": "GAMES",
+    "count": 21,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 3,
+      "2": 5,
+      "3": 7,
+      "4": 6
+    },
+    "tierExamples": {
+      "1": [
+        "The Legend of Zelda (0 langs)",
+        "Zelda II: The Adventure of Link (0 langs)",
+        "A Link to the Past (0 langs)"
+      ],
+      "2": [
+        "Link's Awakening (0 langs)",
+        "Ocarina of Time (0 langs)",
+        "Majora's Mask (0 langs)"
+      ],
+      "3": [
+        "The Wind Waker (0 langs)",
+        "Four Swords Adventures (0 langs)",
+        "The Minish Cap (0 langs)"
+      ],
+      "4": [
+        "A Link Between Worlds (0 langs)",
+        "Tri Force Heroes (0 langs)",
+        "Breath of the Wild (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "The Legend of Zelda",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Zelda II: The Adventure of Link",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "A Link to the Past",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Link's Awakening",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ocarina of Time",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Majora's Mask",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Oracle of Seasons",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Oracle of Ages",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "The Wind Waker",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Four Swords Adventures",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "The Minish Cap",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Twilight Princess",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Phantom Hourglass",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Spirit Tracks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Skyward Sword",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "A Link Between Worlds",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tri Force Heroes",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Breath of the Wild",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tears of the Kingdom",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Echoes of Wisdom",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Link's Awakening (2019)",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "minecraft-biomes",
+    "prompt": "Name a biome in Minecraft.",
+    "category": "GAMES",
+    "count": 43,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 6,
+      "2": 11,
+      "3": 15,
+      "4": 11
+    },
+    "tierExamples": {
+      "1": [
+        "Plains (0 langs)",
+        "Forest (0 langs)",
+        "Birch Forest (0 langs)"
+      ],
+      "2": [
+        "Desert (0 langs)",
+        "Savanna (0 langs)",
+        "Badlands (0 langs)"
+      ],
+      "3": [
+        "Beach (0 langs)",
+        "River (0 langs)",
+        "Frozen River (0 langs)"
+      ],
+      "4": [
+        "Nether Wastes (0 langs)",
+        "Soul Sand Valley (0 langs)",
+        "Crimson Forest (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Plains",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Forest",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Birch Forest",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Dark Forest",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Jungle",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bamboo Jungle",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Desert",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Savanna",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Badlands",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Taiga",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Snowy Taiga",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Snowy Plains",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Swamp",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mangrove Swamp",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Mushroom Fields",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Ocean",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Deep Ocean",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Beach",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "River",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Frozen River",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Frozen Ocean",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Stony Shore",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Meadow",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cherry Grove",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grove",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Snowy Slopes",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Frozen Peaks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jagged Peaks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Stony Peaks",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Dripstone Caves",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lush Caves",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Deep Dark",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Nether Wastes",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Soul Sand Valley",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Crimson Forest",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Warped Forest",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Basalt Deltas",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The End",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "End Barrens",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Small End Islands",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "End Midlands",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "End Highlands",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "The Void",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "【entity-fortnite¦canonical_name=Fortnite】-seasons",
+    "prompt": "Name a 【entity-Fortnite¦canonical_name=Fortnite】 Chapter 1 season.",
+    "category": "GAMES",
+    "count": 13,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 2,
+      "2": 3,
+      "3": 5,
+      "4": 3
+    },
+    "tierExamples": {
+      "1": [
+        "Season 1 (0 langs)",
+        "Season 2 (0 langs)"
+      ],
+      "2": [
+        "Season 3 (0 langs)",
+        "Season 4 (0 langs)",
+        "Season 5 (0 langs)"
+      ],
+      "3": [
+        "Season 6 (0 langs)",
+        "Season 7 (0 langs)",
+        "Season 8 (0 langs)"
+      ],
+      "4": [
+        "Chapter 2 Season 1 (0 langs)",
+        "Chapter 2 Season 2 (0 langs)",
+        "Chapter 2 Season 3 (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 13 answers",
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Season 1",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Season 2",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Season 3",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Season 4",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Season 5",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Season 6",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Season 7",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Season 8",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Season 9",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Season X",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Chapter 2 Season 1",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Chapter 2 Season 2",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Chapter 2 Season 3",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "gta-games",
+    "prompt": "Name a Grand Theft Auto game.",
+    "category": "GAMES",
+    "count": 13,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 2,
+      "2": 3,
+      "3": 5,
+      "4": 3
+    },
+    "tierExamples": {
+      "1": [
+        "Grand Theft Auto (0 langs)",
+        "Grand Theft Auto II (0 langs)"
+      ],
+      "2": [
+        "Grand Theft Auto III (0 langs)",
+        "Grand Theft Auto: Vice City (0 langs)",
+        "Grand Theft Auto: San Andreas (0 langs)"
+      ],
+      "3": [
+        "Grand Theft Auto: Liberty City Stories (0 langs)",
+        "Grand Theft Auto: Vice City Stories (0 langs)",
+        "Grand Theft Auto IV (0 langs)"
+      ],
+      "4": [
+        "Grand Theft Auto: Chinatown Wars (0 langs)",
+        "Grand Theft Auto V (0 langs)",
+        "Grand Theft Auto VI (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 13 answers",
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Grand Theft Auto",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Grand Theft Auto II",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Grand Theft Auto III",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Grand Theft Auto: Vice City",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Grand Theft Auto: San Andreas",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Grand Theft Auto: Liberty City Stories",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grand Theft Auto: Vice City Stories",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grand Theft Auto IV",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grand Theft Auto: The Lost and Damned",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grand Theft Auto: The Ballad of Gay Tony",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grand Theft Auto: Chinatown Wars",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Grand Theft Auto V",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Grand Theft Auto VI",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "fifa-world-cup-winners",
+    "prompt": "Name a country that has won the FIFA World Cup.",
+    "category": "GAMES",
+    "count": 8,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 2
+    },
+    "tierExamples": {
+      "1": [
+        "Brazil (0 langs)"
+      ],
+      "2": [
+        "Germany (0 langs)",
+        "Italy (0 langs)"
+      ],
+      "3": [
+        "Argentina (0 langs)",
+        "France (0 langs)",
+        "Uruguay (0 langs)"
+      ],
+      "4": [
+        "England (0 langs)",
+        "Spain (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Only 8 answers",
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Brazil",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Germany",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Italy",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Argentina",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "France",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Uruguay",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "England",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Spain",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "dog-breeds",
+    "prompt": "Name a breed of dog.",
+    "category": "GAMES",
+    "count": 51,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 8,
+      "2": 13,
+      "3": 18,
+      "4": 12
+    },
+    "tierExamples": {
+      "1": [
+        "Labrador Retriever (0 langs)",
+        "German Shepherd (0 langs)",
+        "Golden Retriever (0 langs)"
+      ],
+      "2": [
+        "German Shorthaired Pointer (0 langs)",
+        "Dachshund (0 langs)",
+        "Pembroke Welsh Corgi (0 langs)"
+      ],
+      "3": [
+        "Pomeranian (0 langs)",
+        "Havanese (0 langs)",
+        "Shetland Sheepdog (0 langs)"
+      ],
+      "4": [
+        "Samoyed (0 langs)",
+        "Alaskan Malamute (0 langs)",
+        "Chow Chow (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Labrador Retriever",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "German Shepherd",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Golden Retriever",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "French Bulldog",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bulldog",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Poodle",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Beagle",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Rottweiler",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "German Shorthaired Pointer",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Dachshund",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pembroke Welsh Corgi",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Australian Shepherd",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Yorkshire Terrier",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Boxer",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Great Dane",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Siberian Husky",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Cavalier King Charles Spaniel",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Dobermann",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Miniature Schnauzer",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Shih Tzu",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Boston Terrier",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pomeranian",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Havanese",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Shetland Sheepdog",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Brittany",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cocker Spaniel",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Border Collie",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Chihuahua",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pug",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Maltese",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Jack Russell Terrier",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Australian Cattle Dog",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Dalmatian",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Basset Hound",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Weimaraner",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bernese Mountain Dog",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Newfoundland",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Akita",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Shiba Inu",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Samoyed",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Alaskan Malamute",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Chow Chow",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Shar Pei",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bichon Frise",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Lhasa Apso",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "West Highland White Terrier",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Scottish Terrier",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Staffordshire Bull Terrier",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Whippet",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Greyhound",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Belgian Malinois",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "cat-breeds",
+    "prompt": "Name a breed of cat.",
+    "category": "GAMES",
+    "count": 37,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 6,
+      "2": 9,
+      "3": 13,
+      "4": 9
+    },
+    "tierExamples": {
+      "1": [
+        "British Shorthair (0 langs)",
+        "Persian (0 langs)",
+        "Maine Coon (0 langs)"
+      ],
+      "2": [
+        "Sphynx (0 langs)",
+        "Abyssinian (0 langs)",
+        "Birman (0 langs)"
+      ],
+      "3": [
+        "Devon Rex (0 langs)",
+        "Cornish Rex (0 langs)",
+        "Exotic Shorthair (0 langs)"
+      ],
+      "4": [
+        "Selkirk Rex (0 langs)",
+        "Japanese Bobtail (0 langs)",
+        "Siberian (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "British Shorthair",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Persian",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Maine Coon",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Ragdoll",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Siamese",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Bengal",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Sphynx",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Abyssinian",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Birman",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Oriental Shorthair",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "American Shorthair",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Scottish Fold",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Burmese",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Russian Blue",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Norwegian Forest Cat",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Devon Rex",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cornish Rex",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Exotic Shorthair",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Himalayan",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Manx",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Turkish Angora",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Turkish Van",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Egyptian Mau",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Savannah",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Balinese",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tonkinese",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Chartreux",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bombay",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Selkirk Rex",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Japanese Bobtail",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Siberian",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Somali",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Singapura",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Munchkin",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "LaPerm",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Peterbald",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Ocicat",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "fruits",
+    "prompt": "Name a fruit.",
+    "category": "GEOGRAPHY",
+    "count": 49,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 17,
+      "4": 13
+    },
+    "tierExamples": {
+      "1": [
+        "Apple (0 langs)",
+        "Banana (0 langs)",
+        "Orange (0 langs)"
+      ],
+      "2": [
+        "Pineapple (0 langs)",
+        "Pear (0 langs)",
+        "Peach (0 langs)"
+      ],
+      "3": [
+        "Passion Fruit (0 langs)",
+        "Dragon Fruit (0 langs)",
+        "Lychee (0 langs)"
+      ],
+      "4": [
+        "Gooseberry (0 langs)",
+        "Elderberry (0 langs)",
+        "Boysenberry (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Apple",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Banana",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Orange",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Mango",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Strawberry",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Grape",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Watermelon",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Pineapple",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pear",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Peach",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Cherry",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Blueberry",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Raspberry",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Blackberry",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Lemon",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Lime",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Kiwi",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Papaya",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Guava",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Passion Fruit",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Dragon Fruit",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Lychee",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Plum",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Apricot",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Fig",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Date",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Coconut",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Avocado",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Pomegranate",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cantaloupe",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Honeydew",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Grapefruit",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tangerine",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Clementine",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Nectarine",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Cranberry",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Gooseberry",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Elderberry",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Boysenberry",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Kumquat",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Starfruit",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Jackfruit",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Durian",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Persimmon",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Quince",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Mulberry",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Acai",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Currant",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tamarind",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "vegetables",
+    "prompt": "Name a vegetable.",
+    "category": "GEOGRAPHY",
+    "count": 44,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 11,
+      "3": 15,
+      "4": 11
+    },
+    "tierExamples": {
+      "1": [
+        "Carrot (0 langs)",
+        "Potato (0 langs)",
+        "Broccoli (0 langs)"
+      ],
+      "2": [
+        "Kale (0 langs)",
+        "Onion (0 langs)",
+        "Garlic (0 langs)"
+      ],
+      "3": [
+        "Beetroot (0 langs)",
+        "Turnip (0 langs)",
+        "Parsnip (0 langs)"
+      ],
+      "4": [
+        "Chard (0 langs)",
+        "Bok Choy (0 langs)",
+        "Spring Onion (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "Carrot",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Potato",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Broccoli",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cauliflower",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Cabbage",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Lettuce",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Spinach",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Kale",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Onion",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Garlic",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Tomato",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Cucumber",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pepper",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Aubergine",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Courgette",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Pumpkin",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Squash",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Sweet Potato",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Beetroot",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Turnip",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Parsnip",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Radish",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Celery",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Asparagus",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Green Beans",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Peas",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Sweetcorn",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Leek",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Mushroom",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Artichoke",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Brussels Sprouts",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Okra",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Edamame",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Chard",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Bok Choy",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Spring Onion",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Shallot",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Fennel",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Celeriac",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Swede",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Yam",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Taro",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Cassava",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Plantain",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "countries-capital",
+    "prompt": "Name a capital city in Europe.",
+    "category": "GEOGRAPHY",
+    "count": 49,
+    "medianViews": 0,
+    "spread": 0,
+    "splitUsed": [
+      15,
+      25,
+      35,
+      25
+    ],
+    "note": "",
+    "tierCounts": {
+      "1": 7,
+      "2": 12,
+      "3": 17,
+      "4": 13
+    },
+    "tierExamples": {
+      "1": [
+        "London (0 langs)",
+        "Paris (0 langs)",
+        "Berlin (0 langs)"
+      ],
+      "2": [
+        "Brussels (0 langs)",
+        "Vienna (0 langs)",
+        "Prague (0 langs)"
+      ],
+      "3": [
+        "Bern (0 langs)",
+        "Luxembourg City (0 langs)",
+        "Monaco (0 langs)"
+      ],
+      "4": [
+        "Podgorica (0 langs)",
+        "Pristina (0 langs)",
+        "Sarajevo (0 langs)"
+      ]
+    },
+    "warnings": [
+      "Median views 0 - check titles"
+    ],
+    "_full": [
+      {
+        "label": "London",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Paris",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Berlin",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Rome",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Madrid",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Lisbon",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Amsterdam",
+        "score": 0,
+        "tier": 1
+      },
+      {
+        "label": "Brussels",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Vienna",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Prague",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Warsaw",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Budapest",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Athens",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Stockholm",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Oslo",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Copenhagen",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Helsinki",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Dublin",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Reykjavik",
+        "score": 0,
+        "tier": 2
+      },
+      {
+        "label": "Bern",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Luxembourg City",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Monaco",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Andorra la Vella",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Valletta",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Nicosia",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Riga",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Vilnius",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tallinn",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bratislava",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Ljubljana",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Zagreb",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Belgrade",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Sofia",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Bucharest",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Skopje",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Tirana",
+        "score": 0,
+        "tier": 3
+      },
+      {
+        "label": "Podgorica",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Pristina",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Sarajevo",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Chisinau",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Kyiv",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Minsk",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Moscow",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Ankara",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Tbilisi",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Yerevan",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Baku",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "Vaduz",
+        "score": 0,
+        "tier": 4
+      },
+      {
+        "label": "San Marino",
+        "score": 0,
+        "tier": 4
+      }
+    ]
+  },
+  {
+    "id": "python-keywords",
+    "prompt": "Name a reserved keyword in the Python language.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "http-methods",
+    "prompt": "Name a standard HTTP request method.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "js-keywords",
+    "prompt": "Name a reserved keyword in JavaScript.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "html-tags",
+    "prompt": "Name an HTML tag.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  },
+  {
+    "id": "css-properties",
+    "prompt": "Name a CSS property.",
+    "category": "TECH",
+    "skipped": true,
+    "note": "Manual tiers: already set"
+  }
+]
