@@ -1,4 +1,6 @@
-// scripts/wikidata/calibrate.mjs - v10 - use real enwiki title for pageviews, absolute tier bands. No percentile forcing.
+// scripts/wikidata/calibrate.mjs - v10.1 FINAL
+// Lists from Wikidata, tiers from 【entity-Wikipedia¦canonical_name=Wikipedia】 pageviews by REAL enwiki title.
+// 1 SPARQL query per topic + batched pageviews (50 titles per request). No fallback, no per-answer calls.
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
 import { loadCache, getCached, addToCache } from "./cache.mjs";
@@ -60,6 +62,27 @@ const ALIASES = {
 };
 const normalise = (label) => ALIASES[clean(label)] || clean(label);
 
+// FIX for Netherlands / Denmark: Kingdom / Realm articles get far fewer views than the country article
+const ARTICLE_ALIASES = {
+  "Kingdom of the Netherlands": "Netherlands",
+  "Kingdom of Denmark": "Denmark",
+  "Danish Realm": "Denmark",
+  "Kingdom of Spain": "Spain",
+  "Kingdom of Sweden": "Sweden",
+  "Kingdom of Norway": "Norway",
+  "Kingdom of Belgium": "Belgium",
+  "Kingdom of Morocco": "Morocco",
+  "Kingdom of Jordan": "Jordan",
+  "Kingdom of Cambodia": "Cambodia",
+  "Kingdom of Bhutan": "Bhutan",
+  "Kingdom of Bahrain": "Bahrain",
+  "Kingdom of Saudi Arabia": "Saudi Arabia",
+  "Kingdom of Lesotho": "Lesotho",
+  "Kingdom of Eswatini": "Eswatini",
+  "Kingdom of Thailand": "Thailand",
+  "Republic of Ireland": "Ireland"
+};
+
 async function searchQid(name) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
@@ -101,8 +124,6 @@ function extractInner(sparql) {
   return s;
 }
 
-// FIX: also fetch ?articleTitle - the real enwiki title, not the label.
-// New York (state), Georgia (U.S. state), Washington (state), The Gambia, etc.
 function buildFullQuery(sparql) {
   const inner = extractInner(sparql);
   return "SELECT DISTINCT ?item ?itemLabel ?links ?articleTitle WHERE { " + inner + " ?item wikibase:sitelinks ?links . OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?articleTitle . } SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } ORDER BY DESC(?links) LIMIT 500";
@@ -149,7 +170,9 @@ async function fetchSparql(sparql) {
     if (!label || /^Q\d+$/.test(label)) continue;
     if (seen.has(label.toLowerCase())) continue;
     seen.add(label.toLowerCase());
-    out.push({ qid: it.qid, label, sitelinks: it.sitelinks, articleTitle: it.articleTitle || label });
+    const rawTitle = it.articleTitle || label;
+    const articleTitle = ARTICLE_ALIASES[rawTitle] || rawTitle;
+    out.push({ qid: it.qid, label, sitelinks: it.sitelinks, articleTitle });
   }
   return out;
 }
@@ -190,8 +213,6 @@ const MANUAL = {
   "css-properties": { "color": 100, "background": 100, "font-size": 100, "margin": 100, "padding": 100, "display": 100, "position": 250, "width": 100, "height": 100, "border": 250, "flex": 250, "grid": 250, "opacity": 500, "transform": 500, "transition": 500, "animation": 500, "z-index": 500, "overflow": 500, "cursor": 500, "box-shadow": 500 }
 };
 
-// FIX: absolute bands, not percentile. 93k views should be 250/500, not forced to 1000.
-// If pageviews is 0 (article missing), fall back to sitelinks.
 function tierFor(item) {
   const pv = item.pageviews || 0;
   if (pv > 0) {
