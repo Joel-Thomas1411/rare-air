@@ -530,8 +530,7 @@
       { "answer": "Albert Costa", "tier": 1000, "aliases": ["Costa"] },
       { "answer": "Juan Carlos Ferrero", "tier": 1000, "aliases": ["Ferrero"] },
       { "answer": "Gaston Gaudio", "tier": 1000, "aliases": ["Gaudio"] },
-      { "answer": "Andy Roddick", "tier": 1000, "aliases": ["Roddick"] },
-      { "answer": "Roger Federer", "tier": 100, "aliases": ["Federer"] }
+      { "answer": "Andy Roddick", "tier": 1000, "aliases": ["Roddick"] }
     ]
   },
   "nolan-films": {
