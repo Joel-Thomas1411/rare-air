@@ -4278,5 +4278,818 @@
         "aliases": []
       }
     ]
+  },
+  "tim-burton-films": {
+    "updated": "2026-12-08T22:31:56.058Z",
+    "answers": [
+      {
+        "label": "Charlie and the Chocolate Factory",
+        "sitelinks": 66,
+        "pageviews": 70133,
+        "articleTitle": "Charlie and the Chocolate Factory (film)",
+        "aliases": []
+      },
+      {
+        "label": "Edward Scissorhands",
+        "sitelinks": 58,
+        "pageviews": 64618,
+        "articleTitle": "Edward Scissorhands",
+        "aliases": []
+      },
+      {
+        "label": "Sweeney Todd: The Demon Barber of Fleet Street",
+        "sitelinks": 57,
+        "pageviews": 32822,
+        "articleTitle": "Sweeney Todd: The Demon Barber of Fleet Street (2007 film)",
+        "aliases": []
+      },
+      {
+        "label": "Big Fish",
+        "sitelinks": 53,
+        "pageviews": 44551,
+        "articleTitle": "Big Fish",
+        "aliases": []
+      },
+      {
+        "label": "Beetlejuice",
+        "sitelinks": 53,
+        "pageviews": 48087,
+        "articleTitle": "Beetlejuice",
+        "aliases": []
+      },
+      {
+        "label": "Planet of the Apes",
+        "sitelinks": 53,
+        "pageviews": 26136,
+        "articleTitle": "Planet of the Apes (2001 film)",
+        "aliases": []
+      },
+      {
+        "label": "Ed Wood",
+        "sitelinks": 48,
+        "pageviews": 25120,
+        "articleTitle": "Ed Wood (film)",
+        "aliases": []
+      },
+      {
+        "label": "Dumbo",
+        "sitelinks": 47,
+        "pageviews": 14358,
+        "articleTitle": "Dumbo (2019 film)",
+        "aliases": []
+      },
+      {
+        "label": "Frankenweenie",
+        "sitelinks": 45,
+        "pageviews": 19398,
+        "articleTitle": "Frankenweenie (2012 film)",
+        "aliases": []
+      },
+      {
+        "label": "Big Eyes",
+        "sitelinks": 44,
+        "pageviews": 26187,
+        "articleTitle": "Big Eyes",
+        "aliases": []
+      },
+      {
+        "label": "Miss Peregrine's Home for Peculiar Children",
+        "sitelinks": 41,
+        "pageviews": 27840,
+        "articleTitle": "Miss Peregrine's Home for Peculiar Children (film)",
+        "aliases": []
+      },
+      {
+        "label": "Beetlejuice Beetlejuice",
+        "sitelinks": 40,
+        "pageviews": 38483,
+        "articleTitle": "Beetlejuice Beetlejuice",
+        "aliases": []
+      },
+      {
+        "label": "Pee-wee's Big Adventure",
+        "sitelinks": 23,
+        "pageviews": 17313,
+        "articleTitle": "Pee-wee's Big Adventure",
+        "aliases": []
+      },
+      {
+        "label": "Hansel and Gretel",
+        "sitelinks": 11,
+        "pageviews": 950,
+        "articleTitle": "Hansel and Gretel (1983 TV special)",
+        "aliases": []
+      },
+      {
+        "label": "Conversations with Vincent",
+        "sitelinks": 2,
+        "pageviews": 16,
+        "articleTitle": "Conversations with Vincent",
+        "aliases": []
+      },
+      {
+        "label": "Tim Burton's Commercials",
+        "sitelinks": 1,
+        "pageviews": 0,
+        "articleTitle": "Tim Burton's Commercials",
+        "aliases": []
+      },
+      {
+        "label": "1997",
+        "sitelinks": 1,
+        "pageviews": 5939,
+        "articleTitle": "1997",
+        "aliases": []
+      }
+    ]
+  },
+  "wes-anderson-films": {
+    "updated": "2026-12-08T22:31:58.191Z",
+    "answers": [
+      {
+        "label": "Fantastic Mr. Fox",
+        "sitelinks": 62,
+        "pageviews": 54792,
+        "articleTitle": "Fantastic Mr. Fox (film)",
+        "aliases": []
+      },
+      {
+        "label": "The Grand Budapest Hotel",
+        "sitelinks": 62,
+        "pageviews": 66727,
+        "articleTitle": "The Grand Budapest Hotel",
+        "aliases": []
+      },
+      {
+        "label": "Isle of Dogs",
+        "sitelinks": 43,
+        "pageviews": 33977,
+        "articleTitle": "Isle of Dogs (film)",
+        "aliases": []
+      },
+      {
+        "label": "The Royal Tenenbaums",
+        "sitelinks": 42,
+        "pageviews": 41106,
+        "articleTitle": "The Royal Tenenbaums",
+        "aliases": []
+      },
+      {
+        "label": "Asteroid City",
+        "sitelinks": 41,
+        "pageviews": 31965,
+        "articleTitle": "Asteroid City",
+        "aliases": []
+      },
+      {
+        "label": "The Darjeeling Limited",
+        "sitelinks": 38,
+        "pageviews": 19415,
+        "articleTitle": "The Darjeeling Limited",
+        "aliases": []
+      },
+      {
+        "label": "The Life Aquatic with Steve Zissou",
+        "sitelinks": 36,
+        "pageviews": 21858,
+        "articleTitle": "The Life Aquatic with Steve Zissou",
+        "aliases": []
+      },
+      {
+        "label": "The French Dispatch",
+        "sitelinks": 34,
+        "pageviews": 27968,
+        "articleTitle": "The French Dispatch",
+        "aliases": []
+      },
+      {
+        "label": "Rushmore",
+        "sitelinks": 34,
+        "pageviews": 21282,
+        "articleTitle": "Rushmore (film)",
+        "aliases": []
+      },
+      {
+        "label": "The Phoenician Scheme",
+        "sitelinks": 27,
+        "pageviews": 48738,
+        "articleTitle": "The Phoenician Scheme",
+        "aliases": []
+      },
+      {
+        "label": "Bottle Rocket",
+        "sitelinks": 27,
+        "pageviews": 18305,
+        "articleTitle": "Bottle Rocket",
+        "aliases": []
+      },
+      {
+        "label": "The Wonderful Story of Henry Sugar and Three More",
+        "sitelinks": 5,
+        "pageviews": 16987,
+        "articleTitle": "The Wonderful Story of Henry Sugar and Three More",
+        "aliases": []
+      },
+      {
+        "label": "Cousin Ben Troop Screening with Jason Schwartzman",
+        "sitelinks": 1,
+        "pageviews": 62,
+        "articleTitle": "Cousin Ben Troop Screening with Jason Schwartzman",
+        "aliases": []
+      }
+    ]
+  },
+  "coen-films": {
+    "updated": "2026-12-08T22:32:01.231Z",
+    "answers": [
+      {
+        "label": "Paris, je t'aime",
+        "sitelinks": 35,
+        "pageviews": 6995,
+        "articleTitle": "Paris, je t'aime",
+        "aliases": []
+      },
+      {
+        "label": "To Each His Own Cinema",
+        "sitelinks": 22,
+        "pageviews": 2489,
+        "articleTitle": "To Each His Own Cinema",
+        "aliases": []
+      }
+    ]
+  },
+  "fincher-films": {
+    "updated": "2026-12-08T22:32:03.572Z",
+    "answers": [
+      {
+        "label": "The Social Network",
+        "sitelinks": 74,
+        "pageviews": 75098,
+        "articleTitle": "The Social Network",
+        "aliases": []
+      },
+      {
+        "label": "Gone Girl",
+        "sitelinks": 60,
+        "pageviews": 86302,
+        "articleTitle": "Gone Girl (film)",
+        "aliases": []
+      },
+      {
+        "label": "Zodiac",
+        "sitelinks": 52,
+        "pageviews": 65922,
+        "articleTitle": "Zodiac (film)",
+        "aliases": []
+      },
+      {
+        "label": "The Girl with the Dragon Tattoo",
+        "sitelinks": 50,
+        "pageviews": 99227,
+        "articleTitle": "The Girl with the Dragon Tattoo (2011 film)",
+        "aliases": []
+      },
+      {
+        "label": "Panic Room",
+        "sitelinks": 42,
+        "pageviews": 32644,
+        "articleTitle": "Panic Room",
+        "aliases": []
+      },
+      {
+        "label": "The Game",
+        "sitelinks": 41,
+        "pageviews": 40805,
+        "articleTitle": "The Game (1997 film)",
+        "aliases": []
+      },
+      {
+        "label": "Mank",
+        "sitelinks": 37,
+        "pageviews": 54529,
+        "articleTitle": "Mank",
+        "aliases": []
+      },
+      {
+        "label": "The Killer",
+        "sitelinks": 32,
+        "pageviews": 60782,
+        "articleTitle": "The Killer (2023 film)",
+        "aliases": []
+      },
+      {
+        "label": "The Further Mis-Adventures of Cliff Booth",
+        "sitelinks": 22,
+        "pageviews": 782226,
+        "articleTitle": "The Further Mis-Adventures of Cliff Booth",
+        "aliases": []
+      }
+    ]
+  },
+  "villeneuve-films": {
+    "updated": "2026-12-08T22:32:05.968Z",
+    "answers": [
+      {
+        "label": "Arrival",
+        "sitelinks": 66,
+        "pageviews": 138573,
+        "articleTitle": "Arrival (film)",
+        "aliases": []
+      },
+      {
+        "label": "Sicario",
+        "sitelinks": 52,
+        "pageviews": 119608,
+        "articleTitle": "Sicario (2015 film)",
+        "aliases": []
+      },
+      {
+        "label": "Prisoners",
+        "sitelinks": 42,
+        "pageviews": 151591,
+        "articleTitle": "Prisoners (2013 film)",
+        "aliases": []
+      },
+      {
+        "label": "Enemy",
+        "sitelinks": 37,
+        "pageviews": 94626,
+        "articleTitle": "Enemy (2013 film)",
+        "aliases": []
+      },
+      {
+        "label": "Polytechnique",
+        "sitelinks": 21,
+        "pageviews": 23302,
+        "articleTitle": "Polytechnique (film)",
+        "aliases": []
+      },
+      {
+        "label": "August 32nd on Earth",
+        "sitelinks": 13,
+        "pageviews": 13721,
+        "articleTitle": "August 32nd on Earth",
+        "aliases": []
+      },
+      {
+        "label": "Maelstrom",
+        "sitelinks": 13,
+        "pageviews": 17368,
+        "articleTitle": "Maelström (film)",
+        "aliases": []
+      },
+      {
+        "label": "Cosmos",
+        "sitelinks": 8,
+        "pageviews": 505,
+        "articleTitle": "Cosmos (1996 film)",
+        "aliases": []
+      },
+      {
+        "label": "Bond 26",
+        "sitelinks": 4,
+        "pageviews": 34635,
+        "articleTitle": "Bond 26",
+        "aliases": []
+      },
+      {
+        "label": "Cleopatra",
+        "sitelinks": 1,
+        "pageviews": 557491,
+        "articleTitle": "Cleopatra",
+        "aliases": []
+      },
+      {
+        "label": "Happiness Bound",
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Happiness Bound",
+        "aliases": []
+      },
+      {
+        "label": "Rated R for Nudity",
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Rated R for Nudity",
+        "aliases": []
+      },
+      {
+        "label": "Rendezvous with Rama",
+        "sitelinks": 0,
+        "pageviews": 21942,
+        "articleTitle": "Rendezvous with Rama",
+        "aliases": []
+      }
+    ]
+  },
+  "pixar-films": {
+    "updated": "2026-12-08T22:32:08.243Z",
+    "answers": [
+      {
+        "label": "Cars",
+        "sitelinks": 82,
+        "pageviews": 68567,
+        "articleTitle": "Cars (film)",
+        "aliases": []
+      },
+      {
+        "label": "Tiny Toy Stories",
+        "sitelinks": 3,
+        "pageviews": 690,
+        "articleTitle": "Tiny Toy Stories",
+        "aliases": []
+      },
+      {
+        "label": "El Materdor",
+        "sitelinks": 1,
+        "pageviews": 13,
+        "articleTitle": "El Materdor",
+        "aliases": []
+      },
+      {
+        "label": "Rescue Squad Mater",
+        "sitelinks": 1,
+        "pageviews": 15,
+        "articleTitle": "Rescue Squad Mater",
+        "aliases": []
+      },
+      {
+        "label": "Unidentified Flying Mater",
+        "sitelinks": 1,
+        "pageviews": 9,
+        "articleTitle": "Unidentified Flying Mater",
+        "aliases": []
+      },
+      {
+        "label": "Cosmic Motors",
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Cosmic Motors",
+        "aliases": []
+      }
+    ]
+  },
+  "lucas-films": {
+    "updated": "2026-12-08T22:32:10.486Z",
+    "answers": [
+      {
+        "label": "Star Wars: Episode I – The Phantom Menace",
+        "sitelinks": 91,
+        "pageviews": 52008,
+        "articleTitle": "Star Wars: Episode I – The Phantom Menace",
+        "aliases": []
+      },
+      {
+        "label": "Star Wars: Episode III – Revenge of the Sith",
+        "sitelinks": 86,
+        "pageviews": 33816,
+        "articleTitle": "Star Wars: Episode III – Revenge of the Sith",
+        "aliases": []
+      },
+      {
+        "label": "Star Wars: Episode II – Attack of the Clones",
+        "sitelinks": 82,
+        "pageviews": 27425,
+        "articleTitle": "Star Wars: Episode II – Attack of the Clones",
+        "aliases": []
+      },
+      {
+        "label": "American Graffiti",
+        "sitelinks": 48,
+        "pageviews": 40134,
+        "articleTitle": "American Graffiti",
+        "aliases": []
+      },
+      {
+        "label": "THX 1138",
+        "sitelinks": 34,
+        "pageviews": 19941,
+        "articleTitle": "THX 1138",
+        "aliases": []
+      },
+      {
+        "label": "Bald: The Making of THX 1138",
+        "sitelinks": 3,
+        "pageviews": 173,
+        "articleTitle": "Bald: The Making of THX 1138",
+        "aliases": []
+      }
+    ]
+  },
+  "zombie-films": {
+    "updated": "2026-12-08T22:32:12.972Z",
+    "answers": [
+      {
+        "label": "Halloween",
+        "sitelinks": 35,
+        "pageviews": 23323,
+        "articleTitle": "Halloween (2007 film)",
+        "aliases": []
+      },
+      {
+        "label": "Halloween II",
+        "sitelinks": 34,
+        "pageviews": 13058,
+        "articleTitle": "Halloween II (2009 film)",
+        "aliases": []
+      },
+      {
+        "label": "Grindhouse",
+        "sitelinks": 30,
+        "pageviews": 21541,
+        "articleTitle": "Grindhouse (film)",
+        "aliases": []
+      },
+      {
+        "label": "House of 1000 Corpses",
+        "sitelinks": 30,
+        "pageviews": 18642,
+        "articleTitle": "House of 1000 Corpses",
+        "aliases": []
+      },
+      {
+        "label": "The Devil's Rejects",
+        "sitelinks": 27,
+        "pageviews": 15829,
+        "articleTitle": "The Devil's Rejects",
+        "aliases": []
+      },
+      {
+        "label": "3 from Hell",
+        "sitelinks": 19,
+        "pageviews": 10918,
+        "articleTitle": "3 from Hell",
+        "aliases": []
+      },
+      {
+        "label": "The Lords of Salem",
+        "sitelinks": 18,
+        "pageviews": 6224,
+        "articleTitle": "The Lords of Salem (film)",
+        "aliases": []
+      },
+      {
+        "label": "27",
+        "sitelinks": 18,
+        "pageviews": 8366,
+        "articleTitle": "31 (film)",
+        "aliases": []
+      },
+      {
+        "label": "The Haunted World of El Superbeasto",
+        "sitelinks": 10,
+        "pageviews": 4606,
+        "articleTitle": "The Haunted World of El Superbeasto",
+        "aliases": []
+      },
+      {
+        "label": "The Munsters",
+        "sitelinks": 9,
+        "pageviews": 10237,
+        "articleTitle": "The Munsters (2022 film)",
+        "aliases": []
+      }
+    ]
+  },
+  "shyamalan-films": {
+    "updated": "2026-12-08T22:32:15.682Z",
+    "answers": [
+      {
+        "label": "The Sixth Sense",
+        "sitelinks": 68,
+        "pageviews": 100986,
+        "articleTitle": "The Sixth Sense",
+        "aliases": []
+      },
+      {
+        "label": "The Village",
+        "sitelinks": 52,
+        "pageviews": 39703,
+        "articleTitle": "The Village (2004 film)",
+        "aliases": []
+      },
+      {
+        "label": "Split",
+        "sitelinks": 49,
+        "pageviews": 59125,
+        "articleTitle": "Split (2016 American film)",
+        "aliases": []
+      },
+      {
+        "label": "Unbreakable",
+        "sitelinks": 48,
+        "pageviews": 38649,
+        "articleTitle": "Unbreakable (film)",
+        "aliases": []
+      },
+      {
+        "label": "Signs",
+        "sitelinks": 47,
+        "pageviews": 25118,
+        "articleTitle": "Signs (film)",
+        "aliases": []
+      },
+      {
+        "label": "After Earth",
+        "sitelinks": 45,
+        "pageviews": 26316,
+        "articleTitle": "After Earth",
+        "aliases": []
+      },
+      {
+        "label": "The Happening",
+        "sitelinks": 41,
+        "pageviews": 46234,
+        "articleTitle": "The Happening (2008 film)",
+        "aliases": []
+      },
+      {
+        "label": "Glass",
+        "sitelinks": 41,
+        "pageviews": 48004,
+        "articleTitle": "Glass (2019 film)",
+        "aliases": []
+      },
+      {
+        "label": "Lady in the Water",
+        "sitelinks": 36,
+        "pageviews": 14494,
+        "articleTitle": "Lady in the Water",
+        "aliases": []
+      },
+      {
+        "label": "The Visit",
+        "sitelinks": 34,
+        "pageviews": 32376,
+        "articleTitle": "The Visit (2015 American film)",
+        "aliases": []
+      },
+      {
+        "label": "Trap",
+        "sitelinks": 32,
+        "pageviews": 61166,
+        "articleTitle": "Trap (2024 film)",
+        "aliases": []
+      },
+      {
+        "label": "Knock at the Cabin",
+        "sitelinks": 31,
+        "pageviews": 49826,
+        "articleTitle": "Knock at the Cabin",
+        "aliases": []
+      },
+      {
+        "label": "Old",
+        "sitelinks": 30,
+        "pageviews": 68409,
+        "articleTitle": "Old (film)",
+        "aliases": []
+      },
+      {
+        "label": "Wide Awake",
+        "sitelinks": 16,
+        "pageviews": 7308,
+        "articleTitle": "Wide Awake (1998 film)",
+        "aliases": []
+      },
+      {
+        "label": "Remain",
+        "sitelinks": 14,
+        "pageviews": 142509,
+        "articleTitle": "Remain (film)",
+        "aliases": []
+      },
+      {
+        "label": "Praying with Anger",
+        "sitelinks": 12,
+        "pageviews": 4706,
+        "articleTitle": "Praying with Anger",
+        "aliases": []
+      },
+      {
+        "label": "Labor of Love",
+        "sitelinks": 2,
+        "pageviews": 5,
+        "articleTitle": "Labor of Love (2015 film)",
+        "aliases": []
+      }
+    ]
+  },
+  "zemeckis-films": {
+    "updated": "2026-12-08T22:32:17.961Z",
+    "answers": [
+      {
+        "label": "Cast Away",
+        "sitelinks": 69,
+        "pageviews": 61589,
+        "articleTitle": "Cast Away",
+        "aliases": []
+      },
+      {
+        "label": "Who Framed Roger Rabbit",
+        "sitelinks": 61,
+        "pageviews": 53565,
+        "articleTitle": "Who Framed Roger Rabbit",
+        "aliases": []
+      },
+      {
+        "label": "Death Becomes Her",
+        "sitelinks": 52,
+        "pageviews": 45177,
+        "articleTitle": "Death Becomes Her",
+        "aliases": []
+      },
+      {
+        "label": "Beowulf",
+        "sitelinks": 50,
+        "pageviews": 28587,
+        "articleTitle": "Beowulf (2007 film)",
+        "aliases": []
+      },
+      {
+        "label": "The Polar Express",
+        "sitelinks": 47,
+        "pageviews": 156828,
+        "articleTitle": "The Polar Express (film)",
+        "aliases": []
+      },
+      {
+        "label": "Romancing the Stone",
+        "sitelinks": 44,
+        "pageviews": 22493,
+        "articleTitle": "Romancing the Stone",
+        "aliases": []
+      },
+      {
+        "label": "A Christmas Carol",
+        "sitelinks": 41,
+        "pageviews": 75273,
+        "articleTitle": "A Christmas Carol (2009 film)",
+        "aliases": []
+      },
+      {
+        "label": "Flight",
+        "sitelinks": 41,
+        "pageviews": 62533,
+        "articleTitle": "Flight (2012 film)",
+        "aliases": []
+      },
+      {
+        "label": "The Walk",
+        "sitelinks": 38,
+        "pageviews": 11049,
+        "articleTitle": "The Walk (2015 film)",
+        "aliases": []
+      },
+      {
+        "label": "Pinocchio",
+        "sitelinks": 32,
+        "pageviews": 18185,
+        "articleTitle": "Pinocchio (2022 live-action film)",
+        "aliases": []
+      },
+      {
+        "label": "Here",
+        "sitelinks": 25,
+        "pageviews": 22587,
+        "articleTitle": "Here (2024 film)",
+        "aliases": []
+      },
+      {
+        "label": "Welcome to Marwen",
+        "sitelinks": 19,
+        "pageviews": 10293,
+        "articleTitle": "Welcome to Marwen",
+        "aliases": []
+      },
+      {
+        "label": "Used Cars",
+        "sitelinks": 18,
+        "pageviews": 8253,
+        "articleTitle": "Used Cars",
+        "aliases": []
+      },
+      {
+        "label": "Two-Fisted Tales",
+        "sitelinks": 6,
+        "pageviews": 617,
+        "articleTitle": "Two-Fisted Tales (film)",
+        "aliases": []
+      },
+      {
+        "label": "Behind the Burly Q",
+        "sitelinks": 1,
+        "pageviews": 262,
+        "articleTitle": "Behind the Burly Q",
+        "aliases": []
+      },
+      {
+        "label": "Who Framed Roger Rabbit?, It's Roger's Rabbit!",
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Who Framed Roger Rabbit?, It's Roger's Rabbit!",
+        "aliases": []
+      }
+    ]
   }
 }
