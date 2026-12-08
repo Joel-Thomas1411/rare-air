@@ -27,6 +27,51 @@ cloudImage.src = "/art/cloud-bank.webp";
 const balloonImage = new Image();
 balloonImage.src = "/art/balloon.webp";
 
+// Add near the top of public/sky.js
+window.relayFleet = []; // Array of { id, name, meters, color, lockedIn }
+
+function drawRelayFleet(ctx, canvasWidth, canvasHeight, baseAltitude, balloonImg) {
+  if (!window.relayFleet || window.relayFleet.length === 0) return;
+
+  window.relayFleet.forEach((player, idx) => {
+    // Spread players horizontally across the sky
+    const laneCount = window.relayFleet.length + 1;
+    const x = (canvasWidth / laneCount) * (idx + 1);
+
+    // Position vertically relative to the current camera altitude
+    const deltaMeters = (player.meters || 0) - baseAltitude;
+    const y = Math.max(70, Math.min(canvasHeight - 110, (canvasHeight * 0.52) - deltaMeters * 0.35));
+
+    ctx.save();
+    ctx.translate(x, y);
+
+    // Draw slightly smaller tinted balloon for rivals/teammates
+    const scale = 0.68;
+    if (balloonImg && balloonImg.complete) {
+      ctx.globalAlpha = 0.92;
+      ctx.drawImage(balloonImg, -36 * scale, -54 * scale, 72 * scale, 108 * scale);
+    }
+
+    // Floating player pill & altitude tag below their basket
+    ctx.globalAlpha = 1;
+    ctx.font = "600 12px 'DM Sans', sans-serif";
+    const label = `${player.lockedIn ? "✓ " : ""}${player.name} · ${player.meters || 0}m`;
+    const padX = 8;
+    const textW = ctx.measureText(label).width;
+
+    ctx.fillStyle = player.lockedIn ? "rgba(16, 185, 129, 0.9)" : "rgba(15, 23, 42, 0.72)";
+    ctx.beginPath();
+    ctx.roundRect(-(textW / 2) - padX, 42, textW + padX * 2, 22, 11);
+    ctx.fill();
+
+    ctx.fillStyle = "#ffffff";
+    ctx.textAlign = "center";
+    ctx.fillText(label, 0, 57);
+    ctx.restore();
+  });
+}
+
+
 const landmarks = [
   { altitude: 250, label: "Kites on the breeze", side: 1 },
   { altitude: 650, label: "A little bird country", side: -1 },
