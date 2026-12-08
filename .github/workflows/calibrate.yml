@@ -1,4 +1,26 @@
-name: Calibrate tiers
+name: Calibrate
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many templates"
+        default: "5"
+      only:
+        description: "Comma list, e.g. us-states,nba-teams"
+        default: ""
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/wikidata/calibrate.mjs --limit=${{ inputs.limit }} --only=${{ inputs.only }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: calibration-out
+          path: calibration-out/name: Calibrate tiers
 on:
   workflow_dispatch:
     inputs:
