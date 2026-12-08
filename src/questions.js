@@ -18,7 +18,6 @@ export const questions = Object.values(wikidataPack).map((q) => ({
 })).map(withTranslations);
 
 export const bankInfo = { bankSize: questions.length, latestBatch: 'wikidata' };
-export const bankInfo = {bankSize:questions.length, latestBatch:batches[batches.length-1]?.batch || 'legacy'};
 export { normalize, evaluate, publicQuestion } from './answers.js';
 const topicGroups = [
   {
