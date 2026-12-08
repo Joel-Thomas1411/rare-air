@@ -1,24 +1,27 @@
 import wikidataPack from '../content/packs/rare-air-wikidata.json';
-import {withTranslations} from './localization.js';
+import { withTranslations } from './localization.js';
 
 const tierMap = { 100: 0, 250: 1, 500: 2, 1000: 3 };
 
 export const legacyQuestions = [];
 export const bank = [];
 export const batches = [];
+
 export const questions = Object.entries(wikidataPack).map(([id, q]) => ({
   id,
   prompt: q.prompt,
   category: q.category,
   answers: q.answers.map((a) => ({
-    answer: a.answer.trim(),
+    answer: String(a.answer).trim(),
     tier: tierMap[a.tier] ?? 0,
-    aliases: (a.aliases || []).map((x) => x.trim()),
+    aliases: (a.aliases || []).map((x) => String(x).trim()),
   })),
 })).map(withTranslations);
 
 export const bankInfo = { bankSize: questions.length, latestBatch: 'wikidata' };
+
 export { normalize, evaluate, publicQuestion } from './answers.js';
+
 const topicGroups = [
   {
     id: 'world', label: 'Around the world', description: 'Geography and history',
@@ -30,7 +33,7 @@ const topicGroups = [
   },
   {
     id: 'nature', label: 'The natural world', description: 'Animals, plants and the living planet',
-    categories: ['NATURE'],
+    categories: ['NATURE', 'ANIMALS'],
   },
   {
     id: 'movies', label: 'At the movies', description: 'Films, characters and the big screen',
@@ -54,16 +57,16 @@ const topicGroups = [
   },
   {
     id: 'everyday', label: 'Food & everyday', description: 'Familiar things with surprising answers',
-    categories: ['FOOD', 'EVERYDAY'],
+    categories: ['FOOD', 'EVERYDAY', 'GENERAL'],
   },
 ];
 
 function cleanText(str) {
   return String(str || "")
     .toLowerCase()
-    .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // strip accents (é -> e)
-    .replace(/^(the|a|an)\s+/i, "")                    // ignore leading "the/a/an"
-    .replace(/[^a-z0-9\s]/g, "")                       // strip punctuation/hyphens
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/^(the|a|an)\s+/i, "")
+    .replace(/[^a-z0-9\s]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -78,7 +81,7 @@ function editDistance(a, b) {
         : 1 + Math.min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1]);
     }
   }
-  return dp[a.length][b.length];
+  return dp[a.length][j - 1] || dp[a.length][b.length];
 }
 
 function isForgivingMatch(rawGuess, rawTarget) {
@@ -86,30 +89,23 @@ function isForgivingMatch(rawGuess, rawTarget) {
   const target = cleanText(rawTarget);
   if (!guess || !target) return false;
   if (guess === target) return true;
-
-  // Match without spaces ("spiderman" === "spider man")
   const compactGuess = guess.replace(/\s/g, "");
   const compactTarget = target.replace(/\s/g, "");
   if (compactGuess === compactTarget) return true;
-
-  // Allow matching a multi-word answer by last word/surname if >= 5 chars (e.g. "tarantino")
   const targetWords = target.split(" ");
   if (targetWords.length > 1 && !guess.includes(" ") && guess.length >= 5) {
     const lastWord = targetWords[targetWords.length - 1];
     if (editDistance(guess, lastWord) <= 1) return true;
   }
-
-  // Generous typo allowance (~25% of word length, minimum 1 typo for 4+ letter words)
   const maxEdits = compactTarget.length >= 10 ? 3
     : compactTarget.length >= 7 ? 2
     : compactTarget.length >= 4 ? 1
     : 0;
-
   return maxEdits > 0 && editDistance(compactGuess, compactTarget) <= maxEdits;
 }
 
 export const practiceTopics = topicGroups.map(({ id, label, description, categories }) => ({
-  id, label, description,
+  id, label, description, categories,
   questionCount: questions.filter(question => categories.includes(question.category)).length,
 })).filter(topic => topic.questionCount >= 5);
 
@@ -119,9 +115,7 @@ export function schedule(key, legacyOnly = false, topic = null) {
     seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
   }
   const daily = /^\d{4}-\d{2}-\d{2}$/.test(key);
-  let pool = legacyOnly
-    ? [...legacyQuestions]
-    : [...legacyQuestions, ...bank.filter(question => !daily || question.releasedOn <= key)];
+  let pool = [...questions];
   if (topic !== null) {
     const group = topicGroups.find(group => group.id === topic);
     if (!group || daily || legacyOnly) throw new Error('Choose an available practice topic.');
