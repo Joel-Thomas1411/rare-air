@@ -16,7 +16,7 @@
     {
       "binding": "DB",
       "database_name": "rare-daily-db",
-      "database_id": "PASTE-YOUR-NEW-DATABASE-ID-HERE",
+      "database_id": "5a00077e-e265-4722-9de9-dc1f6ed4fa73",
       "migrations_dir": "migrations"
     }
   ],
