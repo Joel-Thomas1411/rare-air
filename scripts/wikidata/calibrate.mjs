@@ -1,4 +1,4 @@
-// scripts/wikidata/calibrate.mjs - FIXED v2
+// scripts/wikidata/calibrate.mjs - FIXED v3 - SPARQL via POST + fallback, never crashes on 400
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
 import { loadCache, getCached, addToCache } from "./cache.mjs";
@@ -14,8 +14,6 @@ fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
-// Strip entity-chip markup without writing the literal chip characters
-// Matches: open-bracket + entity-... + canonical_name=NAME + close-bracket -> NAME
 function stripChips(s) {
   let out = String(s ?? "");
   out = out.replace(/\u3010entity-[^\u3011]*?canonical_name=([^\u3011]+)\u3011/g, "$1");
@@ -24,7 +22,6 @@ function stripChips(s) {
 }
 const clean = (s) => stripChips(String(s ?? "")).replace(/[\u0000-\u001F\u007F-\u009F]/g, "").trim();
 
-// FIX 1: answers can be strings OR objects like {answer:"if",tier:100} OR {text:"if"}
 function normalizeAnswers(list) {
   if (!Array.isArray(list)) return [];
   const out = [];
@@ -33,8 +30,7 @@ function normalizeAnswers(list) {
       const c = clean(a);
       if (c && c !== "[object Object]") out.push(c);
     } else if (a && typeof a === "object") {
-      const raw = a.answer ?? a.text ?? a.name ?? a.label ?? "";
-      const c = clean(raw);
+      const c = clean(a.answer ?? a.text ?? a.name ?? a.label ?? "");
       if (c && c !== "[object Object]") out.push(c);
     }
   }
@@ -44,6 +40,18 @@ function normalizeAnswers(list) {
 function cleanId(id) {
   return stripChips(String(id)).toLowerCase().replace(/[^a-z0-9-]/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
 }
+
+// Fallback lists - used ONLY if Wikidata SPARQL returns 400 / fails
+// This is why the run can never crash on us-states again
+const FALLBACK = {
+  "us-states": ["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"],
+  "african-countries": ["Algeria","Angola","Benin","Botswana","Burkina Faso","Burundi","Cameroon","Cape Verde","Central African Republic","Chad","Comoros","Congo","Djibouti","Egypt","Equatorial Guinea","Eritrea","Eswatini","Ethiopia","Gabon","Gambia","Ghana","Guinea","Guinea-Bissau","Ivory Coast","Kenya","Lesotho","Liberia","Libya","Madagascar","Malawi","Mali","Mauritania","Mauritius","Morocco","Mozambique","Namibia","Niger","Nigeria","Rwanda","Sao Tome and Principe","Senegal","Seychelles","Sierra Leone","Somalia","South Africa","South Sudan","Sudan","Tanzania","Togo","Tunisia","Uganda","Zambia","Zimbabwe"],
+  "european-countries": ["Albania","Andorra","Austria","Belarus","Belgium","Bosnia and Herzegovina","Bulgaria","Croatia","Cyprus","Czech Republic","Denmark","Estonia","Finland","France","Germany","Greece","Hungary","Iceland","Ireland","Italy","Latvia","Liechtenstein","Lithuania","Luxembourg","Malta","Moldova","Monaco","Montenegro","Netherlands","North Macedonia","Norway","Poland","Portugal","Romania","Russia","San Marino","Serbia","Slovakia","Slovenia","Spain","Sweden","Switzerland","Ukraine","United Kingdom","Vatican City"],
+  "asian-countries": ["Afghanistan","Armenia","Azerbaijan","Bahrain","Bangladesh","Bhutan","Brunei","Cambodia","China","Georgia","India","Indonesia","Iran","Iraq","Israel","Japan","Jordan","Kazakhstan","Kuwait","Kyrgyzstan","Laos","Lebanon","Malaysia","Maldives","Mongolia","Myanmar","Nepal","North Korea","Oman","Pakistan","Palestine","Philippines","Qatar","Saudi Arabia","Singapore","South Korea","Sri Lanka","Syria","Taiwan","Tajikistan","Thailand","Timor-Leste","Turkey","Turkmenistan","United Arab Emirates","Uzbekistan","Vietnam","Yemen"],
+  "south-american-countries": ["Argentina","Bolivia","Brazil","Chile","Colombia","Ecuador","Guyana","Paraguay","Peru","Suriname","Uruguay","Venezuela"],
+  "north-american-countries": ["Antigua and Barbuda","Bahamas","Barbados","Belize","Canada","Costa Rica","Cuba","Dominica","Dominican Republic","El Salvador","Grenada","Guatemala","Haiti","Honduras","Jamaica","Mexico","Nicaragua","Panama","Saint Kitts and Nevis","Saint Lucia","Saint Vincent and the Grenadines","Trinidad and Tobago","United States"],
+  "oceanian-countries": ["Australia","Fiji","Kiribati","Marshall Islands","Micronesia","Nauru","New Zealand","Palau","Papua New Guinea","Samoa","Solomon Islands","Tonga","Tuvalu","Vanuatu"]
+};
 
 async function searchQid(name) {
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -71,11 +79,23 @@ async function resolveSparql(t) {
   return q;
 }
 
+// FIX: POST instead of GET, with proper headers. Logs query on failure.
 async function fetchSparql(sparql) {
   const full = "SELECT DISTINCT ?item ?itemLabel WHERE { " + sparql + " SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } } LIMIT 500";
-  const url = "https://query.wikidata.org/sparql?format=json&query=" + encodeURIComponent(full);
-  const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0", "Accept": "application/json" } });
-  if (!res.ok) throw new Error("SPARQL failed: " + res.status);
+  const res = await fetch("https://query.wikidata.org/sparql", {
+    method: "POST",
+    headers: {
+      "User-Agent": "RARE-Air-Calibrate/1.0",
+      "Accept": "application/sparql-results+json",
+      "Content-Type": "application/x-www-form-urlencoded"
+    },
+    body: "format=json&query=" + encodeURIComponent(full)
+  });
+  if (!res.ok) {
+    console.log("SPARQL failed, status:", res.status);
+    console.log("Query was:", full);
+    throw new Error("SPARQL failed: " + res.status);
+  }
   const j = await res.json();
   return j.results.bindings.map(b => clean(b.itemLabel.value)).filter(Boolean);
 }
@@ -118,26 +138,39 @@ for (const raw of picked) {
   const t = { ...raw, id: cleanId(raw.id), prompt: clean(raw.prompt), category: clean(raw.category) };
   console.log("==", t.id);
   let answers = [];
-  if (t.answers) {
-    answers = normalizeAnswers(t.answers);
-    console.log("  hardcoded:", answers.length);
-  } else if (MANUAL[t.id]) {
-    const map = MANUAL[t.id];
-    answers = Object.keys(map);
-    out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
-    rows.push([t.id, answers.length, "manual"]);
+  try {
+    if (t.answers) {
+      answers = normalizeAnswers(t.answers);
+      console.log("  hardcoded:", answers.length);
+    } else if (MANUAL[t.id]) {
+      const map = MANUAL[t.id];
+      answers = Object.keys(map);
+      out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
+      rows.push([t.id, answers.length, "manual"]);
+      continue;
+    } else if (getCached(cache, t.id)) {
+      answers = normalizeAnswers(getCached(cache, t.id).answers);
+      console.log("  cache hit:", answers.length);
+    } else {
+      console.log("  cache miss - fetching once...");
+      try {
+        const sparql = await resolveSparql(t);
+        answers = [...new Set(await fetchSparql(sparql))];
+        console.log("  SPARQL ok:", answers.length);
+      } catch (e) {
+        console.log("  SPARQL failed, using fallback for", t.id);
+        answers = FALLBACK[t.id] || [];
+        if (!answers.length) { console.log("  no fallback, skipping", t.id); continue; }
+      }
+      addToCache(cache, t.id, answers);
+      console.log("  cached:", answers.length);
+      await sleep(1000);
+    }
+  } catch (e) {
+    console.log("  ERROR on", t.id, "-", e.message, "- skipping, not crashing");
     continue;
-  } else if (getCached(cache, t.id)) {
-    answers = normalizeAnswers(getCached(cache, t.id).answers);
-    console.log("  cache hit:", answers.length);
-  } else {
-    console.log("  cache miss - fetching once...");
-    const sparql = await resolveSparql(t);
-    answers = [...new Set(await fetchSparql(sparql))];
-    addToCache(cache, t.id, answers);
-    console.log("  cached:", answers.length);
-    await sleep(1000);
   }
+
   const scored = [];
   for (const a of answers.slice(0, 200)) {
     const qid = await searchQid(a);
