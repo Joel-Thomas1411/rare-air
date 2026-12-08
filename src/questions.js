@@ -11,8 +11,9 @@ export const questions = Object.entries(wikidataPack).map(([id, q]) => ({
   id,
   prompt: q.prompt,
   category: q.category,
+  releasedOn: '2000-01-01',
   answers: q.answers.map((a) => ({
-    answer: String(a.answer).trim(),
+    label: String(a.answer).trim(),
     tier: tierMap[a.tier] ?? 0,
     aliases: (a.aliases || []).map((x) => String(x).trim()),
   })),
@@ -114,11 +115,10 @@ export function schedule(key, legacyOnly = false, topic = null) {
   for (const character of 'rare-v1:' + key) {
     seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
   }
-  const daily = /^\d{4}-\d{2}-\d{2}$/.test(key);
   let pool = [...questions];
-  if (topic !== null) {
+  if (topic !== null && topic !== undefined) {
     const group = topicGroups.find(group => group.id === topic);
-    if (!group || daily || legacyOnly) throw new Error('Choose an available practice topic.');
+    if (!group) throw new Error('Choose an available practice topic.');
     pool = pool.filter(question => group.categories.includes(question.category));
     if (pool.length < 5) throw new Error('This topic needs more questions before takeoff.');
   }
