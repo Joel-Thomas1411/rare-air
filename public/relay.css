@@ -30,6 +30,93 @@
 .relay-pilot img { position: absolute; left: calc(50% - 23px); width: 46px; height: 72px; object-fit: contain; transition: bottom 1s ease; filter: drop-shadow(2px 5px 4px #173c4722); }
 .relay-pilot strong { font-size: 13px; overflow-wrap: anywhere; text-align: center; }
 .relay-hearts { color: #ca704f; letter-spacing: 3px; font-size: 17px; margin: 7px 0 3px; }
+
+#relay-dialog[data-status="playing"] {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 20px 6vw 28px;
+  background: transparent;
+  backdrop-filter: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+#relay-dialog[data-status="playing"]::backdrop {
+  background: transparent;
+  backdrop-filter: none;
+}
+
+#relay-dialog[data-status="playing"] .relay-header {
+  width: 100%;
+  max-width: 960px;
+}
+
+#relay-dialog[data-status="playing"] .relay-header h2,
+#relay-dialog[data-status="playing"] .relay-header .eyebrow {
+  display: none;
+}
+
+#relay-dialog[data-status="playing"] .relay-fleet {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 auto;
+}
+
+#relay-dialog[data-status="playing"] .relay-pilot {
+  flex-direction: row;
+  padding: 6px 14px;
+  border-radius: 999px;
+  gap: 8px;
+  background: rgba(255, 253, 245, 0.78);
+  backdrop-filter: blur(8px);
+}
+
+#relay-dialog[data-status="playing"] .relay-pilot-sky,
+#relay-dialog[data-status="playing"] .relay-pilot small:not(.relay-pilot-status),
+#relay-dialog[data-status="playing"] .relay-report {
+  display: none;
+}
+
+#relay-dialog[data-status="playing"] .relay-question {
+  font-size: clamp(28px, 4.5vw, 52px);
+  max-width: 22ch;
+  margin: 12px auto;
+  color: #193e4a;
+}
+
+#relay-dialog[data-status="playing"] .relay-answer-form {
+  width: 100%;
+  max-width: 640px;
+  background: #fffdf5;
+  padding: 8px 8px 8px 20px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(25, 62, 74, 0.12);
+}
+
+#relay-dialog[data-status="playing"] .relay-answer-form input {
+  border: 0;
+  background: transparent;
+  padding: 10px 4px;
+}
+
+#relay-dialog[data-status="playing"] .relay-answer-form .primary {
+  background: #ca6149;
+  color: #fffdf5;
+  border-radius: 14px;
+  padding: 12px 22px;
+}
+
 .relay-pilot-score { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 12px; }
 .relay-pilot small { margin-top: 5px; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
 .relay-rank { margin-top: 10px; font-size: 13px; }
