@@ -43,6 +43,57 @@ const topicGroups = [
     categories: ['FOOD', 'EVERYDAY'],
   },
 ];
+
+function cleanText(str) {
+  return String(str || "")
+    .toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // strip accents (é -> e)
+    .replace(/^(the|a|an)\s+/i, "")                    // ignore leading "the/a/an"
+    .replace(/[^a-z0-9\s]/g, "")                       // strip punctuation/hyphens
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function editDistance(a, b) {
+  const dp = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) dp[0][j] = j;
+  for (let i = 1; i <= a.length; i++) {
+    for (let j = 1; j <= b.length; j++) {
+      dp[i][j] = a[i - 1] === b[j - 1]
+        ? dp[i - 1][j - 1]
+        : 1 + Math.min(dp[i - 1][j], dp[i][j - 1], dp[i - 1][j - 1]);
+    }
+  }
+  return dp[a.length][b.length];
+}
+
+function isForgivingMatch(rawGuess, rawTarget) {
+  const guess = cleanText(rawGuess);
+  const target = cleanText(rawTarget);
+  if (!guess || !target) return false;
+  if (guess === target) return true;
+
+  // Match without spaces ("spiderman" === "spider man")
+  const compactGuess = guess.replace(/\s/g, "");
+  const compactTarget = target.replace(/\s/g, "");
+  if (compactGuess === compactTarget) return true;
+
+  // Allow matching a multi-word answer by last word/surname if >= 5 chars (e.g. "tarantino")
+  const targetWords = target.split(" ");
+  if (targetWords.length > 1 && !guess.includes(" ") && guess.length >= 5) {
+    const lastWord = targetWords[targetWords.length - 1];
+    if (editDistance(guess, lastWord) <= 1) return true;
+  }
+
+  // Generous typo allowance (~25% of word length, minimum 1 typo for 4+ letter words)
+  const maxEdits = compactTarget.length >= 10 ? 3
+    : compactTarget.length >= 7 ? 2
+    : compactTarget.length >= 4 ? 1
+    : 0;
+
+  return maxEdits > 0 && editDistance(compactGuess, compactTarget) <= maxEdits;
+}
+
 export const practiceTopics = topicGroups.map(({ id, label, description, categories }) => ({
   id, label, description,
   questionCount: questions.filter(question => categories.includes(question.category)).length,
