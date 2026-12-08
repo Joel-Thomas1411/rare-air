@@ -102,7 +102,7 @@ async function resolveSparql(t) {
     for (const [key, name] of Object.entries(t.entities)) {
       const qid = await searchQid(clean(name));
       if (!qid) throw new Error("Could not find QID for " + name);
-      q = q.replaceAll("%" + key + "%", "wd:" + qid);
+         q = q.replaceAll("%" + key + "%", qid);
     }
   }
   return q;
