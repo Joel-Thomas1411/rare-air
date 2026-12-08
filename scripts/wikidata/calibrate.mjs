@@ -172,5 +172,3 @@ async function main() {
   console.log(`\n✅ Wrote ${OUT_DIR}/calibration.md`);
 }
 main().catch(e => { console.error(e); process.exit(1); });
-EOF
-node --check scripts/wikidata/calibrate.mjs && echo ok
