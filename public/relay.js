@@ -569,11 +569,7 @@ export function initRelay({
         act("answer", { answer: input.value.trim() });
     };
     dialog.append(form, fleet());
-    const used = node("div", undefined, "relay-used");
-    used.append(node("span", t("Already flown")));
-    for (const answer of room.used)
-      used.append(node("span", answer, "relay-answer-chip"));
-    dialog.append(used);
+    
     const latest = room.events.at(-1);
     if (latest) {
       const name =
@@ -637,7 +633,8 @@ export function initRelay({
     paintedTurn = room?.turn;
     paintedCode = room?.code;
     clearInterval(clock);
-    dialog.replaceChildren(shell());
+    dialog.dataset.status = room?.status || "setup";
+
     if (!room) setup();
     else {
       if (room.status === "waiting") lobby();
