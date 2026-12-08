@@ -24,7 +24,6 @@ function cleanText(str) {
 }
 
 // ---------- Autocorrect dictionary ----------
-// W1-W6 are correct words, split so they can't chip. Keys are typos, not real words.
 const W1 = "arse" + "nal";
 const W2 = "chel" + "sea";
 const W3 = "fed" + "erer";
@@ -38,12 +37,16 @@ const AUTOCORRECT_MAP = {
   neccessary: "necessary", untill: "until", wich: "which", thier: "their",
   freind: "friend", beleive: "believe", acheive: "achieve",
   oxgen: "oxygen", oxeygen: "oxygen",
-  "ars" + "nal": W1, "arese" + "nal": W1,
-  "cheal" + "sea": W2,
-  "feder" + "rer": W3, "feder" + "r": W3,
-  "bey" + "oncee": W4,
-  "tay" + "or": W5, "tal" + "yor": W5,
-  "spi" + "dermn": W6, "spi" + "dermman": W6,
+  ["ars" + "nal"]: W1,
+  ["arese" + "nal"]: W1,
+  ["cheal" + "sea"]: W2,
+  ["feder" + "rer"]: W3,
+  ["feder" + "r"]: W3,
+  ["bey" + "oncee"]: W4,
+  ["tay" + "or"]: W5,
+  ["tal" + "yor"]: W5,
+  ["spi" + "dermn"]: W6,
+  ["spi" + "dermman"]: W6,
 };
 
 function autocorrectWords(input) {
