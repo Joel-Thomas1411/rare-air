@@ -1,0 +1,1081 @@
+{
+  "us-states": {
+    "updated": "2026-12-08T22:14:00.473Z",
+    "answers": [
+      {
+        "label": "California",
+        "sitelinks": 290,
+        "pageviews": 194145,
+        "articleTitle": "California",
+        "aliases": []
+      },
+      {
+        "label": "Hawaii",
+        "sitelinks": 269,
+        "pageviews": 170274,
+        "articleTitle": "Hawaii",
+        "aliases": []
+      },
+      {
+        "label": "Alaska",
+        "sitelinks": 265,
+        "pageviews": 163927,
+        "articleTitle": "Alaska",
+        "aliases": []
+      },
+      {
+        "label": "Florida",
+        "sitelinks": 263,
+        "pageviews": 142151,
+        "articleTitle": "Florida",
+        "aliases": []
+      },
+      {
+        "label": "Texas",
+        "sitelinks": 262,
+        "pageviews": 166494,
+        "articleTitle": "Texas",
+        "aliases": []
+      },
+      {
+        "label": "New York",
+        "sitelinks": 249,
+        "pageviews": 106486,
+        "articleTitle": "New York (state)",
+        "aliases": []
+      },
+      {
+        "label": "Arizona",
+        "sitelinks": 245,
+        "pageviews": 70079,
+        "articleTitle": "Arizona",
+        "aliases": []
+      },
+      {
+        "label": "Alabama",
+        "sitelinks": 244,
+        "pageviews": 79697,
+        "articleTitle": "Alabama",
+        "aliases": []
+      },
+      {
+        "label": "Illinois",
+        "sitelinks": 238,
+        "pageviews": 73357,
+        "articleTitle": "Illinois",
+        "aliases": []
+      },
+      {
+        "label": "Ohio",
+        "sitelinks": 236,
+        "pageviews": 92291,
+        "articleTitle": "Ohio",
+        "aliases": []
+      },
+      {
+        "label": "Pennsylvania",
+        "sitelinks": 236,
+        "pageviews": 105149,
+        "articleTitle": "Pennsylvania",
+        "aliases": []
+      },
+      {
+        "label": "Virginia",
+        "sitelinks": 235,
+        "pageviews": 77647,
+        "articleTitle": "Virginia",
+        "aliases": []
+      },
+      {
+        "label": "Georgia",
+        "sitelinks": 234,
+        "pageviews": 95774,
+        "articleTitle": "Georgia (U.S. state)",
+        "aliases": []
+      },
+      {
+        "label": "Nevada",
+        "sitelinks": 233,
+        "pageviews": 54645,
+        "articleTitle": "Nevada",
+        "aliases": []
+      },
+      {
+        "label": "Colorado",
+        "sitelinks": 232,
+        "pageviews": 72923,
+        "articleTitle": "Colorado",
+        "aliases": []
+      },
+      {
+        "label": "New Jersey",
+        "sitelinks": 232,
+        "pageviews": 90142,
+        "articleTitle": "New Jersey",
+        "aliases": []
+      },
+      {
+        "label": "Massachusetts",
+        "sitelinks": 231,
+        "pageviews": 95472,
+        "articleTitle": "Massachusetts",
+        "aliases": []
+      },
+      {
+        "label": "Maryland",
+        "sitelinks": 231,
+        "pageviews": 73196,
+        "articleTitle": "Maryland",
+        "aliases": []
+      },
+      {
+        "label": "Utah",
+        "sitelinks": 229,
+        "pageviews": 70750,
+        "articleTitle": "Utah",
+        "aliases": []
+      },
+      {
+        "label": "Oregon",
+        "sitelinks": 228,
+        "pageviews": 64838,
+        "articleTitle": "Oregon",
+        "aliases": []
+      },
+      {
+        "label": "Indiana",
+        "sitelinks": 228,
+        "pageviews": 57881,
+        "articleTitle": "Indiana",
+        "aliases": []
+      },
+      {
+        "label": "Tennessee",
+        "sitelinks": 228,
+        "pageviews": 71390,
+        "articleTitle": "Tennessee",
+        "aliases": []
+      },
+      {
+        "label": "Michigan",
+        "sitelinks": 227,
+        "pageviews": 93841,
+        "articleTitle": "Michigan",
+        "aliases": []
+      },
+      {
+        "label": "Wisconsin",
+        "sitelinks": 227,
+        "pageviews": 71856,
+        "articleTitle": "Wisconsin",
+        "aliases": []
+      },
+      {
+        "label": "Kansas",
+        "sitelinks": 227,
+        "pageviews": 63561,
+        "articleTitle": "Kansas",
+        "aliases": []
+      },
+      {
+        "label": "Louisiana",
+        "sitelinks": 226,
+        "pageviews": 73920,
+        "articleTitle": "Louisiana",
+        "aliases": []
+      },
+      {
+        "label": "Connecticut",
+        "sitelinks": 225,
+        "pageviews": 70203,
+        "articleTitle": "Connecticut",
+        "aliases": []
+      },
+      {
+        "label": "Minnesota",
+        "sitelinks": 225,
+        "pageviews": 84251,
+        "articleTitle": "Minnesota",
+        "aliases": []
+      },
+      {
+        "label": "Iowa",
+        "sitelinks": 225,
+        "pageviews": 72836,
+        "articleTitle": "Iowa",
+        "aliases": []
+      },
+      {
+        "label": "Missouri",
+        "sitelinks": 225,
+        "pageviews": 73194,
+        "articleTitle": "Missouri",
+        "aliases": []
+      },
+      {
+        "label": "Washington",
+        "sitelinks": 224,
+        "pageviews": 86675,
+        "articleTitle": "Washington (state)",
+        "aliases": []
+      },
+      {
+        "label": "Idaho",
+        "sitelinks": 224,
+        "pageviews": 50709,
+        "articleTitle": "Idaho",
+        "aliases": []
+      },
+      {
+        "label": "New Mexico",
+        "sitelinks": 224,
+        "pageviews": 69731,
+        "articleTitle": "New Mexico",
+        "aliases": []
+      },
+      {
+        "label": "Kentucky",
+        "sitelinks": 224,
+        "pageviews": 66159,
+        "articleTitle": "Kentucky",
+        "aliases": []
+      },
+      {
+        "label": "Arkansas",
+        "sitelinks": 224,
+        "pageviews": 57639,
+        "articleTitle": "Arkansas",
+        "aliases": []
+      },
+      {
+        "label": "Oklahoma",
+        "sitelinks": 224,
+        "pageviews": 67649,
+        "articleTitle": "Oklahoma",
+        "aliases": []
+      },
+      {
+        "label": "Delaware",
+        "sitelinks": 223,
+        "pageviews": 57145,
+        "articleTitle": "Delaware",
+        "aliases": []
+      },
+      {
+        "label": "Mississippi",
+        "sitelinks": 222,
+        "pageviews": 140064,
+        "articleTitle": "Mississippi",
+        "aliases": []
+      },
+      {
+        "label": "Vermont",
+        "sitelinks": 222,
+        "pageviews": 63368,
+        "articleTitle": "Vermont",
+        "aliases": []
+      },
+      {
+        "label": "Nebraska",
+        "sitelinks": 221,
+        "pageviews": 58435,
+        "articleTitle": "Nebraska",
+        "aliases": []
+      },
+      {
+        "label": "Wyoming",
+        "sitelinks": 219,
+        "pageviews": 78526,
+        "articleTitle": "Wyoming",
+        "aliases": []
+      },
+      {
+        "label": "South Carolina",
+        "sitelinks": 219,
+        "pageviews": 54932,
+        "articleTitle": "South Carolina",
+        "aliases": []
+      },
+      {
+        "label": "Maine",
+        "sitelinks": 218,
+        "pageviews": 63496,
+        "articleTitle": "Maine",
+        "aliases": []
+      },
+      {
+        "label": "Montana",
+        "sitelinks": 218,
+        "pageviews": 73685,
+        "articleTitle": "Montana",
+        "aliases": []
+      },
+      {
+        "label": "North Carolina",
+        "sitelinks": 218,
+        "pageviews": 88100,
+        "articleTitle": "North Carolina",
+        "aliases": []
+      },
+      {
+        "label": "New Hampshire",
+        "sitelinks": 217,
+        "pageviews": 58132,
+        "articleTitle": "New Hampshire",
+        "aliases": []
+      },
+      {
+        "label": "West Virginia",
+        "sitelinks": 217,
+        "pageviews": 61694,
+        "articleTitle": "West Virginia",
+        "aliases": []
+      },
+      {
+        "label": "South Dakota",
+        "sitelinks": 215,
+        "pageviews": 40538,
+        "articleTitle": "South Dakota",
+        "aliases": []
+      },
+      {
+        "label": "Rhode Island",
+        "sitelinks": 215,
+        "pageviews": 65321,
+        "articleTitle": "Rhode Island",
+        "aliases": []
+      },
+      {
+        "label": "North Dakota",
+        "sitelinks": 212,
+        "pageviews": 41457,
+        "articleTitle": "North Dakota",
+        "aliases": []
+      }
+    ]
+  },
+  "african-countries": {
+    "updated": "2026-12-08T22:14:01.539Z",
+    "answers": [
+      {
+        "label": "Egypt",
+        "sitelinks": 393,
+        "pageviews": 187839,
+        "articleTitle": "Egypt",
+        "aliases": []
+      },
+      {
+        "label": "Algeria",
+        "sitelinks": 374,
+        "pageviews": 110327,
+        "articleTitle": "Algeria",
+        "aliases": []
+      },
+      {
+        "label": "South Africa",
+        "sitelinks": 368,
+        "pageviews": 183679,
+        "articleTitle": "South Africa",
+        "aliases": []
+      },
+      {
+        "label": "Nigeria",
+        "sitelinks": 350,
+        "pageviews": 142426,
+        "articleTitle": "Nigeria",
+        "aliases": []
+      },
+      {
+        "label": "Ethiopia",
+        "sitelinks": 348,
+        "pageviews": 123530,
+        "articleTitle": "Ethiopia",
+        "aliases": []
+      },
+      {
+        "label": "Kenya",
+        "sitelinks": 338,
+        "pageviews": 85877,
+        "articleTitle": "Kenya",
+        "aliases": []
+      },
+      {
+        "label": "DR Congo",
+        "sitelinks": 335,
+        "pageviews": 128943,
+        "articleTitle": "Democratic Republic of the Congo",
+        "aliases": []
+      },
+      {
+        "label": "Morocco",
+        "sitelinks": 335,
+        "pageviews": 129700,
+        "articleTitle": "Morocco",
+        "aliases": []
+      },
+      {
+        "label": "Sudan",
+        "sitelinks": 335,
+        "pageviews": 81141,
+        "articleTitle": "Sudan",
+        "aliases": []
+      },
+      {
+        "label": "Libya",
+        "sitelinks": 334,
+        "pageviews": 109415,
+        "articleTitle": "Libya",
+        "aliases": []
+      },
+      {
+        "label": "Tunisia",
+        "sitelinks": 329,
+        "pageviews": 80730,
+        "articleTitle": "Tunisia",
+        "aliases": []
+      },
+      {
+        "label": "Ghana",
+        "sitelinks": 326,
+        "pageviews": 97962,
+        "articleTitle": "Ghana",
+        "aliases": []
+      },
+      {
+        "label": "Somalia",
+        "sitelinks": 326,
+        "pageviews": 93196,
+        "articleTitle": "Somalia",
+        "aliases": []
+      },
+      {
+        "label": "Tanzania",
+        "sitelinks": 321,
+        "pageviews": 110146,
+        "articleTitle": "Tanzania",
+        "aliases": []
+      },
+      {
+        "label": "Madagascar",
+        "sitelinks": 321,
+        "pageviews": 98942,
+        "articleTitle": "Madagascar",
+        "aliases": []
+      },
+      {
+        "label": "Zimbabwe",
+        "sitelinks": 320,
+        "pageviews": 94619,
+        "articleTitle": "Zimbabwe",
+        "aliases": []
+      },
+      {
+        "label": "Chad",
+        "sitelinks": 319,
+        "pageviews": 55205,
+        "articleTitle": "Chad",
+        "aliases": []
+      },
+      {
+        "label": "Namibia",
+        "sitelinks": 317,
+        "pageviews": 88035,
+        "articleTitle": "Namibia",
+        "aliases": []
+      },
+      {
+        "label": "Botswana",
+        "sitelinks": 315,
+        "pageviews": 65844,
+        "articleTitle": "Botswana",
+        "aliases": []
+      },
+      {
+        "label": "Ivory Coast",
+        "sitelinks": 314,
+        "pageviews": 66290,
+        "articleTitle": "Ivory Coast",
+        "aliases": []
+      },
+      {
+        "label": "Cameroon",
+        "sitelinks": 314,
+        "pageviews": 62182,
+        "articleTitle": "Cameroon",
+        "aliases": []
+      },
+      {
+        "label": "Mali",
+        "sitelinks": 312,
+        "pageviews": 62493,
+        "articleTitle": "Mali",
+        "aliases": []
+      },
+      {
+        "label": "Uganda",
+        "sitelinks": 312,
+        "pageviews": 76592,
+        "articleTitle": "Uganda",
+        "aliases": []
+      },
+      {
+        "label": "Zambia",
+        "sitelinks": 309,
+        "pageviews": 54449,
+        "articleTitle": "Zambia",
+        "aliases": []
+      },
+      {
+        "label": "Burkina Faso",
+        "sitelinks": 309,
+        "pageviews": 119336,
+        "articleTitle": "Burkina Faso",
+        "aliases": []
+      },
+      {
+        "label": "Eritrea",
+        "sitelinks": 309,
+        "pageviews": 98463,
+        "articleTitle": "Eritrea",
+        "aliases": []
+      },
+      {
+        "label": "Senegal",
+        "sitelinks": 309,
+        "pageviews": 77653,
+        "articleTitle": "Senegal",
+        "aliases": []
+      },
+      {
+        "label": "Benin",
+        "sitelinks": 308,
+        "pageviews": 60553,
+        "articleTitle": "Benin",
+        "aliases": []
+      },
+      {
+        "label": "Mauritania",
+        "sitelinks": 307,
+        "pageviews": 98382,
+        "articleTitle": "Mauritania",
+        "aliases": []
+      },
+      {
+        "label": "Burundi",
+        "sitelinks": 304,
+        "pageviews": 54617,
+        "articleTitle": "Burundi",
+        "aliases": []
+      },
+      {
+        "label": "Rwanda",
+        "sitelinks": 304,
+        "pageviews": 96422,
+        "articleTitle": "Rwanda",
+        "aliases": []
+      },
+      {
+        "label": "Mozambique",
+        "sitelinks": 303,
+        "pageviews": 65660,
+        "articleTitle": "Mozambique",
+        "aliases": []
+      },
+      {
+        "label": "Central African Republic",
+        "sitelinks": 302,
+        "pageviews": 55062,
+        "articleTitle": "Central African Republic",
+        "aliases": []
+      },
+      {
+        "label": "Togo",
+        "sitelinks": 302,
+        "pageviews": 40081,
+        "articleTitle": "Togo",
+        "aliases": []
+      },
+      {
+        "label": "Niger",
+        "sitelinks": 302,
+        "pageviews": 59272,
+        "articleTitle": "Niger",
+        "aliases": []
+      },
+      {
+        "label": "Gambia",
+        "sitelinks": 301,
+        "pageviews": 78983,
+        "articleTitle": "The Gambia",
+        "aliases": []
+      },
+      {
+        "label": "Guinea",
+        "sitelinks": 301,
+        "pageviews": 54414,
+        "articleTitle": "Guinea",
+        "aliases": []
+      },
+      {
+        "label": "Guinea-Bissau",
+        "sitelinks": 301,
+        "pageviews": 38923,
+        "articleTitle": "Guinea-Bissau",
+        "aliases": []
+      },
+      {
+        "label": "Djibouti",
+        "sitelinks": 300,
+        "pageviews": 64828,
+        "articleTitle": "Djibouti",
+        "aliases": []
+      },
+      {
+        "label": "Congo",
+        "sitelinks": 300,
+        "pageviews": 45091,
+        "articleTitle": "Republic of the Congo",
+        "aliases": []
+      },
+      {
+        "label": "Malawi",
+        "sitelinks": 298,
+        "pageviews": 54120,
+        "articleTitle": "Malawi",
+        "aliases": []
+      },
+      {
+        "label": "Gabon",
+        "sitelinks": 296,
+        "pageviews": 47676,
+        "articleTitle": "Gabon",
+        "aliases": []
+      },
+      {
+        "label": "Sierra Leone",
+        "sitelinks": 294,
+        "pageviews": 65662,
+        "articleTitle": "Sierra Leone",
+        "aliases": []
+      },
+      {
+        "label": "Cape Verde",
+        "sitelinks": 293,
+        "pageviews": 109940,
+        "articleTitle": "Cape Verde",
+        "aliases": []
+      },
+      {
+        "label": "Liberia",
+        "sitelinks": 292,
+        "pageviews": 97087,
+        "articleTitle": "Liberia",
+        "aliases": []
+      },
+      {
+        "label": "Eswatini",
+        "sitelinks": 287,
+        "pageviews": 104815,
+        "articleTitle": "Eswatini",
+        "aliases": []
+      },
+      {
+        "label": "Equatorial Guinea",
+        "sitelinks": 285,
+        "pageviews": 67899,
+        "articleTitle": "Equatorial Guinea",
+        "aliases": []
+      },
+      {
+        "label": "Mauritius",
+        "sitelinks": 285,
+        "pageviews": 172419,
+        "articleTitle": "Mauritius",
+        "aliases": []
+      },
+      {
+        "label": "Comoros",
+        "sitelinks": 284,
+        "pageviews": 59156,
+        "articleTitle": "Comoros",
+        "aliases": []
+      },
+      {
+        "label": "South Sudan",
+        "sitelinks": 283,
+        "pageviews": 70488,
+        "articleTitle": "South Sudan",
+        "aliases": []
+      },
+      {
+        "label": "Lesotho",
+        "sitelinks": 283,
+        "pageviews": 57216,
+        "articleTitle": "Lesotho",
+        "aliases": []
+      },
+      {
+        "label": "Seychelles",
+        "sitelinks": 278,
+        "pageviews": 97634,
+        "articleTitle": "Seychelles",
+        "aliases": []
+      },
+      {
+        "label": "São Tomé and Príncipe",
+        "sitelinks": 274,
+        "pageviews": 44960,
+        "articleTitle": "São Tomé and Príncipe",
+        "aliases": []
+      }
+    ]
+  },
+  "european-countries": {
+    "updated": "2026-12-08T22:14:04.637Z",
+    "answers": [
+      {
+        "label": "Turkey",
+        "sitelinks": 434,
+        "pageviews": 225677,
+        "articleTitle": "Turkey",
+        "aliases": []
+      },
+      {
+        "label": "France",
+        "sitelinks": 429,
+        "pageviews": 226626,
+        "articleTitle": "France",
+        "aliases": []
+      },
+      {
+        "label": "Russia",
+        "sitelinks": 421,
+        "pageviews": 299504,
+        "articleTitle": "Russia",
+        "aliases": []
+      },
+      {
+        "label": "Italy",
+        "sitelinks": 409,
+        "pageviews": 170583,
+        "articleTitle": "Italy",
+        "aliases": []
+      },
+      {
+        "label": "Germany",
+        "sitelinks": 404,
+        "pageviews": 241040,
+        "articleTitle": "Germany",
+        "aliases": []
+      },
+      {
+        "label": "Finland",
+        "sitelinks": 403,
+        "pageviews": 135095,
+        "articleTitle": "Finland",
+        "aliases": []
+      },
+      {
+        "label": "Spain",
+        "sitelinks": 397,
+        "pageviews": 234134,
+        "articleTitle": "Spain",
+        "aliases": []
+      },
+      {
+        "label": "United Kingdom",
+        "sitelinks": 397,
+        "pageviews": 420052,
+        "articleTitle": "United Kingdom",
+        "aliases": []
+      },
+      {
+        "label": "Norway",
+        "sitelinks": 394,
+        "pageviews": 129856,
+        "articleTitle": "Norway",
+        "aliases": []
+      },
+      {
+        "label": "Poland",
+        "sitelinks": 391,
+        "pageviews": 184225,
+        "articleTitle": "Poland",
+        "aliases": []
+      },
+      {
+        "label": "Ukraine",
+        "sitelinks": 390,
+        "pageviews": 163814,
+        "articleTitle": "Ukraine",
+        "aliases": []
+      },
+      {
+        "label": "Switzerland",
+        "sitelinks": 387,
+        "pageviews": 156255,
+        "articleTitle": "Switzerland",
+        "aliases": []
+      },
+      {
+        "label": "Albania",
+        "sitelinks": 387,
+        "pageviews": 135883,
+        "articleTitle": "Albania",
+        "aliases": []
+      },
+      {
+        "label": "Belgium",
+        "sitelinks": 385,
+        "pageviews": 121378,
+        "articleTitle": "Belgium",
+        "aliases": []
+      },
+      {
+        "label": "Greece",
+        "sitelinks": 378,
+        "pageviews": 122844,
+        "articleTitle": "Greece",
+        "aliases": []
+      },
+      {
+        "label": "Portugal",
+        "sitelinks": 373,
+        "pageviews": 124677,
+        "articleTitle": "Portugal",
+        "aliases": []
+      },
+      {
+        "label": "Austria",
+        "sitelinks": 372,
+        "pageviews": 132415,
+        "articleTitle": "Austria",
+        "aliases": []
+      },
+      {
+        "label": "Sweden",
+        "sitelinks": 370,
+        "pageviews": 141640,
+        "articleTitle": "Sweden",
+        "aliases": []
+      },
+      {
+        "label": "Bulgaria",
+        "sitelinks": 361,
+        "pageviews": 107160,
+        "articleTitle": "Bulgaria",
+        "aliases": []
+      },
+      {
+        "label": "Belarus",
+        "sitelinks": 360,
+        "pageviews": 117137,
+        "articleTitle": "Belarus",
+        "aliases": []
+      },
+      {
+        "label": "Hungary",
+        "sitelinks": 359,
+        "pageviews": 107686,
+        "articleTitle": "Hungary",
+        "aliases": []
+      },
+      {
+        "label": "Croatia",
+        "sitelinks": 357,
+        "pageviews": 107534,
+        "articleTitle": "Croatia",
+        "aliases": []
+      },
+      {
+        "label": "Iceland",
+        "sitelinks": 356,
+        "pageviews": 115067,
+        "articleTitle": "Iceland",
+        "aliases": []
+      },
+      {
+        "label": "Czech Republic",
+        "sitelinks": 355,
+        "pageviews": 158230,
+        "articleTitle": "Czech Republic",
+        "aliases": []
+      },
+      {
+        "label": "Estonia",
+        "sitelinks": 354,
+        "pageviews": 122029,
+        "articleTitle": "Estonia",
+        "aliases": []
+      },
+      {
+        "label": "Lithuania",
+        "sitelinks": 352,
+        "pageviews": 117033,
+        "articleTitle": "Lithuania",
+        "aliases": []
+      },
+      {
+        "label": "Serbia",
+        "sitelinks": 352,
+        "pageviews": 142081,
+        "articleTitle": "Serbia",
+        "aliases": []
+      },
+      {
+        "label": "Georgia",
+        "sitelinks": 351,
+        "pageviews": 162426,
+        "articleTitle": "Georgia (country)",
+        "aliases": []
+      },
+      {
+        "label": "Kazakhstan",
+        "sitelinks": 350,
+        "pageviews": 166483,
+        "articleTitle": "Kazakhstan",
+        "aliases": []
+      },
+      {
+        "label": "Romania",
+        "sitelinks": 349,
+        "pageviews": 124920,
+        "articleTitle": "Romania",
+        "aliases": []
+      },
+      {
+        "label": "Vatican City",
+        "sitelinks": 344,
+        "pageviews": 93734,
+        "articleTitle": "Vatican City",
+        "aliases": []
+      },
+      {
+        "label": "Ireland",
+        "sitelinks": 343,
+        "pageviews": 110852,
+        "articleTitle": "Ireland",
+        "aliases": []
+      },
+      {
+        "label": "Bosnia and Herzegovina",
+        "sitelinks": 342,
+        "pageviews": 110579,
+        "articleTitle": "Bosnia and Herzegovina",
+        "aliases": []
+      },
+      {
+        "label": "Slovakia",
+        "sitelinks": 341,
+        "pageviews": 92929,
+        "articleTitle": "Slovakia",
+        "aliases": []
+      },
+      {
+        "label": "Latvia",
+        "sitelinks": 336,
+        "pageviews": 101858,
+        "articleTitle": "Latvia",
+        "aliases": []
+      },
+      {
+        "label": "Luxembourg",
+        "sitelinks": 335,
+        "pageviews": 109290,
+        "articleTitle": "Luxembourg",
+        "aliases": []
+      },
+      {
+        "label": "Andorra",
+        "sitelinks": 333,
+        "pageviews": 94586,
+        "articleTitle": "Andorra",
+        "aliases": []
+      },
+      {
+        "label": "Slovenia",
+        "sitelinks": 332,
+        "pageviews": 97356,
+        "articleTitle": "Slovenia",
+        "aliases": []
+      },
+      {
+        "label": "Moldova",
+        "sitelinks": 331,
+        "pageviews": 98154,
+        "articleTitle": "Moldova",
+        "aliases": []
+      },
+      {
+        "label": "North Macedonia",
+        "sitelinks": 327,
+        "pageviews": 106700,
+        "articleTitle": "North Macedonia",
+        "aliases": []
+      },
+      {
+        "label": "Cyprus",
+        "sitelinks": 327,
+        "pageviews": 139844,
+        "articleTitle": "Cyprus",
+        "aliases": []
+      },
+      {
+        "label": "Malta",
+        "sitelinks": 327,
+        "pageviews": 135996,
+        "articleTitle": "Malta",
+        "aliases": []
+      },
+      {
+        "label": "Montenegro",
+        "sitelinks": 323,
+        "pageviews": 116708,
+        "articleTitle": "Montenegro",
+        "aliases": []
+      },
+      {
+        "label": "Monaco",
+        "sitelinks": 322,
+        "pageviews": 136642,
+        "articleTitle": "Monaco",
+        "aliases": []
+      },
+      {
+        "label": "Liechtenstein",
+        "sitelinks": 316,
+        "pageviews": 135001,
+        "articleTitle": "Liechtenstein",
+        "aliases": []
+      },
+      {
+        "label": "San Marino",
+        "sitelinks": 314,
+        "pageviews": 84787,
+        "articleTitle": "San Marino",
+        "aliases": []
+      },
+      {
+        "label": "Kosovo",
+        "sitelinks": 285,
+        "pageviews": 125196,
+        "articleTitle": "Kosovo",
+        "aliases": []
+      },
+      {
+        "label": "Netherlands",
+        "sitelinks": 107,
+        "pageviews": 177699,
+        "articleTitle": "Netherlands",
+        "aliases": []
+      },
+      {
+        "label": "Denmark",
+        "sitelinks": 56,
+        "pageviews": 117289,
+        "articleTitle": "Denmark",
+        "aliases": []
+      }
+    ]
+  }
+}

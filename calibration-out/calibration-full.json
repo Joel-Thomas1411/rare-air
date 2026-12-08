@@ -1,0 +1,1084 @@
+{
+  "us-states": {
+    "prompt": "Name a state in the United States.",
+    "category": "GEOGRAPHY",
+    "answers": [
+      {
+        "answer": "California",
+        "tier": 100,
+        "sitelinks": 290,
+        "pageviews": 194145,
+        "articleTitle": "California"
+      },
+      {
+        "answer": "Hawaii",
+        "tier": 100,
+        "sitelinks": 269,
+        "pageviews": 170274,
+        "articleTitle": "Hawaii"
+      },
+      {
+        "answer": "Alaska",
+        "tier": 100,
+        "sitelinks": 265,
+        "pageviews": 163927,
+        "articleTitle": "Alaska"
+      },
+      {
+        "answer": "Florida",
+        "tier": 250,
+        "sitelinks": 263,
+        "pageviews": 142151,
+        "articleTitle": "Florida"
+      },
+      {
+        "answer": "Texas",
+        "tier": 100,
+        "sitelinks": 262,
+        "pageviews": 166494,
+        "articleTitle": "Texas"
+      },
+      {
+        "answer": "New York",
+        "tier": 250,
+        "sitelinks": 249,
+        "pageviews": 106486,
+        "articleTitle": "New York (state)"
+      },
+      {
+        "answer": "Arizona",
+        "tier": 500,
+        "sitelinks": 245,
+        "pageviews": 70079,
+        "articleTitle": "Arizona"
+      },
+      {
+        "answer": "Alabama",
+        "tier": 500,
+        "sitelinks": 244,
+        "pageviews": 79697,
+        "articleTitle": "Alabama"
+      },
+      {
+        "answer": "Illinois",
+        "tier": 500,
+        "sitelinks": 238,
+        "pageviews": 73357,
+        "articleTitle": "Illinois"
+      },
+      {
+        "answer": "Ohio",
+        "tier": 250,
+        "sitelinks": 236,
+        "pageviews": 92291,
+        "articleTitle": "Ohio"
+      },
+      {
+        "answer": "Pennsylvania",
+        "tier": 250,
+        "sitelinks": 236,
+        "pageviews": 105149,
+        "articleTitle": "Pennsylvania"
+      },
+      {
+        "answer": "Virginia",
+        "tier": 500,
+        "sitelinks": 235,
+        "pageviews": 77647,
+        "articleTitle": "Virginia"
+      },
+      {
+        "answer": "Georgia",
+        "tier": 250,
+        "sitelinks": 234,
+        "pageviews": 95774,
+        "articleTitle": "Georgia (U.S. state)"
+      },
+      {
+        "answer": "Nevada",
+        "tier": 1000,
+        "sitelinks": 233,
+        "pageviews": 54645,
+        "articleTitle": "Nevada"
+      },
+      {
+        "answer": "Colorado",
+        "tier": 500,
+        "sitelinks": 232,
+        "pageviews": 72923,
+        "articleTitle": "Colorado"
+      },
+      {
+        "answer": "New Jersey",
+        "tier": 250,
+        "sitelinks": 232,
+        "pageviews": 90142,
+        "articleTitle": "New Jersey"
+      },
+      {
+        "answer": "Massachusetts",
+        "tier": 250,
+        "sitelinks": 231,
+        "pageviews": 95472,
+        "articleTitle": "Massachusetts"
+      },
+      {
+        "answer": "Maryland",
+        "tier": 500,
+        "sitelinks": 231,
+        "pageviews": 73196,
+        "articleTitle": "Maryland"
+      },
+      {
+        "answer": "Utah",
+        "tier": 500,
+        "sitelinks": 229,
+        "pageviews": 70750,
+        "articleTitle": "Utah"
+      },
+      {
+        "answer": "Oregon",
+        "tier": 500,
+        "sitelinks": 228,
+        "pageviews": 64838,
+        "articleTitle": "Oregon"
+      },
+      {
+        "answer": "Indiana",
+        "tier": 1000,
+        "sitelinks": 228,
+        "pageviews": 57881,
+        "articleTitle": "Indiana"
+      },
+      {
+        "answer": "Tennessee",
+        "tier": 500,
+        "sitelinks": 228,
+        "pageviews": 71390,
+        "articleTitle": "Tennessee"
+      },
+      {
+        "answer": "Michigan",
+        "tier": 250,
+        "sitelinks": 227,
+        "pageviews": 93841,
+        "articleTitle": "Michigan"
+      },
+      {
+        "answer": "Wisconsin",
+        "tier": 500,
+        "sitelinks": 227,
+        "pageviews": 71856,
+        "articleTitle": "Wisconsin"
+      },
+      {
+        "answer": "Kansas",
+        "tier": 500,
+        "sitelinks": 227,
+        "pageviews": 63561,
+        "articleTitle": "Kansas"
+      },
+      {
+        "answer": "Louisiana",
+        "tier": 500,
+        "sitelinks": 226,
+        "pageviews": 73920,
+        "articleTitle": "Louisiana"
+      },
+      {
+        "answer": "Connecticut",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 70203,
+        "articleTitle": "Connecticut"
+      },
+      {
+        "answer": "Minnesota",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 84251,
+        "articleTitle": "Minnesota"
+      },
+      {
+        "answer": "Iowa",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 72836,
+        "articleTitle": "Iowa"
+      },
+      {
+        "answer": "Missouri",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 73194,
+        "articleTitle": "Missouri"
+      },
+      {
+        "answer": "Washington",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 86675,
+        "articleTitle": "Washington (state)"
+      },
+      {
+        "answer": "Idaho",
+        "tier": 1000,
+        "sitelinks": 224,
+        "pageviews": 50709,
+        "articleTitle": "Idaho"
+      },
+      {
+        "answer": "New Mexico",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 69731,
+        "articleTitle": "New Mexico"
+      },
+      {
+        "answer": "Kentucky",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 66159,
+        "articleTitle": "Kentucky"
+      },
+      {
+        "answer": "Arkansas",
+        "tier": 1000,
+        "sitelinks": 224,
+        "pageviews": 57639,
+        "articleTitle": "Arkansas"
+      },
+      {
+        "answer": "Oklahoma",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 67649,
+        "articleTitle": "Oklahoma"
+      },
+      {
+        "answer": "Delaware",
+        "tier": 1000,
+        "sitelinks": 223,
+        "pageviews": 57145,
+        "articleTitle": "Delaware"
+      },
+      {
+        "answer": "Mississippi",
+        "tier": 250,
+        "sitelinks": 222,
+        "pageviews": 140064,
+        "articleTitle": "Mississippi"
+      },
+      {
+        "answer": "Vermont",
+        "tier": 500,
+        "sitelinks": 222,
+        "pageviews": 63368,
+        "articleTitle": "Vermont"
+      },
+      {
+        "answer": "Nebraska",
+        "tier": 1000,
+        "sitelinks": 221,
+        "pageviews": 58435,
+        "articleTitle": "Nebraska"
+      },
+      {
+        "answer": "Wyoming",
+        "tier": 500,
+        "sitelinks": 219,
+        "pageviews": 78526,
+        "articleTitle": "Wyoming"
+      },
+      {
+        "answer": "South Carolina",
+        "tier": 1000,
+        "sitelinks": 219,
+        "pageviews": 54932,
+        "articleTitle": "South Carolina"
+      },
+      {
+        "answer": "Maine",
+        "tier": 500,
+        "sitelinks": 218,
+        "pageviews": 63496,
+        "articleTitle": "Maine"
+      },
+      {
+        "answer": "Montana",
+        "tier": 500,
+        "sitelinks": 218,
+        "pageviews": 73685,
+        "articleTitle": "Montana"
+      },
+      {
+        "answer": "North Carolina",
+        "tier": 500,
+        "sitelinks": 218,
+        "pageviews": 88100,
+        "articleTitle": "North Carolina"
+      },
+      {
+        "answer": "New Hampshire",
+        "tier": 1000,
+        "sitelinks": 217,
+        "pageviews": 58132,
+        "articleTitle": "New Hampshire"
+      },
+      {
+        "answer": "West Virginia",
+        "tier": 500,
+        "sitelinks": 217,
+        "pageviews": 61694,
+        "articleTitle": "West Virginia"
+      },
+      {
+        "answer": "South Dakota",
+        "tier": 1000,
+        "sitelinks": 215,
+        "pageviews": 40538,
+        "articleTitle": "South Dakota"
+      },
+      {
+        "answer": "Rhode Island",
+        "tier": 500,
+        "sitelinks": 215,
+        "pageviews": 65321,
+        "articleTitle": "Rhode Island"
+      },
+      {
+        "answer": "North Dakota",
+        "tier": 1000,
+        "sitelinks": 212,
+        "pageviews": 41457,
+        "articleTitle": "North Dakota"
+      }
+    ]
+  },
+  "african-countries": {
+    "prompt": "Name a country in Africa.",
+    "category": "GEOGRAPHY",
+    "answers": [
+      {
+        "answer": "Egypt",
+        "tier": 100,
+        "sitelinks": 393,
+        "pageviews": 187839,
+        "articleTitle": "Egypt"
+      },
+      {
+        "answer": "Algeria",
+        "tier": 250,
+        "sitelinks": 374,
+        "pageviews": 110327,
+        "articleTitle": "Algeria"
+      },
+      {
+        "answer": "South Africa",
+        "tier": 100,
+        "sitelinks": 368,
+        "pageviews": 183679,
+        "articleTitle": "South Africa"
+      },
+      {
+        "answer": "Nigeria",
+        "tier": 250,
+        "sitelinks": 350,
+        "pageviews": 142426,
+        "articleTitle": "Nigeria"
+      },
+      {
+        "answer": "Ethiopia",
+        "tier": 250,
+        "sitelinks": 348,
+        "pageviews": 123530,
+        "articleTitle": "Ethiopia"
+      },
+      {
+        "answer": "Kenya",
+        "tier": 500,
+        "sitelinks": 338,
+        "pageviews": 85877,
+        "articleTitle": "Kenya"
+      },
+      {
+        "answer": "DR Congo",
+        "tier": 250,
+        "sitelinks": 335,
+        "pageviews": 128943,
+        "articleTitle": "Democratic Republic of the Congo"
+      },
+      {
+        "answer": "Morocco",
+        "tier": 250,
+        "sitelinks": 335,
+        "pageviews": 129700,
+        "articleTitle": "Morocco"
+      },
+      {
+        "answer": "Sudan",
+        "tier": 500,
+        "sitelinks": 335,
+        "pageviews": 81141,
+        "articleTitle": "Sudan"
+      },
+      {
+        "answer": "Libya",
+        "tier": 250,
+        "sitelinks": 334,
+        "pageviews": 109415,
+        "articleTitle": "Libya"
+      },
+      {
+        "answer": "Tunisia",
+        "tier": 500,
+        "sitelinks": 329,
+        "pageviews": 80730,
+        "articleTitle": "Tunisia"
+      },
+      {
+        "answer": "Ghana",
+        "tier": 250,
+        "sitelinks": 326,
+        "pageviews": 97962,
+        "articleTitle": "Ghana"
+      },
+      {
+        "answer": "Somalia",
+        "tier": 250,
+        "sitelinks": 326,
+        "pageviews": 93196,
+        "articleTitle": "Somalia"
+      },
+      {
+        "answer": "Tanzania",
+        "tier": 250,
+        "sitelinks": 321,
+        "pageviews": 110146,
+        "articleTitle": "Tanzania"
+      },
+      {
+        "answer": "Madagascar",
+        "tier": 250,
+        "sitelinks": 321,
+        "pageviews": 98942,
+        "articleTitle": "Madagascar"
+      },
+      {
+        "answer": "Zimbabwe",
+        "tier": 250,
+        "sitelinks": 320,
+        "pageviews": 94619,
+        "articleTitle": "Zimbabwe"
+      },
+      {
+        "answer": "Chad",
+        "tier": 1000,
+        "sitelinks": 319,
+        "pageviews": 55205,
+        "articleTitle": "Chad"
+      },
+      {
+        "answer": "Namibia",
+        "tier": 500,
+        "sitelinks": 317,
+        "pageviews": 88035,
+        "articleTitle": "Namibia"
+      },
+      {
+        "answer": "Botswana",
+        "tier": 500,
+        "sitelinks": 315,
+        "pageviews": 65844,
+        "articleTitle": "Botswana"
+      },
+      {
+        "answer": "Ivory Coast",
+        "tier": 500,
+        "sitelinks": 314,
+        "pageviews": 66290,
+        "articleTitle": "Ivory Coast"
+      },
+      {
+        "answer": "Cameroon",
+        "tier": 500,
+        "sitelinks": 314,
+        "pageviews": 62182,
+        "articleTitle": "Cameroon"
+      },
+      {
+        "answer": "Mali",
+        "tier": 500,
+        "sitelinks": 312,
+        "pageviews": 62493,
+        "articleTitle": "Mali"
+      },
+      {
+        "answer": "Uganda",
+        "tier": 500,
+        "sitelinks": 312,
+        "pageviews": 76592,
+        "articleTitle": "Uganda"
+      },
+      {
+        "answer": "Zambia",
+        "tier": 1000,
+        "sitelinks": 309,
+        "pageviews": 54449,
+        "articleTitle": "Zambia"
+      },
+      {
+        "answer": "Burkina Faso",
+        "tier": 250,
+        "sitelinks": 309,
+        "pageviews": 119336,
+        "articleTitle": "Burkina Faso"
+      },
+      {
+        "answer": "Eritrea",
+        "tier": 250,
+        "sitelinks": 309,
+        "pageviews": 98463,
+        "articleTitle": "Eritrea"
+      },
+      {
+        "answer": "Senegal",
+        "tier": 500,
+        "sitelinks": 309,
+        "pageviews": 77653,
+        "articleTitle": "Senegal"
+      },
+      {
+        "answer": "Benin",
+        "tier": 500,
+        "sitelinks": 308,
+        "pageviews": 60553,
+        "articleTitle": "Benin"
+      },
+      {
+        "answer": "Mauritania",
+        "tier": 250,
+        "sitelinks": 307,
+        "pageviews": 98382,
+        "articleTitle": "Mauritania"
+      },
+      {
+        "answer": "Burundi",
+        "tier": 1000,
+        "sitelinks": 304,
+        "pageviews": 54617,
+        "articleTitle": "Burundi"
+      },
+      {
+        "answer": "Rwanda",
+        "tier": 250,
+        "sitelinks": 304,
+        "pageviews": 96422,
+        "articleTitle": "Rwanda"
+      },
+      {
+        "answer": "Mozambique",
+        "tier": 500,
+        "sitelinks": 303,
+        "pageviews": 65660,
+        "articleTitle": "Mozambique"
+      },
+      {
+        "answer": "Central African Republic",
+        "tier": 1000,
+        "sitelinks": 302,
+        "pageviews": 55062,
+        "articleTitle": "Central African Republic"
+      },
+      {
+        "answer": "Togo",
+        "tier": 1000,
+        "sitelinks": 302,
+        "pageviews": 40081,
+        "articleTitle": "Togo"
+      },
+      {
+        "answer": "Niger",
+        "tier": 1000,
+        "sitelinks": 302,
+        "pageviews": 59272,
+        "articleTitle": "Niger"
+      },
+      {
+        "answer": "Gambia",
+        "tier": 500,
+        "sitelinks": 301,
+        "pageviews": 78983,
+        "articleTitle": "The Gambia"
+      },
+      {
+        "answer": "Guinea",
+        "tier": 1000,
+        "sitelinks": 301,
+        "pageviews": 54414,
+        "articleTitle": "Guinea"
+      },
+      {
+        "answer": "Guinea-Bissau",
+        "tier": 1000,
+        "sitelinks": 301,
+        "pageviews": 38923,
+        "articleTitle": "Guinea-Bissau"
+      },
+      {
+        "answer": "Djibouti",
+        "tier": 500,
+        "sitelinks": 300,
+        "pageviews": 64828,
+        "articleTitle": "Djibouti"
+      },
+      {
+        "answer": "Congo",
+        "tier": 1000,
+        "sitelinks": 300,
+        "pageviews": 45091,
+        "articleTitle": "Republic of the Congo"
+      },
+      {
+        "answer": "Malawi",
+        "tier": 1000,
+        "sitelinks": 298,
+        "pageviews": 54120,
+        "articleTitle": "Malawi"
+      },
+      {
+        "answer": "Gabon",
+        "tier": 1000,
+        "sitelinks": 296,
+        "pageviews": 47676,
+        "articleTitle": "Gabon"
+      },
+      {
+        "answer": "Sierra Leone",
+        "tier": 500,
+        "sitelinks": 294,
+        "pageviews": 65662,
+        "articleTitle": "Sierra Leone"
+      },
+      {
+        "answer": "Cape Verde",
+        "tier": 250,
+        "sitelinks": 293,
+        "pageviews": 109940,
+        "articleTitle": "Cape Verde"
+      },
+      {
+        "answer": "Liberia",
+        "tier": 250,
+        "sitelinks": 292,
+        "pageviews": 97087,
+        "articleTitle": "Liberia"
+      },
+      {
+        "answer": "Eswatini",
+        "tier": 250,
+        "sitelinks": 287,
+        "pageviews": 104815,
+        "articleTitle": "Eswatini"
+      },
+      {
+        "answer": "Equatorial Guinea",
+        "tier": 500,
+        "sitelinks": 285,
+        "pageviews": 67899,
+        "articleTitle": "Equatorial Guinea"
+      },
+      {
+        "answer": "Mauritius",
+        "tier": 100,
+        "sitelinks": 285,
+        "pageviews": 172419,
+        "articleTitle": "Mauritius"
+      },
+      {
+        "answer": "Comoros",
+        "tier": 1000,
+        "sitelinks": 284,
+        "pageviews": 59156,
+        "articleTitle": "Comoros"
+      },
+      {
+        "answer": "South Sudan",
+        "tier": 500,
+        "sitelinks": 283,
+        "pageviews": 70488,
+        "articleTitle": "South Sudan"
+      },
+      {
+        "answer": "Lesotho",
+        "tier": 1000,
+        "sitelinks": 283,
+        "pageviews": 57216,
+        "articleTitle": "Lesotho"
+      },
+      {
+        "answer": "Seychelles",
+        "tier": 250,
+        "sitelinks": 278,
+        "pageviews": 97634,
+        "articleTitle": "Seychelles"
+      },
+      {
+        "answer": "São Tomé and Príncipe",
+        "tier": 1000,
+        "sitelinks": 274,
+        "pageviews": 44960,
+        "articleTitle": "São Tomé and Príncipe"
+      }
+    ]
+  },
+  "european-countries": {
+    "prompt": "Name a country in Europe.",
+    "category": "GEOGRAPHY",
+    "answers": [
+      {
+        "answer": "Turkey",
+        "tier": 100,
+        "sitelinks": 434,
+        "pageviews": 225677,
+        "articleTitle": "Turkey"
+      },
+      {
+        "answer": "France",
+        "tier": 100,
+        "sitelinks": 429,
+        "pageviews": 226626,
+        "articleTitle": "France"
+      },
+      {
+        "answer": "Russia",
+        "tier": 100,
+        "sitelinks": 421,
+        "pageviews": 299504,
+        "articleTitle": "Russia"
+      },
+      {
+        "answer": "Italy",
+        "tier": 100,
+        "sitelinks": 409,
+        "pageviews": 170583,
+        "articleTitle": "Italy"
+      },
+      {
+        "answer": "Germany",
+        "tier": 100,
+        "sitelinks": 404,
+        "pageviews": 241040,
+        "articleTitle": "Germany"
+      },
+      {
+        "answer": "Finland",
+        "tier": 250,
+        "sitelinks": 403,
+        "pageviews": 135095,
+        "articleTitle": "Finland"
+      },
+      {
+        "answer": "Spain",
+        "tier": 100,
+        "sitelinks": 397,
+        "pageviews": 234134,
+        "articleTitle": "Spain"
+      },
+      {
+        "answer": "United Kingdom",
+        "tier": 100,
+        "sitelinks": 397,
+        "pageviews": 420052,
+        "articleTitle": "United Kingdom"
+      },
+      {
+        "answer": "Norway",
+        "tier": 250,
+        "sitelinks": 394,
+        "pageviews": 129856,
+        "articleTitle": "Norway"
+      },
+      {
+        "answer": "Poland",
+        "tier": 100,
+        "sitelinks": 391,
+        "pageviews": 184225,
+        "articleTitle": "Poland"
+      },
+      {
+        "answer": "Ukraine",
+        "tier": 100,
+        "sitelinks": 390,
+        "pageviews": 163814,
+        "articleTitle": "Ukraine"
+      },
+      {
+        "answer": "Switzerland",
+        "tier": 100,
+        "sitelinks": 387,
+        "pageviews": 156255,
+        "articleTitle": "Switzerland"
+      },
+      {
+        "answer": "Albania",
+        "tier": 250,
+        "sitelinks": 387,
+        "pageviews": 135883,
+        "articleTitle": "Albania"
+      },
+      {
+        "answer": "Belgium",
+        "tier": 250,
+        "sitelinks": 385,
+        "pageviews": 121378,
+        "articleTitle": "Belgium"
+      },
+      {
+        "answer": "Greece",
+        "tier": 250,
+        "sitelinks": 378,
+        "pageviews": 122844,
+        "articleTitle": "Greece"
+      },
+      {
+        "answer": "Portugal",
+        "tier": 250,
+        "sitelinks": 373,
+        "pageviews": 124677,
+        "articleTitle": "Portugal"
+      },
+      {
+        "answer": "Austria",
+        "tier": 250,
+        "sitelinks": 372,
+        "pageviews": 132415,
+        "articleTitle": "Austria"
+      },
+      {
+        "answer": "Sweden",
+        "tier": 250,
+        "sitelinks": 370,
+        "pageviews": 141640,
+        "articleTitle": "Sweden"
+      },
+      {
+        "answer": "Bulgaria",
+        "tier": 250,
+        "sitelinks": 361,
+        "pageviews": 107160,
+        "articleTitle": "Bulgaria"
+      },
+      {
+        "answer": "Belarus",
+        "tier": 250,
+        "sitelinks": 360,
+        "pageviews": 117137,
+        "articleTitle": "Belarus"
+      },
+      {
+        "answer": "Hungary",
+        "tier": 250,
+        "sitelinks": 359,
+        "pageviews": 107686,
+        "articleTitle": "Hungary"
+      },
+      {
+        "answer": "Croatia",
+        "tier": 250,
+        "sitelinks": 357,
+        "pageviews": 107534,
+        "articleTitle": "Croatia"
+      },
+      {
+        "answer": "Iceland",
+        "tier": 250,
+        "sitelinks": 356,
+        "pageviews": 115067,
+        "articleTitle": "Iceland"
+      },
+      {
+        "answer": "Czech Republic",
+        "tier": 100,
+        "sitelinks": 355,
+        "pageviews": 158230,
+        "articleTitle": "Czech Republic"
+      },
+      {
+        "answer": "Estonia",
+        "tier": 250,
+        "sitelinks": 354,
+        "pageviews": 122029,
+        "articleTitle": "Estonia"
+      },
+      {
+        "answer": "Lithuania",
+        "tier": 250,
+        "sitelinks": 352,
+        "pageviews": 117033,
+        "articleTitle": "Lithuania"
+      },
+      {
+        "answer": "Serbia",
+        "tier": 250,
+        "sitelinks": 352,
+        "pageviews": 142081,
+        "articleTitle": "Serbia"
+      },
+      {
+        "answer": "Georgia",
+        "tier": 100,
+        "sitelinks": 351,
+        "pageviews": 162426,
+        "articleTitle": "Georgia (country)"
+      },
+      {
+        "answer": "Kazakhstan",
+        "tier": 100,
+        "sitelinks": 350,
+        "pageviews": 166483,
+        "articleTitle": "Kazakhstan"
+      },
+      {
+        "answer": "Romania",
+        "tier": 250,
+        "sitelinks": 349,
+        "pageviews": 124920,
+        "articleTitle": "Romania"
+      },
+      {
+        "answer": "Vatican City",
+        "tier": 250,
+        "sitelinks": 344,
+        "pageviews": 93734,
+        "articleTitle": "Vatican City"
+      },
+      {
+        "answer": "Ireland",
+        "tier": 250,
+        "sitelinks": 343,
+        "pageviews": 110852,
+        "articleTitle": "Ireland"
+      },
+      {
+        "answer": "Bosnia and Herzegovina",
+        "tier": 250,
+        "sitelinks": 342,
+        "pageviews": 110579,
+        "articleTitle": "Bosnia and Herzegovina"
+      },
+      {
+        "answer": "Slovakia",
+        "tier": 250,
+        "sitelinks": 341,
+        "pageviews": 92929,
+        "articleTitle": "Slovakia"
+      },
+      {
+        "answer": "Latvia",
+        "tier": 250,
+        "sitelinks": 336,
+        "pageviews": 101858,
+        "articleTitle": "Latvia"
+      },
+      {
+        "answer": "Luxembourg",
+        "tier": 250,
+        "sitelinks": 335,
+        "pageviews": 109290,
+        "articleTitle": "Luxembourg"
+      },
+      {
+        "answer": "Andorra",
+        "tier": 250,
+        "sitelinks": 333,
+        "pageviews": 94586,
+        "articleTitle": "Andorra"
+      },
+      {
+        "answer": "Slovenia",
+        "tier": 250,
+        "sitelinks": 332,
+        "pageviews": 97356,
+        "articleTitle": "Slovenia"
+      },
+      {
+        "answer": "Moldova",
+        "tier": 250,
+        "sitelinks": 331,
+        "pageviews": 98154,
+        "articleTitle": "Moldova"
+      },
+      {
+        "answer": "North Macedonia",
+        "tier": 250,
+        "sitelinks": 327,
+        "pageviews": 106700,
+        "articleTitle": "North Macedonia"
+      },
+      {
+        "answer": "Cyprus",
+        "tier": 250,
+        "sitelinks": 327,
+        "pageviews": 139844,
+        "articleTitle": "Cyprus"
+      },
+      {
+        "answer": "Malta",
+        "tier": 250,
+        "sitelinks": 327,
+        "pageviews": 135996,
+        "articleTitle": "Malta"
+      },
+      {
+        "answer": "Montenegro",
+        "tier": 250,
+        "sitelinks": 323,
+        "pageviews": 116708,
+        "articleTitle": "Montenegro"
+      },
+      {
+        "answer": "Monaco",
+        "tier": 250,
+        "sitelinks": 322,
+        "pageviews": 136642,
+        "articleTitle": "Monaco"
+      },
+      {
+        "answer": "Liechtenstein",
+        "tier": 250,
+        "sitelinks": 316,
+        "pageviews": 135001,
+        "articleTitle": "Liechtenstein"
+      },
+      {
+        "answer": "San Marino",
+        "tier": 500,
+        "sitelinks": 314,
+        "pageviews": 84787,
+        "articleTitle": "San Marino"
+      },
+      {
+        "answer": "Kosovo",
+        "tier": 250,
+        "sitelinks": 285,
+        "pageviews": 125196,
+        "articleTitle": "Kosovo"
+      },
+      {
+        "answer": "Netherlands",
+        "tier": 100,
+        "sitelinks": 107,
+        "pageviews": 177699,
+        "articleTitle": "Netherlands"
+      },
+      {
+        "answer": "Denmark",
+        "tier": 250,
+        "sitelinks": 56,
+        "pageviews": 117289,
+        "articleTitle": "Denmark"
+      }
+    ]
+  }
+}
