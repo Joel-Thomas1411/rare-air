@@ -1,6 +1,8 @@
-// scripts/wikidata/calibrate.mjs - v10.1 FINAL
-// Lists from Wikidata, tiers from 【entity-Wikipedia¦canonical_name=Wikipedia】 pageviews by REAL enwiki title.
-// 1 SPARQL query per topic + batched pageviews (50 titles per request). No fallback, no per-answer calls.
+// scripts/wikidata/calibrate.mjs - v10.2 FINAL
+// Lists from Wikidata, tiers from Wikipedia pageviews by REAL enwiki title.
+// 1 SPARQL query per topic + batched pageviews (50 titles per request). No fallback.
+// Cache-first: fetch once, save to cache.json, reuse forever.
+
 import fs from "node:fs";
 import { templates } from "./templates.mjs";
 import { loadCache, getCached, addToCache } from "./cache.mjs";
@@ -102,7 +104,9 @@ async function resolveSparql(t) {
     for (const [key, name] of Object.entries(t.entities)) {
       const qid = await searchQid(clean(name));
       if (!qid) throw new Error("Could not find QID for " + name);
-         q = q.replaceAll("%" + key + "%", qid);
+      // Templates already have "wd:" before %D% / %A%, so ONLY the bare QID goes here.
+      // "wd:" + qid would make wd:wd:Q123 and return 0 rows.
+      q = q.replaceAll("%" + key + "%", qid);
     }
   }
   return q;
@@ -132,21 +136,41 @@ function buildFullQuery(sparql) {
 async function fetchSparql(sparql) {
   const full = buildFullQuery(sparql);
   console.log("SPARQL query:", full);
-  const res = await fetch("https://query.wikidata.org/sparql", {
-    method: "POST",
-    headers: {
-      "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)",
-      "Accept": "application/sparql-results+json",
-      "Content-Type": "application/x-www-form-urlencoded"
-    },
-    body: "format=json&query=" + encodeURIComponent(full)
-  });
-  console.log("SPARQL POST status:", res.status);
-  if (!res.ok) {
-    console.log("SPARQL body:", (await res.text()).slice(0, 500));
-    throw new Error("SPARQL failed: " + res.status);
+
+  let j = null;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    const res = await fetch("https://query.wikidata.org/sparql", {
+      method: "POST",
+      headers: {
+        "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)",
+        "Accept": "application/sparql-results+json",
+        "Content-Type": "application/x-www-form-urlencoded"
+      },
+      body: "format=json&query=" + encodeURIComponent(full)
+    });
+    console.log("SPARQL POST status:", res.status, "attempt:", attempt + 1);
+    if (res.status === 429 || res.status === 503) {
+      const wait = Math.min(5000 * (attempt + 1), 60000);
+      console.log(`  rate limited, waiting ${wait / 1000}s...`);
+      await sleep(wait);
+      continue;
+    }
+    if (!res.ok) {
+      console.log("SPARQL body:", (await res.text()).slice(0, 500));
+      throw new Error("SPARQL failed: " + res.status);
+    }
+    const text = await res.text();
+    try {
+      j = JSON.parse(text);
+    } catch {
+      console.log("SPARQL non-JSON body:", text.slice(0, 500));
+      await sleep(5000);
+      continue;
+    }
+    break;
   }
-  const j = await res.json();
+  if (!j) throw new Error("SPARQL failed after 5 retries (rate limited)");
+
   const items = j.results.bindings.map(b => {
     const uri = b.item?.value || "";
     const qid = uri.split("/").pop();
@@ -189,6 +213,7 @@ async function fetchPageviewsBatch(titles) {
           const url = "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageviews&pvipdays=30&titles=" + encodeURIComponent(chunk.join("|"));
           const res = await fetch(url, { headers: { "User-Agent": "RARE-Air-Calibrate/1.0 (https://github.com/Joel-Thomas1411/rare-air)" } });
           if (res.status === 429) { await sleep(2000); continue; }
+          if (!res.ok) { await sleep(1000); continue; }
           const j = await res.json();
           const m = {};
           for (const page of Object.values(j.query?.pages || {})) {
@@ -244,38 +269,57 @@ for (const raw of picked) {
     const answers = Object.keys(map);
     out[t.id] = { prompt: t.prompt, category: t.category, answers: answers.map(a => ({ answer: a, tier: map[a] })) };
     rows.push([t.id, answers.length, "manual"]);
+    console.log("  manual:", answers.length);
     continue;
   } else if (t.answers) {
-    const answers = [...new Set(t.answers.map(a => typeof a === "string" ? normalise(a) : normalise(a.answer ?? a.text ?? "")))].filter(Boolean);
-    scored = answers.map(a => ({ answer: a, tier: 250, sitelinks: 0, pageviews: 0 }));
-    console.log("  hardcoded:", scored.length);
+    // Templates use: "string" OR { label, tier: 1-4 } OR { label, title, aliases }
+    // tier 1->100, 2->250, 3->500, 4->1000
+    const TIER_MAP = { 1: 100, 2: 250, 3: 500, 4: 1000 };
+    const parsed = t.answers.map(a => {
+      if (typeof a === "string") return { label: normalise(a), tier: null, aliases: [] };
+      return { label: normalise(a.label ?? a.answer ?? a.text ?? ""), tier: a.tier ?? null, aliases: a.aliases || [] };
+    }).filter(x => x.label);
+    if (t.tiers === "manual" || (parsed.length && parsed.every(x => x.tier != null))) {
+      scored = parsed.map(x => ({ answer: x.label, tier: TIER_MAP[x.tier] || 250, sitelinks: 0, pageviews: 0, articleTitle: x.label, aliases: x.aliases }));
+      console.log("  manual tiers:", scored.length);
+    } else {
+      const labels = [...new Set(parsed.map(x => x.label))];
+      const viewsMap = await fetchPageviewsBatch(labels);
+      scored = labels.map(label => {
+        const orig = parsed.find(x => x.label === label);
+        return { answer: label, tier: 500, sitelinks: 0, pageviews: viewsMap[label] ?? 0, articleTitle: label, aliases: orig?.aliases || [] };
+      });
+      assignTiers(scored);
+      console.log("  hardcoded + pageviews:", scored.length);
+    }
   } else if (getCached(cache, t.id)) {
     const cached = getCached(cache, t.id).answers;
     const items = [];
     for (const c of cached) {
-      if (typeof c === "string") items.push({ label: normalise(c), sitelinks: 0, articleTitle: normalise(c) });
-      else if (c && typeof c === "object") items.push({ label: normalise(c.label || c.answer || ""), sitelinks: Number(c.sitelinks ?? 0), pageviews: Number(c.pageviews ?? 0), articleTitle: c.articleTitle || normalise(c.label || c.answer || "") });
+      if (typeof c === "string") items.push({ label: normalise(c), sitelinks: 0, articleTitle: normalise(c), aliases: [] });
+      else if (c && typeof c === "object") items.push({ label: normalise(c.label || c.answer || ""), sitelinks: Number(c.sitelinks ?? 0), pageviews: Number(c.pageviews ?? 0), articleTitle: c.articleTitle || normalise(c.label || c.answer || ""), aliases: c.aliases || [] });
     }
     if (items.some(x => x.pageviews > 0)) {
-      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: x.pageviews, articleTitle: x.articleTitle }));
+      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: x.pageviews, articleTitle: x.articleTitle, aliases: x.aliases }));
       assignTiers(scored);
       console.log("  cache hit (with pageviews):", scored.length);
     } else {
       console.log("  cache hit (no pageviews) - fetching pageviews by article title...");
       const viewsMap = await fetchPageviewsBatch(items.map(x => x.articleTitle));
-      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.articleTitle] ?? 0, articleTitle: x.articleTitle }));
+      scored = items.filter(x => x.label).map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.articleTitle] ?? 0, articleTitle: x.articleTitle, aliases: x.aliases }));
       assignTiers(scored);
-      addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews, articleTitle: s.articleTitle })));
+      addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews, articleTitle: s.articleTitle, aliases: s.aliases })));
       console.log("  pageviews fetched:", scored.length);
     }
   } else {
     console.log("  cache miss - 1 SPARQL query for list + pageviews for tiers...");
+    await sleep(1500); // don't hammer Wikidata
     const sparql = await resolveSparql(t);
     const items = await fetchSparql(sparql);
     const viewsMap = await fetchPageviewsBatch(items.map(x => x.articleTitle));
-    scored = items.map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.articleTitle] ?? 0, articleTitle: x.articleTitle }));
+    scored = items.map(x => ({ answer: x.label, tier: 500, sitelinks: x.sitelinks, pageviews: viewsMap[x.articleTitle] ?? 0, articleTitle: x.articleTitle, aliases: [] }));
     assignTiers(scored);
-    addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews, articleTitle: s.articleTitle })));
+    addToCache(cache, t.id, scored.map(s => ({ label: s.answer, sitelinks: s.sitelinks, pageviews: s.pageviews, articleTitle: s.articleTitle, aliases: s.aliases })));
     console.log("  cached:", scored.length);
   }
 
