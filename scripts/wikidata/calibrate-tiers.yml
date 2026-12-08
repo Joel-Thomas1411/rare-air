@@ -1,0 +1,35 @@
+name: Calibrate tiers
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'How many templates (0 = all)'
+        required: false
+        default: '0'
+jobs:
+  calibrate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run calibration
+        run: node scripts/wikidata/calibrate.mjs ${{ inputs.limit }}
+      - name: Commit calibration files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add calibration.json calibration-full.json calibration.md sitelinks-cache.json || true
+          git commit -m "chore: calibration $(date +%F)" || echo "nothing to commit"
+          git push || echo "push failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calibration
+          path: |
+            calibration.json
+            calibration-full.json
+            calibration.md
