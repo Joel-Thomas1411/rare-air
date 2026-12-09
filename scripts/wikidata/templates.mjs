@@ -21,7 +21,7 @@ const albums = (id, name, min = 8, max = 25) => ({
   source: `https://en.wikipedia.org/wiki/${encodeURIComponent(name.replace(/ /g, '_'))}_discography`,
   min, max,
   entities: { A: name },
-  sparql: `SELECT DISTINCT ?item WHERE { ?item wdt:P175 wd:%A% ; wdt:P31 wd:Q208569 . }`
+  sparql: `SELECT DISTINCT ?item WHERE { ?item wdt:P175 wd:%A% . { ?item wdt:P31 wd:Q208569 } UNION { ?item wdt:P31 wd:Q482994 ; wdt:P7937 wd:Q208569 } }`
 });
 
 // Helper for "Name a X who won Y award"
@@ -53,9 +53,9 @@ export const templates = [
   { id: "us-presidents", category: "HISTORY", prompt: "Name a US president.", people: true,
     source: "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States", min: 44, max: 46,
     sparql: `SELECT DISTINCT ?item WHERE { ?item wdt:P39 wd:Q11696 ; wdt:P31 wd:Q5 . }` },
-  { id: "chemical-elements", category: "GEOGRAPHY", prompt: "Name a chemical element.",
+  { id: "chemical-elements", category: "SCIENCE", prompt: "Name a chemical element.", capitalize: true,
     source: "https://en.wikipedia.org/wiki/Chemical_element", min: 100, max: 130,
-    sparql: `SELECT DISTINCT ?item WHERE { ?item wdt:P31 wd:Q11344 . }` },
+    sparql: `SELECT DISTINCT ?item WHERE { ?item wdt:P31 wd:Q11344 ; wdt:P1086 ?z . FILTER(?z <= 118) }` },
   { id: "planets", category: "GEOGRAPHY", prompt: "Name a planet in our solar system.",
     source: "https://en.wikipedia.org/wiki/Solar_System", expect: 8,
     answers: [
