@@ -298,6 +298,7 @@ async function buildQuestion(t, report, prevEntry) {
     const fixed = LABEL_FIXES[it.label];
     if (fixed) { it.given = [...it.given, it.label]; it.label = fixed; }
     it.label = clean(it.label);
+    if (t.capitalize && it.label === it.label.toLowerCase()) it.label = it.label.replace(/^./, (c) => c.toUpperCase());
   }
   items = items.filter((it) => {
     const n = norm(it.label);
@@ -310,7 +311,12 @@ async function buildQuestion(t, report, prevEntry) {
   // ---- 3. count check
   const lo = t.min ?? (t.expect ? t.expect - 2 : 3);
   const hi = t.max ?? (t.expect ? t.expect + 3 : 250);
-  if (items.length < Math.max(3, lo)) throw new Error(`only ${items.length} answers (expected at least ${Math.max(3, lo)})`);
+  if (items.length < 3) throw new Error(`only ${items.length} answers`);
+  if (items.length < lo) {
+    // A query that returns too few is probably broken -> fail. A hand-written list is the author's choice -> warn.
+    if (t.sparql) throw new Error(`only ${items.length} answers (expected at least ${lo}) - the query or entity match is probably wrong`);
+    notes.push(`WARNING list may be incomplete: ${items.length} answers, expected at least ${lo} - valid guesses outside the list will be rejected`);
+  }
   if (items.length > hi) notes.push(`WARNING ${items.length} answers is above the expected maximum ${hi} - check the query`);
 
   // ---- 4. pageviews + redirects (not for manual lists)
