@@ -1,7 +1,7 @@
-import wikidataPack from '../content/packs/rare-air-wikidata.json';
+import wikidataPack from '../content/packs/rare-air-wikidata.json' with { type: 'json' };
 import { withTranslations } from './localization.js';
 
-const tierMap = { 100: 0, 250: 1, 500: 2, 1000: 3 };
+const tierMap = { 100: 1, 250: 2, 500: 3, 1000: 4 };
 
 export const legacyQuestions = [];
 export const bank = [];
