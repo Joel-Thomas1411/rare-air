@@ -121,7 +121,8 @@ function fuzzyScore(rawGuess, rawTarget) {
   const compactGuess = guess.replace(/\s/g, "");
   const compactTarget = target.replace(/\s/g, "");
   if (compactGuess === compactTarget) return 0;
-  if (phonetic(guess) === phonetic(target) && guess.length >= 4 && target.length >= 4) return 1;
+  const pg = phonetic(guess);
+  if (pg.length >= 3 && pg === phonetic(target) && guess.length >= 4 && target.length >= 4) return 1;
 
   const targetWords = target.split(" ");
   const guessWords = guess.split(" ");
@@ -138,7 +139,8 @@ function fuzzyScore(rawGuess, rawTarget) {
     }
     if (best !== Infinity) return best + 0.5;
     for (const w of targetWords) {
-      if (phonetic(guess) === phonetic(w)) return 1.5;
+      // sound-alike on a single word only counts for real words, never for tiny consonant skeletons
+      if (w.length >= 4 && guess.length >= 4 && pg.length >= 3 && pg === phonetic(w)) return 1.5;
     }
   }
 
