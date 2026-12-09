@@ -1,933 +1,845 @@
 {
-  "tim-burton-films": {
-    "prompt": "Name a film directed by Tim Burton.",
-    "category": "MOVIES",
+  "us-states": {
+    "prompt": "Name a state in the United States.",
+    "category": "GEOGRAPHY",
     "answers": [
       {
-        "answer": "Charlie and the Chocolate Factory",
-        "tier": 500,
-        "sitelinks": 66,
-        "pageviews": 70133,
-        "articleTitle": "Charlie and the Chocolate Factory (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Edward Scissorhands",
-        "tier": 500,
-        "sitelinks": 58,
-        "pageviews": 64618,
-        "articleTitle": "Edward Scissorhands",
-        "aliases": []
-      },
-      {
-        "answer": "Sweeney Todd: The Demon Barber of Fleet Street",
-        "tier": 1000,
-        "sitelinks": 57,
-        "pageviews": 32822,
-        "articleTitle": "Sweeney Todd: The Demon Barber of Fleet Street (2007 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Big Fish",
-        "tier": 1000,
-        "sitelinks": 53,
-        "pageviews": 44551,
-        "articleTitle": "Big Fish",
-        "aliases": []
-      },
-      {
-        "answer": "Beetlejuice",
-        "tier": 1000,
-        "sitelinks": 53,
-        "pageviews": 48087,
-        "articleTitle": "Beetlejuice",
-        "aliases": []
-      },
-      {
-        "answer": "Planet of the Apes",
-        "tier": 1000,
-        "sitelinks": 53,
-        "pageviews": 26136,
-        "articleTitle": "Planet of the Apes (2001 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Ed Wood",
-        "tier": 1000,
-        "sitelinks": 48,
-        "pageviews": 25120,
-        "articleTitle": "Ed Wood (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Dumbo",
-        "tier": 1000,
-        "sitelinks": 47,
-        "pageviews": 14358,
-        "articleTitle": "Dumbo (2019 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Frankenweenie",
-        "tier": 1000,
-        "sitelinks": 45,
-        "pageviews": 19398,
-        "articleTitle": "Frankenweenie (2012 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Big Eyes",
-        "tier": 1000,
-        "sitelinks": 44,
-        "pageviews": 26187,
-        "articleTitle": "Big Eyes",
-        "aliases": []
-      },
-      {
-        "answer": "Miss Peregrine's Home for Peculiar Children",
-        "tier": 1000,
-        "sitelinks": 41,
-        "pageviews": 27840,
-        "articleTitle": "Miss Peregrine's Home for Peculiar Children (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Beetlejuice Beetlejuice",
-        "tier": 1000,
-        "sitelinks": 40,
-        "pageviews": 38483,
-        "articleTitle": "Beetlejuice Beetlejuice",
-        "aliases": []
-      },
-      {
-        "answer": "Pee-wee's Big Adventure",
-        "tier": 1000,
-        "sitelinks": 23,
-        "pageviews": 17313,
-        "articleTitle": "Pee-wee's Big Adventure",
-        "aliases": []
-      },
-      {
-        "answer": "Hansel and Gretel",
-        "tier": 1000,
-        "sitelinks": 11,
-        "pageviews": 950,
-        "articleTitle": "Hansel and Gretel (1983 TV special)",
-        "aliases": []
-      },
-      {
-        "answer": "Conversations with Vincent",
-        "tier": 1000,
-        "sitelinks": 2,
-        "pageviews": 16,
-        "articleTitle": "Conversations with Vincent",
-        "aliases": []
-      },
-      {
-        "answer": "Tim Burton's Commercials",
-        "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 0,
-        "articleTitle": "Tim Burton's Commercials",
-        "aliases": []
-      },
-      {
-        "answer": "1997",
-        "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 5939,
-        "articleTitle": "1997",
-        "aliases": []
-      }
-    ]
-  },
-  "wes-anderson-films": {
-    "prompt": "Name a film directed by Wes Anderson.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Fantastic Mr. Fox",
-        "tier": 1000,
-        "sitelinks": 62,
-        "pageviews": 54792,
-        "articleTitle": "Fantastic Mr. Fox (film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Grand Budapest Hotel",
-        "tier": 500,
-        "sitelinks": 62,
-        "pageviews": 66727,
-        "articleTitle": "The Grand Budapest Hotel",
-        "aliases": []
-      },
-      {
-        "answer": "Isle of Dogs",
-        "tier": 1000,
-        "sitelinks": 43,
-        "pageviews": 33977,
-        "articleTitle": "Isle of Dogs (film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Royal Tenenbaums",
-        "tier": 1000,
-        "sitelinks": 42,
-        "pageviews": 41106,
-        "articleTitle": "The Royal Tenenbaums",
-        "aliases": []
-      },
-      {
-        "answer": "Asteroid City",
-        "tier": 1000,
-        "sitelinks": 41,
-        "pageviews": 31965,
-        "articleTitle": "Asteroid City",
-        "aliases": []
-      },
-      {
-        "answer": "The Darjeeling Limited",
-        "tier": 1000,
-        "sitelinks": 38,
-        "pageviews": 19415,
-        "articleTitle": "The Darjeeling Limited",
-        "aliases": []
-      },
-      {
-        "answer": "The Life Aquatic with Steve Zissou",
-        "tier": 1000,
-        "sitelinks": 36,
-        "pageviews": 21858,
-        "articleTitle": "The Life Aquatic with Steve Zissou",
-        "aliases": []
-      },
-      {
-        "answer": "The French Dispatch",
-        "tier": 1000,
-        "sitelinks": 34,
-        "pageviews": 27968,
-        "articleTitle": "The French Dispatch",
-        "aliases": []
-      },
-      {
-        "answer": "Rushmore",
-        "tier": 1000,
-        "sitelinks": 34,
-        "pageviews": 21282,
-        "articleTitle": "Rushmore (film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Phoenician Scheme",
-        "tier": 1000,
-        "sitelinks": 27,
-        "pageviews": 48738,
-        "articleTitle": "The Phoenician Scheme",
-        "aliases": []
-      },
-      {
-        "answer": "Bottle Rocket",
-        "tier": 1000,
-        "sitelinks": 27,
-        "pageviews": 18305,
-        "articleTitle": "Bottle Rocket",
-        "aliases": []
-      },
-      {
-        "answer": "The Wonderful Story of Henry Sugar and Three More",
-        "tier": 1000,
-        "sitelinks": 5,
-        "pageviews": 16987,
-        "articleTitle": "The Wonderful Story of Henry Sugar and Three More",
-        "aliases": []
-      },
-      {
-        "answer": "Cousin Ben Troop Screening with Jason Schwartzman",
-        "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 62,
-        "articleTitle": "Cousin Ben Troop Screening with Jason Schwartzman",
-        "aliases": []
-      }
-    ]
-  },
-  "coen-films": {
-    "prompt": "Name a film directed by Joel Coen.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Paris, je t'aime",
-        "tier": 1000,
-        "sitelinks": 35,
-        "pageviews": 6995,
-        "articleTitle": "Paris, je t'aime",
-        "aliases": []
-      },
-      {
-        "answer": "To Each His Own Cinema",
-        "tier": 1000,
-        "sitelinks": 22,
-        "pageviews": 2489,
-        "articleTitle": "To Each His Own Cinema",
-        "aliases": []
-      }
-    ]
-  },
-  "fincher-films": {
-    "prompt": "Name a film directed by David Fincher.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "The Social Network",
-        "tier": 500,
-        "sitelinks": 74,
-        "pageviews": 75098,
-        "articleTitle": "The Social Network",
-        "aliases": []
-      },
-      {
-        "answer": "Gone Girl",
-        "tier": 500,
-        "sitelinks": 60,
-        "pageviews": 86302,
-        "articleTitle": "Gone Girl (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Zodiac",
-        "tier": 500,
-        "sitelinks": 52,
-        "pageviews": 65922,
-        "articleTitle": "Zodiac (film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Girl with the Dragon Tattoo",
-        "tier": 250,
-        "sitelinks": 50,
-        "pageviews": 99227,
-        "articleTitle": "The Girl with the Dragon Tattoo (2011 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Panic Room",
-        "tier": 1000,
-        "sitelinks": 42,
-        "pageviews": 32644,
-        "articleTitle": "Panic Room",
-        "aliases": []
-      },
-      {
-        "answer": "The Game",
-        "tier": 1000,
-        "sitelinks": 41,
-        "pageviews": 40805,
-        "articleTitle": "The Game (1997 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Mank",
-        "tier": 1000,
-        "sitelinks": 37,
-        "pageviews": 54529,
-        "articleTitle": "Mank",
-        "aliases": []
-      },
-      {
-        "answer": "The Killer",
-        "tier": 500,
-        "sitelinks": 32,
-        "pageviews": 60782,
-        "articleTitle": "The Killer (2023 film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Further Mis-Adventures of Cliff Booth",
+        "answer": "California",
         "tier": 100,
-        "sitelinks": 22,
-        "pageviews": 782226,
-        "articleTitle": "The Further Mis-Adventures of Cliff Booth",
-        "aliases": []
-      }
-    ]
-  },
-  "villeneuve-films": {
-    "prompt": "Name a film directed by Denis Villeneuve.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Arrival",
-        "tier": 250,
-        "sitelinks": 66,
-        "pageviews": 138573,
-        "articleTitle": "Arrival (film)",
+        "sitelinks": 290,
+        "pageviews": 194145,
+        "articleTitle": "California",
         "aliases": []
       },
       {
-        "answer": "Sicario",
-        "tier": 250,
-        "sitelinks": 52,
-        "pageviews": 119608,
-        "articleTitle": "Sicario (2015 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Prisoners",
+        "answer": "Hawaii",
         "tier": 100,
-        "sitelinks": 42,
-        "pageviews": 151591,
-        "articleTitle": "Prisoners (2013 film)",
+        "sitelinks": 269,
+        "pageviews": 170274,
+        "articleTitle": "Hawaii",
         "aliases": []
       },
       {
-        "answer": "Enemy",
-        "tier": 250,
-        "sitelinks": 37,
-        "pageviews": 94626,
-        "articleTitle": "Enemy (2013 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Polytechnique",
-        "tier": 1000,
-        "sitelinks": 21,
-        "pageviews": 23302,
-        "articleTitle": "Polytechnique (film)",
-        "aliases": []
-      },
-      {
-        "answer": "August 32nd on Earth",
-        "tier": 1000,
-        "sitelinks": 13,
-        "pageviews": 13721,
-        "articleTitle": "August 32nd on Earth",
-        "aliases": []
-      },
-      {
-        "answer": "Maelstrom",
-        "tier": 1000,
-        "sitelinks": 13,
-        "pageviews": 17368,
-        "articleTitle": "Maelström (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Cosmos",
-        "tier": 1000,
-        "sitelinks": 8,
-        "pageviews": 505,
-        "articleTitle": "Cosmos (1996 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Bond 26",
-        "tier": 1000,
-        "sitelinks": 4,
-        "pageviews": 34635,
-        "articleTitle": "Bond 26",
-        "aliases": []
-      },
-      {
-        "answer": "Cleopatra",
+        "answer": "Alaska",
         "tier": 100,
-        "sitelinks": 1,
-        "pageviews": 557491,
-        "articleTitle": "Cleopatra",
+        "sitelinks": 265,
+        "pageviews": 163927,
+        "articleTitle": "Alaska",
         "aliases": []
       },
       {
-        "answer": "Happiness Bound",
-        "tier": 1000,
-        "sitelinks": 0,
-        "pageviews": 0,
-        "articleTitle": "Happiness Bound",
-        "aliases": []
-      },
-      {
-        "answer": "Rated R for Nudity",
-        "tier": 1000,
-        "sitelinks": 0,
-        "pageviews": 0,
-        "articleTitle": "Rated R for Nudity",
-        "aliases": []
-      },
-      {
-        "answer": "Rendezvous with Rama",
-        "tier": 1000,
-        "sitelinks": 0,
-        "pageviews": 21942,
-        "articleTitle": "Rendezvous with Rama",
-        "aliases": []
-      }
-    ]
-  },
-  "pixar-films": {
-    "prompt": "Name a film directed by John Lasseter.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Cars",
-        "tier": 500,
-        "sitelinks": 82,
-        "pageviews": 68567,
-        "articleTitle": "Cars (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Tiny Toy Stories",
-        "tier": 1000,
-        "sitelinks": 3,
-        "pageviews": 690,
-        "articleTitle": "Tiny Toy Stories",
-        "aliases": []
-      },
-      {
-        "answer": "El Materdor",
-        "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 13,
-        "articleTitle": "El Materdor",
-        "aliases": []
-      },
-      {
-        "answer": "Rescue Squad Mater",
-        "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 15,
-        "articleTitle": "Rescue Squad Mater",
-        "aliases": []
-      },
-      {
-        "answer": "Unidentified Flying Mater",
-        "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 9,
-        "articleTitle": "Unidentified Flying Mater",
-        "aliases": []
-      },
-      {
-        "answer": "Cosmic Motors",
-        "tier": 1000,
-        "sitelinks": 0,
-        "pageviews": 0,
-        "articleTitle": "Cosmic Motors",
-        "aliases": []
-      }
-    ]
-  },
-  "lucas-films": {
-    "prompt": "Name a film directed by George Lucas.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Star Wars: Episode I – The Phantom Menace",
-        "tier": 1000,
-        "sitelinks": 91,
-        "pageviews": 52008,
-        "articleTitle": "Star Wars: Episode I – The Phantom Menace",
-        "aliases": []
-      },
-      {
-        "answer": "Star Wars: Episode III – Revenge of the Sith",
-        "tier": 1000,
-        "sitelinks": 86,
-        "pageviews": 33816,
-        "articleTitle": "Star Wars: Episode III – Revenge of the Sith",
-        "aliases": []
-      },
-      {
-        "answer": "Star Wars: Episode II – Attack of the Clones",
-        "tier": 1000,
-        "sitelinks": 82,
-        "pageviews": 27425,
-        "articleTitle": "Star Wars: Episode II – Attack of the Clones",
-        "aliases": []
-      },
-      {
-        "answer": "American Graffiti",
-        "tier": 1000,
-        "sitelinks": 48,
-        "pageviews": 40134,
-        "articleTitle": "American Graffiti",
-        "aliases": []
-      },
-      {
-        "answer": "THX 1138",
-        "tier": 1000,
-        "sitelinks": 34,
-        "pageviews": 19941,
-        "articleTitle": "THX 1138",
-        "aliases": []
-      },
-      {
-        "answer": "Bald: The Making of THX 1138",
-        "tier": 1000,
-        "sitelinks": 3,
-        "pageviews": 173,
-        "articleTitle": "Bald: The Making of THX 1138",
-        "aliases": []
-      }
-    ]
-  },
-  "zombie-films": {
-    "prompt": "Name a film directed by Rob Zombie.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Halloween",
-        "tier": 1000,
-        "sitelinks": 35,
-        "pageviews": 23323,
-        "articleTitle": "Halloween (2007 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Halloween II",
-        "tier": 1000,
-        "sitelinks": 34,
-        "pageviews": 13058,
-        "articleTitle": "Halloween II (2009 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Grindhouse",
-        "tier": 1000,
-        "sitelinks": 30,
-        "pageviews": 21541,
-        "articleTitle": "Grindhouse (film)",
-        "aliases": []
-      },
-      {
-        "answer": "House of 1000 Corpses",
-        "tier": 1000,
-        "sitelinks": 30,
-        "pageviews": 18642,
-        "articleTitle": "House of 1000 Corpses",
-        "aliases": []
-      },
-      {
-        "answer": "The Devil's Rejects",
-        "tier": 1000,
-        "sitelinks": 27,
-        "pageviews": 15829,
-        "articleTitle": "The Devil's Rejects",
-        "aliases": []
-      },
-      {
-        "answer": "3 from Hell",
-        "tier": 1000,
-        "sitelinks": 19,
-        "pageviews": 10918,
-        "articleTitle": "3 from Hell",
-        "aliases": []
-      },
-      {
-        "answer": "The Lords of Salem",
-        "tier": 1000,
-        "sitelinks": 18,
-        "pageviews": 6224,
-        "articleTitle": "The Lords of Salem (film)",
-        "aliases": []
-      },
-      {
-        "answer": "27",
-        "tier": 1000,
-        "sitelinks": 18,
-        "pageviews": 8366,
-        "articleTitle": "31 (film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Haunted World of El Superbeasto",
-        "tier": 1000,
-        "sitelinks": 10,
-        "pageviews": 4606,
-        "articleTitle": "The Haunted World of El Superbeasto",
-        "aliases": []
-      },
-      {
-        "answer": "The Munsters",
-        "tier": 1000,
-        "sitelinks": 9,
-        "pageviews": 10237,
-        "articleTitle": "The Munsters (2022 film)",
-        "aliases": []
-      }
-    ]
-  },
-  "shyamalan-films": {
-    "prompt": "Name a film directed by M. Night Shyamalan.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "The Sixth Sense",
+        "answer": "Florida",
         "tier": 250,
-        "sitelinks": 68,
-        "pageviews": 100986,
-        "articleTitle": "The Sixth Sense",
+        "sitelinks": 263,
+        "pageviews": 142151,
+        "articleTitle": "Florida",
         "aliases": []
       },
       {
-        "answer": "The Village",
-        "tier": 1000,
-        "sitelinks": 52,
-        "pageviews": 39703,
-        "articleTitle": "The Village (2004 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Split",
-        "tier": 1000,
-        "sitelinks": 49,
-        "pageviews": 59125,
-        "articleTitle": "Split (2016 American film)",
-        "aliases": []
-      },
-      {
-        "answer": "Unbreakable",
-        "tier": 1000,
-        "sitelinks": 48,
-        "pageviews": 38649,
-        "articleTitle": "Unbreakable (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Signs",
-        "tier": 1000,
-        "sitelinks": 47,
-        "pageviews": 25118,
-        "articleTitle": "Signs (film)",
-        "aliases": []
-      },
-      {
-        "answer": "After Earth",
-        "tier": 1000,
-        "sitelinks": 45,
-        "pageviews": 26316,
-        "articleTitle": "After Earth",
-        "aliases": []
-      },
-      {
-        "answer": "The Happening",
-        "tier": 1000,
-        "sitelinks": 41,
-        "pageviews": 46234,
-        "articleTitle": "The Happening (2008 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Glass",
-        "tier": 1000,
-        "sitelinks": 41,
-        "pageviews": 48004,
-        "articleTitle": "Glass (2019 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Lady in the Water",
-        "tier": 1000,
-        "sitelinks": 36,
-        "pageviews": 14494,
-        "articleTitle": "Lady in the Water",
-        "aliases": []
-      },
-      {
-        "answer": "The Visit",
-        "tier": 1000,
-        "sitelinks": 34,
-        "pageviews": 32376,
-        "articleTitle": "The Visit (2015 American film)",
-        "aliases": []
-      },
-      {
-        "answer": "Trap",
-        "tier": 500,
-        "sitelinks": 32,
-        "pageviews": 61166,
-        "articleTitle": "Trap (2024 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Knock at the Cabin",
-        "tier": 1000,
-        "sitelinks": 31,
-        "pageviews": 49826,
-        "articleTitle": "Knock at the Cabin",
-        "aliases": []
-      },
-      {
-        "answer": "Old",
-        "tier": 500,
-        "sitelinks": 30,
-        "pageviews": 68409,
-        "articleTitle": "Old (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Wide Awake",
-        "tier": 1000,
-        "sitelinks": 16,
-        "pageviews": 7308,
-        "articleTitle": "Wide Awake (1998 film)",
-        "aliases": []
-      },
-      {
-        "answer": "Remain",
-        "tier": 250,
-        "sitelinks": 14,
-        "pageviews": 142509,
-        "articleTitle": "Remain (film)",
-        "aliases": []
-      },
-      {
-        "answer": "Praying with Anger",
-        "tier": 1000,
-        "sitelinks": 12,
-        "pageviews": 4706,
-        "articleTitle": "Praying with Anger",
-        "aliases": []
-      },
-      {
-        "answer": "Labor of Love",
-        "tier": 1000,
-        "sitelinks": 2,
-        "pageviews": 5,
-        "articleTitle": "Labor of Love (2015 film)",
-        "aliases": []
-      }
-    ]
-  },
-  "zemeckis-films": {
-    "prompt": "Name a film directed by Robert Zemeckis.",
-    "category": "MOVIES",
-    "answers": [
-      {
-        "answer": "Cast Away",
-        "tier": 500,
-        "sitelinks": 69,
-        "pageviews": 61589,
-        "articleTitle": "Cast Away",
-        "aliases": []
-      },
-      {
-        "answer": "Who Framed Roger Rabbit",
-        "tier": 1000,
-        "sitelinks": 61,
-        "pageviews": 53565,
-        "articleTitle": "Who Framed Roger Rabbit",
-        "aliases": []
-      },
-      {
-        "answer": "Death Becomes Her",
-        "tier": 1000,
-        "sitelinks": 52,
-        "pageviews": 45177,
-        "articleTitle": "Death Becomes Her",
-        "aliases": []
-      },
-      {
-        "answer": "Beowulf",
-        "tier": 1000,
-        "sitelinks": 50,
-        "pageviews": 28587,
-        "articleTitle": "Beowulf (2007 film)",
-        "aliases": []
-      },
-      {
-        "answer": "The Polar Express",
+        "answer": "Texas",
         "tier": 100,
-        "sitelinks": 47,
-        "pageviews": 156828,
-        "articleTitle": "The Polar Express (film)",
+        "sitelinks": 262,
+        "pageviews": 166494,
+        "articleTitle": "Texas",
         "aliases": []
       },
       {
-        "answer": "Romancing the Stone",
-        "tier": 1000,
-        "sitelinks": 44,
-        "pageviews": 22493,
-        "articleTitle": "Romancing the Stone",
+        "answer": "New York",
+        "tier": 250,
+        "sitelinks": 249,
+        "pageviews": 106486,
+        "articleTitle": "New York (state)",
         "aliases": []
       },
       {
-        "answer": "A Christmas Carol",
+        "answer": "Arizona",
         "tier": 500,
-        "sitelinks": 41,
-        "pageviews": 75273,
-        "articleTitle": "A Christmas Carol (2009 film)",
+        "sitelinks": 245,
+        "pageviews": 70079,
+        "articleTitle": "Arizona",
         "aliases": []
       },
       {
-        "answer": "Flight",
+        "answer": "Alabama",
         "tier": 500,
-        "sitelinks": 41,
-        "pageviews": 62533,
-        "articleTitle": "Flight (2012 film)",
+        "sitelinks": 244,
+        "pageviews": 79697,
+        "articleTitle": "Alabama",
         "aliases": []
       },
       {
-        "answer": "The Walk",
+        "answer": "Illinois",
+        "tier": 500,
+        "sitelinks": 238,
+        "pageviews": 73357,
+        "articleTitle": "Illinois",
+        "aliases": []
+      },
+      {
+        "answer": "Ohio",
+        "tier": 250,
+        "sitelinks": 236,
+        "pageviews": 92291,
+        "articleTitle": "Ohio",
+        "aliases": []
+      },
+      {
+        "answer": "Pennsylvania",
+        "tier": 250,
+        "sitelinks": 236,
+        "pageviews": 105149,
+        "articleTitle": "Pennsylvania",
+        "aliases": []
+      },
+      {
+        "answer": "Virginia",
+        "tier": 500,
+        "sitelinks": 235,
+        "pageviews": 77647,
+        "articleTitle": "Virginia",
+        "aliases": []
+      },
+      {
+        "answer": "Georgia",
+        "tier": 250,
+        "sitelinks": 234,
+        "pageviews": 95774,
+        "articleTitle": "Georgia (U.S. state)",
+        "aliases": []
+      },
+      {
+        "answer": "Nevada",
         "tier": 1000,
-        "sitelinks": 38,
-        "pageviews": 11049,
-        "articleTitle": "The Walk (2015 film)",
+        "sitelinks": 233,
+        "pageviews": 54645,
+        "articleTitle": "Nevada",
         "aliases": []
       },
       {
-        "answer": "Pinocchio",
+        "answer": "Colorado",
+        "tier": 500,
+        "sitelinks": 232,
+        "pageviews": 72923,
+        "articleTitle": "Colorado",
+        "aliases": []
+      },
+      {
+        "answer": "New Jersey",
+        "tier": 250,
+        "sitelinks": 232,
+        "pageviews": 90142,
+        "articleTitle": "New Jersey",
+        "aliases": []
+      },
+      {
+        "answer": "Massachusetts",
+        "tier": 250,
+        "sitelinks": 231,
+        "pageviews": 95472,
+        "articleTitle": "Massachusetts",
+        "aliases": []
+      },
+      {
+        "answer": "Maryland",
+        "tier": 500,
+        "sitelinks": 231,
+        "pageviews": 73196,
+        "articleTitle": "Maryland",
+        "aliases": []
+      },
+      {
+        "answer": "Utah",
+        "tier": 500,
+        "sitelinks": 229,
+        "pageviews": 70750,
+        "articleTitle": "Utah",
+        "aliases": []
+      },
+      {
+        "answer": "Oregon",
+        "tier": 500,
+        "sitelinks": 228,
+        "pageviews": 64838,
+        "articleTitle": "Oregon",
+        "aliases": []
+      },
+      {
+        "answer": "Indiana",
         "tier": 1000,
-        "sitelinks": 32,
-        "pageviews": 18185,
-        "articleTitle": "Pinocchio (2022 live-action film)",
+        "sitelinks": 228,
+        "pageviews": 57881,
+        "articleTitle": "Indiana",
         "aliases": []
       },
       {
-        "answer": "Here",
+        "answer": "Tennessee",
+        "tier": 500,
+        "sitelinks": 228,
+        "pageviews": 71390,
+        "articleTitle": "Tennessee",
+        "aliases": []
+      },
+      {
+        "answer": "Michigan",
+        "tier": 250,
+        "sitelinks": 227,
+        "pageviews": 93841,
+        "articleTitle": "Michigan",
+        "aliases": []
+      },
+      {
+        "answer": "Wisconsin",
+        "tier": 500,
+        "sitelinks": 227,
+        "pageviews": 71856,
+        "articleTitle": "Wisconsin",
+        "aliases": []
+      },
+      {
+        "answer": "Kansas",
+        "tier": 500,
+        "sitelinks": 227,
+        "pageviews": 63561,
+        "articleTitle": "Kansas",
+        "aliases": []
+      },
+      {
+        "answer": "Louisiana",
+        "tier": 500,
+        "sitelinks": 226,
+        "pageviews": 73920,
+        "articleTitle": "Louisiana",
+        "aliases": []
+      },
+      {
+        "answer": "Connecticut",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 70203,
+        "articleTitle": "Connecticut",
+        "aliases": []
+      },
+      {
+        "answer": "Minnesota",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 84251,
+        "articleTitle": "Minnesota",
+        "aliases": []
+      },
+      {
+        "answer": "Iowa",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 72836,
+        "articleTitle": "Iowa",
+        "aliases": []
+      },
+      {
+        "answer": "Missouri",
+        "tier": 500,
+        "sitelinks": 225,
+        "pageviews": 73194,
+        "articleTitle": "Missouri",
+        "aliases": []
+      },
+      {
+        "answer": "Washington",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 86675,
+        "articleTitle": "Washington (state)",
+        "aliases": []
+      },
+      {
+        "answer": "Idaho",
         "tier": 1000,
-        "sitelinks": 25,
-        "pageviews": 22587,
-        "articleTitle": "Here (2024 film)",
+        "sitelinks": 224,
+        "pageviews": 50709,
+        "articleTitle": "Idaho",
         "aliases": []
       },
       {
-        "answer": "Welcome to Marwen",
+        "answer": "New Mexico",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 69731,
+        "articleTitle": "New Mexico",
+        "aliases": []
+      },
+      {
+        "answer": "Kentucky",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 66159,
+        "articleTitle": "Kentucky",
+        "aliases": []
+      },
+      {
+        "answer": "Arkansas",
         "tier": 1000,
-        "sitelinks": 19,
-        "pageviews": 10293,
-        "articleTitle": "Welcome to Marwen",
+        "sitelinks": 224,
+        "pageviews": 57639,
+        "articleTitle": "Arkansas",
         "aliases": []
       },
       {
-        "answer": "Used Cars",
+        "answer": "Oklahoma",
+        "tier": 500,
+        "sitelinks": 224,
+        "pageviews": 67649,
+        "articleTitle": "Oklahoma",
+        "aliases": []
+      },
+      {
+        "answer": "Delaware",
         "tier": 1000,
-        "sitelinks": 18,
-        "pageviews": 8253,
-        "articleTitle": "Used Cars",
+        "sitelinks": 223,
+        "pageviews": 57145,
+        "articleTitle": "Delaware",
         "aliases": []
       },
       {
-        "answer": "Two-Fisted Tales",
+        "answer": "Mississippi",
+        "tier": 250,
+        "sitelinks": 222,
+        "pageviews": 140064,
+        "articleTitle": "Mississippi",
+        "aliases": []
+      },
+      {
+        "answer": "Vermont",
+        "tier": 500,
+        "sitelinks": 222,
+        "pageviews": 63368,
+        "articleTitle": "Vermont",
+        "aliases": []
+      },
+      {
+        "answer": "Nebraska",
         "tier": 1000,
-        "sitelinks": 6,
-        "pageviews": 617,
-        "articleTitle": "Two-Fisted Tales (film)",
+        "sitelinks": 221,
+        "pageviews": 58435,
+        "articleTitle": "Nebraska",
         "aliases": []
       },
       {
-        "answer": "Behind the Burly Q",
+        "answer": "Wyoming",
+        "tier": 500,
+        "sitelinks": 219,
+        "pageviews": 78526,
+        "articleTitle": "Wyoming",
+        "aliases": []
+      },
+      {
+        "answer": "South Carolina",
         "tier": 1000,
-        "sitelinks": 1,
-        "pageviews": 262,
-        "articleTitle": "Behind the Burly Q",
+        "sitelinks": 219,
+        "pageviews": 54932,
+        "articleTitle": "South Carolina",
         "aliases": []
       },
       {
-        "answer": "Who Framed Roger Rabbit?, It's Roger's Rabbit!",
+        "answer": "Maine",
+        "tier": 500,
+        "sitelinks": 218,
+        "pageviews": 63496,
+        "articleTitle": "Maine",
+        "aliases": []
+      },
+      {
+        "answer": "Montana",
+        "tier": 500,
+        "sitelinks": 218,
+        "pageviews": 73685,
+        "articleTitle": "Montana",
+        "aliases": []
+      },
+      {
+        "answer": "North Carolina",
+        "tier": 500,
+        "sitelinks": 218,
+        "pageviews": 88100,
+        "articleTitle": "North Carolina",
+        "aliases": []
+      },
+      {
+        "answer": "New Hampshire",
+        "tier": 1000,
+        "sitelinks": 217,
+        "pageviews": 56516,
+        "articleTitle": "New Hampshire",
+        "aliases": []
+      },
+      {
+        "answer": "West Virginia",
+        "tier": 500,
+        "sitelinks": 217,
+        "pageviews": 61694,
+        "articleTitle": "West Virginia",
+        "aliases": []
+      },
+      {
+        "answer": "South Dakota",
+        "tier": 1000,
+        "sitelinks": 215,
+        "pageviews": 40538,
+        "articleTitle": "South Dakota",
+        "aliases": []
+      },
+      {
+        "answer": "Rhode Island",
+        "tier": 500,
+        "sitelinks": 215,
+        "pageviews": 65321,
+        "articleTitle": "Rhode Island",
+        "aliases": []
+      },
+      {
+        "answer": "North Dakota",
+        "tier": 1000,
+        "sitelinks": 212,
+        "pageviews": 41457,
+        "articleTitle": "North Dakota",
+        "aliases": []
+      }
+    ]
+  },
+  "nba-teams": {
+    "prompt": "Name a team in the NBA.",
+    "category": "SPORTS",
+    "answers": [
+      {
+        "answer": "Atlanta Hawks",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 25092,
+        "articleTitle": "Atlanta Hawks",
+        "aliases": []
+      },
+      {
+        "answer": "Boston Celtics",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 51889,
+        "articleTitle": "Boston Celtics",
+        "aliases": []
+      },
+      {
+        "answer": "Brooklyn Nets",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 33964,
+        "articleTitle": "Brooklyn Nets",
+        "aliases": []
+      },
+      {
+        "answer": "Charlotte Hornets",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 36047,
+        "articleTitle": "Charlotte Hornets",
+        "aliases": []
+      },
+      {
+        "answer": "Chicago Bulls",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 42370,
+        "articleTitle": "Chicago Bulls",
+        "aliases": []
+      },
+      {
+        "answer": "Cleveland Cavaliers",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 27212,
+        "articleTitle": "Cleveland Cavaliers",
+        "aliases": []
+      },
+      {
+        "answer": "Dallas Mavericks",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 34880,
+        "articleTitle": "Dallas Mavericks",
+        "aliases": []
+      },
+      {
+        "answer": "Denver Nuggets",
         "tier": 1000,
         "sitelinks": 0,
         "pageviews": 0,
-        "articleTitle": "Who Framed Roger Rabbit?, It's Roger's Rabbit!",
+        "articleTitle": "Denver Nuggets",
         "aliases": []
+      },
+      {
+        "answer": "Detroit Pistons",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Detroit Pistons",
+        "aliases": []
+      },
+      {
+        "answer": "Golden State Warriors",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Golden State Warriors",
+        "aliases": []
+      },
+      {
+        "answer": "Houston Rockets",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Houston Rockets",
+        "aliases": []
+      },
+      {
+        "answer": "Indiana Pacers",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Indiana Pacers",
+        "aliases": []
+      },
+      {
+        "answer": "Los Angeles Clippers",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Los Angeles Clippers",
+        "aliases": []
+      },
+      {
+        "answer": "Los Angeles Lakers",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Los Angeles Lakers",
+        "aliases": []
+      },
+      {
+        "answer": "Memphis Grizzlies",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Memphis Grizzlies",
+        "aliases": []
+      },
+      {
+        "answer": "Miami Heat",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Miami Heat",
+        "aliases": []
+      },
+      {
+        "answer": "Milwaukee Bucks",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Milwaukee Bucks",
+        "aliases": []
+      },
+      {
+        "answer": "Minnesota Timberwolves",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Minnesota Timberwolves",
+        "aliases": []
+      },
+      {
+        "answer": "New Orleans Pelicans",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "New Orleans Pelicans",
+        "aliases": []
+      },
+      {
+        "answer": "New York Knicks",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "New York Knicks",
+        "aliases": []
+      },
+      {
+        "answer": "Oklahoma City Thunder",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Oklahoma City Thunder",
+        "aliases": []
+      },
+      {
+        "answer": "Orlando Magic",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Orlando Magic",
+        "aliases": []
+      },
+      {
+        "answer": "Philadelphia 76ers",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Philadelphia 76ers",
+        "aliases": []
+      },
+      {
+        "answer": "Phoenix Suns",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Phoenix Suns",
+        "aliases": []
+      },
+      {
+        "answer": "Portland Trail Blazers",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Portland Trail Blazers",
+        "aliases": []
+      },
+      {
+        "answer": "Sacramento Kings",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Sacramento Kings",
+        "aliases": []
+      },
+      {
+        "answer": "San Antonio Spurs",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "San Antonio Spurs",
+        "aliases": []
+      },
+      {
+        "answer": "Toronto Raptors",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Toronto Raptors",
+        "aliases": []
+      },
+      {
+        "answer": "Utah Jazz",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Utah Jazz",
+        "aliases": []
+      },
+      {
+        "answer": "Washington Wizards",
+        "tier": 1000,
+        "sitelinks": 0,
+        "pageviews": 0,
+        "articleTitle": "Washington Wizards",
+        "aliases": []
+      }
+    ]
+  },
+  "nolan-films": {
+    "prompt": "Name a film directed by Christopher Nolan.",
+    "category": "MOVIES",
+    "answers": [
+      {
+        "answer": "Interstellar",
+        "tier": 100,
+        "sitelinks": 98,
+        "pageviews": 293031,
+        "articleTitle": "Interstellar (film)",
+        "aliases": []
+      },
+      {
+        "answer": "Inception",
+        "tier": 250,
+        "sitelinks": 97,
+        "pageviews": 146939,
+        "articleTitle": "Inception",
+        "aliases": []
+      },
+      {
+        "answer": "Tenet",
+        "tier": 100,
+        "sitelinks": 59,
+        "pageviews": 249909,
+        "articleTitle": "Tenet",
+        "aliases": []
+      },
+      {
+        "answer": "Following",
+        "tier": 1000,
+        "sitelinks": 39,
+        "pageviews": 31700,
+        "articleTitle": "Following",
+        "aliases": []
+      },
+      {
+        "answer": "Larceny",
+        "tier": 1000,
+        "sitelinks": 1,
+        "pageviews": 739,
+        "articleTitle": "Larceny (1996 film)",
+        "aliases": []
+      }
+    ]
+  },
+  "python-keywords": {
+    "prompt": "Name a reserved keyword in the Python language.",
+    "category": "TECH",
+    "answers": [
+      {
+        "answer": "False",
+        "tier": 500
+      },
+      {
+        "answer": "None",
+        "tier": 500
+      },
+      {
+        "answer": "True",
+        "tier": 250
+      },
+      {
+        "answer": "and",
+        "tier": 250
+      },
+      {
+        "answer": "as",
+        "tier": 500
+      },
+      {
+        "answer": "assert",
+        "tier": 1000
+      },
+      {
+        "answer": "async",
+        "tier": 500
+      },
+      {
+        "answer": "await",
+        "tier": 500
+      },
+      {
+        "answer": "break",
+        "tier": 250
+      },
+      {
+        "answer": "class",
+        "tier": 100
+      },
+      {
+        "answer": "continue",
+        "tier": 500
+      },
+      {
+        "answer": "def",
+        "tier": 100
+      },
+      {
+        "answer": "del",
+        "tier": 1000
+      },
+      {
+        "answer": "elif",
+        "tier": 250
+      },
+      {
+        "answer": "else",
+        "tier": 100
+      },
+      {
+        "answer": "except",
+        "tier": 250
+      },
+      {
+        "answer": "finally",
+        "tier": 500
+      },
+      {
+        "answer": "for",
+        "tier": 100
+      },
+      {
+        "answer": "from",
+        "tier": 250
+      },
+      {
+        "answer": "global",
+        "tier": 500
+      },
+      {
+        "answer": "if",
+        "tier": 100
+      },
+      {
+        "answer": "import",
+        "tier": 100
+      },
+      {
+        "answer": "in",
+        "tier": 250
+      },
+      {
+        "answer": "is",
+        "tier": 250
+      },
+      {
+        "answer": "lambda",
+        "tier": 500
+      },
+      {
+        "answer": "nonlocal",
+        "tier": 1000
+      },
+      {
+        "answer": "not",
+        "tier": 250
+      },
+      {
+        "answer": "or",
+        "tier": 250
+      },
+      {
+        "answer": "pass",
+        "tier": 500
+      },
+      {
+        "answer": "raise",
+        "tier": 500
+      },
+      {
+        "answer": "return",
+        "tier": 100
+      },
+      {
+        "answer": "try",
+        "tier": 250
+      },
+      {
+        "answer": "while",
+        "tier": 100
+      },
+      {
+        "answer": "with",
+        "tier": 250
+      },
+      {
+        "answer": "yield",
+        "tier": 500
       }
     ]
   }
