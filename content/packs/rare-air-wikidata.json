@@ -1,20 +1,111 @@
 {
  "us-states": {
-  "prompt": "Name a US state.",
+  "prompt": "Name a state in the United States.",
   "category": "GEOGRAPHY",
   "answers": [
+   {
+    "answer": "Alaska",
+    "tier": 100,
+    "aliases": [
+     "AK",
+     "US-AK",
+     "State of Alaska",
+     "Alaska, United States",
+     "The Last Frontier",
+     "Russian America",
+     "Аляска",
+     "Alaksa",
+     "Elaska"
+    ]
+   },
    {
     "answer": "California",
     "tier": 100,
     "aliases": [
-     "CA"
+     "CA",
+     "State of California",
+     "The Golden State",
+     "California, United States",
+     "Cal.",
+     "Golden State",
+     "US-CA",
+     "Calif.",
+     "CA, US",
+     "CA, USA"
     ]
    },
    {
-    "answer": "Texas",
+    "answer": "Florida",
     "tier": 100,
     "aliases": [
-     "TX"
+     "FL",
+     "State of Florida",
+     "Fla.",
+     "Peninsular State",
+     "Sunshine State",
+     "The Sunshine State",
+     "Florida, United States",
+     "US-FL",
+     "Flawda"
+    ]
+   },
+   {
+    "answer": "Georgia",
+    "tier": 100,
+    "aliases": [
+     "GA",
+     "State of Georgia",
+     "Georgia, United States",
+     "The Peach State",
+     "The Goober State",
+     "The Empire State of the South",
+     "US-GA",
+     "Georgia, US",
+     "Peach State",
+     "Georgia-USA"
+    ]
+   },
+   {
+    "answer": "Hawaii",
+    "tier": 100,
+    "aliases": [
+     "HI",
+     "State of Hawaii",
+     "Hawaii State",
+     "The Aloha State",
+     "Hawaii, United States",
+     "Kaimana Hila",
+     "Owyhee",
+     "ハワイ",
+     "Hawaï",
+     "Hawii"
+    ]
+   },
+   {
+    "answer": "Massachusetts",
+    "tier": 100,
+    "aliases": [
+     "MA",
+     "Bay State",
+     "Commonwealth of Massachusetts",
+     "Mass.",
+     "The Commonwealth of Massachusetts",
+     "Massachusetts, United States",
+     "State of Massachusetts",
+     "US-MA",
+     "6th State",
+     "Massachus"
+    ]
+   },
+   {
+    "answer": "New Jersey",
+    "tier": 100,
+    "aliases": [
+     "NJ",
+     "Garden State",
+     "Jersey",
+     "New Jersey, United States",
+     "State of New Jersey"
     ]
    },
    {
@@ -22,337 +113,621 @@
     "tier": 100,
     "aliases": [
      "NY",
-     "New York State"
-    ]
-   },
-   {
-    "answer": "Florida",
-    "tier": 100,
-    "aliases": [
-     "FL"
-    ]
-   },
-   {
-    "answer": "Ohio",
-    "tier": 250,
-    "aliases": [
-     "OH"
-    ]
-   },
-   {
-    "answer": "Illinois",
-    "tier": 250,
-    "aliases": [
-     "IL"
-    ]
-   },
-   {
-    "answer": "Pennsylvania",
-    "tier": 250,
-    "aliases": [
-     "PA"
-    ]
-   },
-   {
-    "answer": "Georgia",
-    "tier": 250,
-    "aliases": [
-     "GA"
-    ]
-   },
-   {
-    "answer": "Michigan",
-    "tier": 250,
-    "aliases": [
-     "MI"
+     "New York State",
+     "New York, United States",
+     "State of New York",
+     "NYS",
+     "NY state",
+     "US-NY",
+     "11th State"
     ]
    },
    {
     "answer": "North Carolina",
-    "tier": 250,
+    "tier": 100,
     "aliases": [
-     "NC"
+     "NC",
+     "State of North Carolina",
+     "North Carolina, United States",
+     "NC, United States",
+     "The Tar Heel State",
+     "Tar Heel State",
+     "US-NC",
+     "12th State",
+     "N Carolina"
     ]
    },
    {
-    "answer": "New Jersey",
-    "tier": 250,
+    "answer": "Ohio",
+    "tier": 100,
     "aliases": [
-     "NJ"
+     "OH",
+     "State of Ohio",
+     "Ohio, United States",
+     "Buckeye State",
+     "US-OH",
+     "Oiho",
+     "Ohoi",
+     "Ohyo",
+     "0hio"
     ]
    },
    {
-    "answer": "Virginia",
-    "tier": 250,
+    "answer": "Pennsylvania",
+    "tier": 100,
     "aliases": [
-     "VA"
+     "PA",
+     "Commonwealth of Pennsylvania",
+     "Keystone State",
+     "Penna.",
+     "Pennsylvania, United States",
+     "State of Pennsylvania",
+     "US-PA",
+     "Penn.",
+     "PA state"
+    ]
+   },
+   {
+    "answer": "Texas",
+    "tier": 100,
+    "aliases": [
+     "TX",
+     "Lone Star State",
+     "Texas, United States",
+     "State of Texas",
+     "US-TX",
+     "Tex.",
+     "Texos",
+     "Texan",
+     "Twxas"
     ]
    },
    {
     "answer": "Washington",
-    "tier": 250,
+    "tier": 100,
     "aliases": [
      "WA",
-     "Washington State"
+     "Washington State",
+     "Evergreen State",
+     "State of Washington",
+     "US-WA",
+     "42nd State",
+     "Huashengdun",
+     "Emerald state"
     ]
    },
    {
     "answer": "Arizona",
     "tier": 250,
     "aliases": [
-     "AZ"
-    ]
-   },
-   {
-    "answer": "Massachusetts",
-    "tier": 250,
-    "aliases": [
-     "MA"
-    ]
-   },
-   {
-    "answer": "Tennessee",
-    "tier": 250,
-    "aliases": [
-     "TN"
-    ]
-   },
-   {
-    "answer": "Indiana",
-    "tier": 500,
-    "aliases": [
-     "IN"
-    ]
-   },
-   {
-    "answer": "Missouri",
-    "tier": 500,
-    "aliases": [
-     "MO"
-    ]
-   },
-   {
-    "answer": "Maryland",
-    "tier": 500,
-    "aliases": [
-     "MD"
-    ]
-   },
-   {
-    "answer": "Wisconsin",
-    "tier": 500,
-    "aliases": [
-     "WI"
+     "AZ",
+     "The Grand Canyon State",
+     "State of Arizona",
+     "Grand Canyon State",
+     "Ariz.",
+     "US-AZ",
+     "Arisona",
+     "Arizone"
     ]
    },
    {
     "answer": "Colorado",
-    "tier": 500,
+    "tier": 250,
     "aliases": [
-     "CO"
+     "CO",
+     "State of Colorado",
+     "Colo.",
+     "Colorado, United States",
+     "Centennial State",
+     "US-CO",
+     "Kolorado",
+     "Colarado"
+    ]
+   },
+   {
+    "answer": "Illinois",
+    "tier": 250,
+    "aliases": [
+     "IL",
+     "US-IL",
+     "Illinois, United States",
+     "Lincoln State",
+     "The Prairie State",
+     "Ill.",
+     "Illinoy",
+     "Ilinois"
+    ]
+   },
+   {
+    "answer": "Maine",
+    "tier": 250,
+    "aliases": [
+     "ME",
+     "State of Maine",
+     "Maine, United States",
+     "The Pine Tree State",
+     "US-ME",
+     "Maine.gov",
+     "From Away"
+    ]
+   },
+   {
+    "answer": "Michigan",
+    "tier": 250,
+    "aliases": [
+     "MI",
+     "State of Michigan",
+     "Michigan, United States",
+     "Mich.",
+     "Wolverine State",
+     "Great Lakes State",
+     "US-MI",
+     "Micigan",
+     "Mixigen"
     ]
    },
    {
     "answer": "Minnesota",
-    "tier": 500,
+    "tier": 250,
     "aliases": [
-     "MN"
+     "MN",
+     "Land of 10,000 Lakes",
+     "Minnesota, United States",
+     "State of Minnesota",
+     "Minn.",
+     "US-MN",
+     "North Star State",
+     "Mn.gov"
     ]
    },
    {
-    "answer": "South Carolina",
-    "tier": 500,
+    "answer": "Missouri",
+    "tier": 250,
     "aliases": [
-     "SC"
+     "MO",
+     "State of Missouri",
+     "The Show Me State",
+     "Missouri, United States",
+     "US-MO",
+     "Misuri",
+     "Misouri",
+     "Missuri"
+    ]
+   },
+   {
+    "answer": "Montana",
+    "tier": 250,
+    "aliases": [
+     "MT",
+     "State of Montana",
+     "Big Sky Country",
+     "Montana, United States",
+     "Mont.",
+     "US-MT",
+     "Montucky",
+     "Montanans",
+     "41st State"
+    ]
+   },
+   {
+    "answer": "New Mexico",
+    "tier": 250,
+    "aliases": [
+     "NM",
+     "New Mexico, United States",
+     "State of New Mexico",
+     "N. Mex.",
+     "Land of Enchantment",
+     "US-NM",
+     "New Mex",
+     "47th State",
+     "New Mexcio"
+    ]
+   },
+   {
+    "answer": "Utah",
+    "tier": 250,
+    "aliases": [
+     "UT",
+     "State of Utah",
+     "Beehive State",
+     "Mormon State",
+     "US-UT",
+     "Yutas",
+     "Youtah",
+     "Utahan"
+    ]
+   },
+   {
+    "answer": "Virginia",
+    "tier": 250,
+    "aliases": [
+     "VA",
+     "Commonwealth of Virginia",
+     "State of Virginia",
+     "Virginia, United States",
+     "Old Dominion",
+     "US-VA",
+     "Viginia",
+     "Virgina",
+     "VA, USA"
+    ]
+   },
+   {
+    "answer": "Wyoming",
+    "tier": 250,
+    "aliases": [
+     "WY",
+     "State of Wyoming",
+     "Wyoming, United States",
+     "Wyo",
+     "The Equality State",
+     "The Cowboy State",
+     "US-WY",
+     "Yoming",
+     "Wyomng"
     ]
    },
    {
     "answer": "Alabama",
     "tier": 500,
     "aliases": [
-     "AL"
-    ]
-   },
-   {
-    "answer": "Louisiana",
-    "tier": 500,
-    "aliases": [
-     "LA"
-    ]
-   },
-   {
-    "answer": "Kentucky",
-    "tier": 500,
-    "aliases": [
-     "KY"
-    ]
-   },
-   {
-    "answer": "Oregon",
-    "tier": 500,
-    "aliases": [
-     "OR"
-    ]
-   },
-   {
-    "answer": "Oklahoma",
-    "tier": 500,
-    "aliases": [
-     "OK"
+     "AL",
+     "State of Alabama",
+     "Heart of Dixie",
+     "The Yellowhammer State",
+     "Ala.",
+     "Bama",
+     "US-AL",
+     "Albama",
+     "Alabahmu"
     ]
    },
    {
     "answer": "Connecticut",
     "tier": 500,
     "aliases": [
-     "CT"
+     "CT",
+     "Connecticut, United States",
+     "State of Connecticut",
+     "Conneticut",
+     "The Constitution State",
+     "US-CT",
+     "CT, USA",
+     "Conn.",
+     "Ct.gov"
     ]
    },
    {
-    "answer": "Utah",
+    "answer": "Indiana",
     "tier": 500,
     "aliases": [
-     "UT"
+     "IN",
+     "Indiana, United States",
+     "State of Indiana",
+     "Hoosier State",
+     "Ind.",
+     "US-IN",
+     "Indana",
+     "Indiania",
+     "Indianna"
     ]
    },
    {
-    "answer": "Iowa",
+    "answer": "Kansas",
     "tier": 500,
     "aliases": [
-     "IA"
+     "KS",
+     "Kansas, United States of America",
+     "State of Kansas",
+     "Kans.",
+     "Kan.",
+     "Sunflower State",
+     "US-KS",
+     "Cansas",
+     "Kanzas"
     ]
    },
    {
-    "answer": "Nevada",
+    "answer": "Louisiana",
     "tier": 500,
     "aliases": [
-     "NV"
+     "LA",
+     "State of Louisiana",
+     "18th State",
+     "Louisiana, United States",
+     "Pelican State",
+     "US-LA",
+     "La.gov",
+     "Lwizyàn",
+     "Lousiana"
+    ]
+   },
+   {
+    "answer": "Maryland",
+    "tier": 500,
+    "aliases": [
+     "MD",
+     "US-MD",
+     "Old Line State",
+     "State of Maryland",
+     "Maryland, United States",
+     "Md usa",
+     "Maralind"
+    ]
+   },
+   {
+    "answer": "Mississippi",
+    "tier": 500,
+    "aliases": [
+     "MS",
+     "State of Mississippi",
+     "Mississippi, United States",
+     "Miss.",
+     "US-MS",
+     "Misisipi",
+     "Missippi"
+    ]
+   },
+   {
+    "answer": "New Hampshire",
+    "tier": 500,
+    "aliases": [
+     "NH",
+     "State of New Hampshire",
+     "New Hampshire, United States",
+     "The Granite State",
+     "US-NH",
+     "Granite State",
+     "9th State",
+     "New Hampsh",
+     "Ninth State"
+    ]
+   },
+   {
+    "answer": "Oklahoma",
+    "tier": 500,
+    "aliases": [
+     "OK",
+     "State of Oklahoma",
+     "Oklahoma, United States",
+     "The Sooner State",
+     "Okla.",
+     "Ekelahema",
+     "US-OK",
+     "Okahoma",
+     "Oclahoma"
+    ]
+   },
+   {
+    "answer": "Oregon",
+    "tier": 500,
+    "aliases": [
+     "OR",
+     "Oregon, United States",
+     "State of Oregon",
+     "Ore.",
+     "The Beaver State",
+     "Oreg.",
+     "US-OR",
+     "Orgeon",
+     "Oregon's"
+    ]
+   },
+   {
+    "answer": "Rhode Island",
+    "tier": 500,
+    "aliases": [
+     "RI",
+     "State of Rhode Island",
+     "Rhode Island, United States",
+     "State of Rhode Island and Providence Plantations",
+     "Road Island",
+     "Little Rhody",
+     "US-RI",
+     "13th State",
+     "Ocean State",
+     "Rode Island"
+    ]
+   },
+   {
+    "answer": "Tennessee",
+    "tier": 500,
+    "aliases": [
+     "TN",
+     "State of Tennessee",
+     "Tennessee, United States",
+     "Volunteer State",
+     "Tenn.",
+     "US-TN",
+     "ᏔᎾᏏ"
+    ]
+   },
+   {
+    "answer": "Wisconsin",
+    "tier": 500,
+    "aliases": [
+     "WI",
+     "Wisconsin, United States",
+     "State of Wisconsin",
+     "Badger State",
+     "Wis.",
+     "US-WI",
+     "Wisc.",
+     "Wisconson"
     ]
    },
    {
     "answer": "Arkansas",
     "tier": 1000,
     "aliases": [
-     "AR"
-    ]
-   },
-   {
-    "answer": "Mississippi",
-    "tier": 1000,
-    "aliases": [
-     "MS"
-    ]
-   },
-   {
-    "answer": "Kansas",
-    "tier": 1000,
-    "aliases": [
-     "KS"
-    ]
-   },
-   {
-    "answer": "New Mexico",
-    "tier": 1000,
-    "aliases": [
-     "NM"
-    ]
-   },
-   {
-    "answer": "Nebraska",
-    "tier": 1000,
-    "aliases": [
-     "NE"
-    ]
-   },
-   {
-    "answer": "Idaho",
-    "tier": 1000,
-    "aliases": [
-     "ID"
-    ]
-   },
-   {
-    "answer": "West Virginia",
-    "tier": 1000,
-    "aliases": [
-     "WV"
-    ]
-   },
-   {
-    "answer": "Hawaii",
-    "tier": 1000,
-    "aliases": [
-     "HI"
-    ]
-   },
-   {
-    "answer": "New Hampshire",
-    "tier": 1000,
-    "aliases": [
-     "NH"
-    ]
-   },
-   {
-    "answer": "Maine",
-    "tier": 1000,
-    "aliases": [
-     "ME"
-    ]
-   },
-   {
-    "answer": "Montana",
-    "tier": 1000,
-    "aliases": [
-     "MT"
-    ]
-   },
-   {
-    "answer": "Rhode Island",
-    "tier": 1000,
-    "aliases": [
-     "RI"
+     "AR",
+     "Ark.",
+     "State of Arkansas",
+     "The Natural State",
+     "Arkansas, United States",
+     "AR-kən-saw",
+     "US-AR",
+     "Arkies",
+     "Arkansa"
     ]
    },
    {
     "answer": "Delaware",
     "tier": 1000,
     "aliases": [
-     "DE"
+     "DE",
+     "State of Delaware",
+     "The First State",
+     "The Small Wonder",
+     "Blue Hen State",
+     "The Diamond State",
+     "US-DE",
+     "Deleware",
+     "Delawere",
+     "Delawear"
     ]
    },
    {
-    "answer": "South Dakota",
+    "answer": "Idaho",
     "tier": 1000,
     "aliases": [
-     "SD"
+     "ID",
+     "Idaho, United States",
+     "Gem State",
+     "Potato State",
+     "State of Idaho",
+     "US-ID",
+     "Ida.",
+     "Idahoe",
+     "Idahoan"
+    ]
+   },
+   {
+    "answer": "Iowa",
+    "tier": 1000,
+    "aliases": [
+     "IA",
+     "Iowa, United States",
+     "State of Iowa",
+     "The Land Between Two Rivers",
+     "Hawk-eye State",
+     "US-IA",
+     "HQJ",
+     "Iwoa",
+     "Ioaw"
+    ]
+   },
+   {
+    "answer": "Kentucky",
+    "tier": 1000,
+    "aliases": [
+     "KY",
+     "Commonwealth of Kentucky",
+     "Kentucky, United States",
+     "Bluegrass State",
+     "US-KY",
+     "Kentucy",
+     "Kentuky",
+     "Kentukcy"
+    ]
+   },
+   {
+    "answer": "Nebraska",
+    "tier": 1000,
+    "aliases": [
+     "NE",
+     "State of Nebraska",
+     "Nebr.",
+     "Neb.",
+     "Nebraska, United States",
+     "Cornhusker State",
+     "US-NE",
+     "Nebrasca",
+     "Nabraska"
+    ]
+   },
+   {
+    "answer": "Nevada",
+    "tier": 1000,
+    "aliases": [
+     "NV",
+     "State of Nevada",
+     "Nevada, United States",
+     "The Silver State",
+     "US-NV",
+     "Silver State",
+     "Nev.",
+     "Nevadan",
+     "Nevadian"
     ]
    },
    {
     "answer": "North Dakota",
     "tier": 1000,
     "aliases": [
-     "ND"
+     "ND",
+     "North Dakota, United States",
+     "State of North Dakota",
+     "NoDak",
+     "N. Dakota",
+     "N. Dak.",
+     "Peace Garden State",
+     "US-ND",
+     "Nd.gov"
     ]
    },
    {
-    "answer": "Alaska",
+    "answer": "South Carolina",
     "tier": 1000,
     "aliases": [
-     "AK"
+     "SC",
+     "State of South Carolina",
+     "South Carolina, United States",
+     "Palmetto State",
+     "US-SC",
+     "8th State",
+     "S Carolina",
+     "South Caro"
+    ]
+   },
+   {
+    "answer": "South Dakota",
+    "tier": 1000,
+    "aliases": [
+     "SD",
+     "South Dakota, United States",
+     "State of South Dakota",
+     "SoDak",
+     "S. Dakota",
+     "The Mount Rushmore State",
+     "US-SD"
     ]
    },
    {
     "answer": "Vermont",
     "tier": 1000,
     "aliases": [
-     "VT"
+     "VT",
+     "State of Vermont",
+     "Vermont, United States",
+     "The Green Mountain State",
+     "US-VT",
+     "Vemront",
+     "Vermonter",
+     "Vert Mont"
     ]
    },
    {
-    "answer": "Wyoming",
+    "answer": "West Virginia",
     "tier": 1000,
     "aliases": [
-     "WY"
+     "WV",
+     "The Mountain State",
+     "Almost Heaven",
+     "West Virginia, United States",
+     "State of West Virginia",
+     "W. Va."
     ]
    }
   ]
@@ -1570,34 +1945,63 @@
   ]
  },
  "nba-teams": {
-  "prompt": "Name an NBA team.",
-  "category": "SPORT",
+  "prompt": "Name a team in the NBA.",
+  "category": "SPORTS",
   "answers": [
-   {
-    "answer": "Los Angeles Lakers",
-    "tier": 100,
-    "aliases": [
-     "Lakers",
-     "LA Lakers"
-    ]
-   },
    {
     "answer": "Boston Celtics",
     "tier": 100,
     "aliases": [
-     "Celtics"
+     "Celtics",
+     "The C's",
+     "Seltics",
+     "BC Celtics"
+    ]
+   },
+   {
+    "answer": "Charlotte Hornets",
+    "tier": 100,
+    "aliases": [
+     "Hornets",
+     "NBA Hornets",
+     "Rufus D. Lynx",
+     "Charlotte Flight",
+     "Carolina Hornets"
     ]
    },
    {
     "answer": "Chicago Bulls",
     "tier": 100,
-    "aliases": []
+    "aliases": [
+     "Chicago Bull",
+     "Berto Center",
+     "Advocate Center",
+     "John Ligmanowski",
+     "Bulls"
+    ]
    },
    {
     "answer": "Golden State Warriors",
     "tier": 100,
     "aliases": [
-     "GSW"
+     "GSW",
+     "Dub Nation",
+     "GS Warriors",
+     "GS Warrriors",
+     "Warriors.com",
+     "Warriors",
+     "State Warriors"
+    ]
+   },
+   {
+    "answer": "Los Angeles Lakers",
+    "tier": 100,
+    "aliases": [
+     "Lakers",
+     "LA Lakers",
+     "LA Laker",
+     "Lakeshow",
+     "Angeles Lakers"
     ]
    },
    {
@@ -1605,14 +2009,40 @@
     "tier": 100,
     "aliases": [
      "Knicks",
-     "NY Knicks"
+     "NY Knicks",
+     "The Nicks",
+     "Dick Helm",
+     "York Knicks"
     ]
    },
    {
-    "answer": "Miami Heat",
+    "answer": "Philadelphia 76ers",
+    "tier": 100,
+    "aliases": [
+     "Sixers",
+     "76ers",
+     "6ers"
+    ]
+   },
+   {
+    "answer": "San Antonio Spurs",
+    "tier": 100,
+    "aliases": [
+     "Spurs",
+     "SA Spurs",
+     "Los Spurs",
+     "Fiesta logo",
+     "Peter J. Holt",
+     "Antonio Spurs"
+    ]
+   },
+   {
+    "answer": "Brooklyn Nets",
     "tier": 250,
     "aliases": [
-     "Heat"
+     "Nets",
+     "NJNets",
+     "The Nets"
     ]
    },
    {
@@ -1620,64 +2050,63 @@
     "tier": 250,
     "aliases": [
      "Mavs",
-     "Mavericks"
+     "Mavericks",
+     "D-Mavs",
+     "Dallas Mavs"
     ]
    },
    {
-    "answer": "Phoenix Suns",
+    "answer": "Detroit Pistons",
     "tier": 250,
     "aliases": [
-     "Suns"
+     "Pistons",
+     "Stons",
+     "The stons"
     ]
    },
    {
-    "answer": "Brooklyn Nets",
+    "answer": "Los Angeles Clippers",
     "tier": 250,
     "aliases": [
-     "Nets"
+     "Clippers",
+     "LA Clippers",
+     "Lob city",
+     "The Clips",
+     "Angeles Clippers"
     ]
    },
    {
-    "answer": "Philadelphia 76ers",
+    "answer": "Miami Heat",
     "tier": 250,
     "aliases": [
-     "Sixers",
-     "76ers"
+     "Heat",
+     "Heat Culture",
+     "Heat basketball",
+     "Miami Basketball Team",
+     "Miami Heat retired numbers"
     ]
    },
    {
-    "answer": "Milwaukee Bucks",
+    "answer": "Oklahoma City Thunder",
     "tier": 250,
     "aliases": [
-     "Bucks"
+     "Thunder",
+     "OKC",
+     "OKC NBA",
+     "OK Thunder",
+     "OKC Thunder",
+     "City Thunder"
     ]
    },
    {
-    "answer": "Denver Nuggets",
+    "answer": "Washington Wizards",
     "tier": 250,
     "aliases": [
-     "Nuggets"
-    ]
-   },
-   {
-    "answer": "Houston Rockets",
-    "tier": 500,
-    "aliases": [
-     "Rockets"
-    ]
-   },
-   {
-    "answer": "San Antonio Spurs",
-    "tier": 500,
-    "aliases": [
-     "Spurs"
-    ]
-   },
-   {
-    "answer": "Toronto Raptors",
-    "tier": 500,
-    "aliases": [
-     "Raptors"
+     "Wizards",
+     "Washington Wiz",
+     "Chicago Packers",
+     "Chicago Zephyrs",
+     "Washington Bullets"
     ]
    },
    {
@@ -1685,29 +2114,42 @@
     "tier": 500,
     "aliases": [
      "Cavs",
-     "Cavaliers"
+     "Cavaliers",
+     "The Cavs",
+     "Cleveland Cavs"
     ]
    },
    {
-    "answer": "Atlanta Hawks",
+    "answer": "Denver Nuggets",
     "tier": 500,
     "aliases": [
-     "Hawks"
+     "Nuggets",
+     "Denver Larks",
+     "Denver Rockets",
+     "Denver nuggetts",
+     "Colorado nuggets"
     ]
    },
    {
-    "answer": "Portland Trail Blazers",
+    "answer": "Houston Rockets",
     "tier": 500,
     "aliases": [
-     "Blazers",
-     "Trail Blazers"
+     "Rockets",
+     "Houston Rocket",
+     "The Houston Rockets",
+     "Houston Basketball Team",
+     "Houston Rockets retired numbers"
     ]
    },
    {
-    "answer": "Memphis Grizzlies",
+    "answer": "Milwaukee Bucks",
     "tier": 500,
     "aliases": [
-     "Grizzlies"
+     "Bucks",
+     "Marvin Fishman",
+     "Milwaukee Robins",
+     "The Milwaukee Bucks",
+     "Milwaukee buccaneers"
     ]
    },
    {
@@ -1716,79 +2158,119 @@
     "aliases": [
      "Timberwolves",
      "Wolves",
-     "T-Wolves"
+     "T-Wolves",
+     "Marv Wolfenson",
+     "Crunch the Wolf"
     ]
    },
    {
-    "answer": "Los Angeles Clippers",
+    "answer": "Portland Trail Blazers",
     "tier": 500,
     "aliases": [
-     "Clippers",
-     "LA Clippers"
+     "Blazers",
+     "Trail Blazers",
+     "Blazermania",
+     "BlazerVision",
+     "Trial Blazers",
+     "Portland Blazers"
     ]
    },
    {
-    "answer": "Utah Jazz",
+    "answer": "Sacramento Kings",
     "tier": 500,
     "aliases": [
-     "Jazz"
+     "Kings",
+     "Slamson",
+     "Sac Kings",
+     "Rochester Royals",
+     "Slamson the Lion"
+    ]
+   },
+   {
+    "answer": "Toronto Raptors",
+    "tier": 500,
+    "aliases": [
+     "Raptors",
+     "Jim Sann",
+     "The Raptor",
+     "Raptorschat",
+     "We the north"
+    ]
+   },
+   {
+    "answer": "Atlanta Hawks",
+    "tier": 1000,
+    "aliases": [
+     "Hawks",
+     "Atl Hawks",
+     "NBA Hawks",
+     "St. Louis Hawks",
+     "Milwaukee Hawks"
     ]
    },
    {
     "answer": "Indiana Pacers",
     "tier": 1000,
     "aliases": [
-     "Pacers"
+     "Pacers",
+     "The Indiana Pacers",
+     "Indianapolis Pacers",
+     "Indianapolis Basketball Team",
+     "Pacers Sports & Entertainment"
     ]
    },
    {
-    "answer": "Detroit Pistons",
+    "answer": "Memphis Grizzlies",
     "tier": 1000,
     "aliases": [
-     "Pistons"
-    ]
-   },
-   {
-    "answer": "Oklahoma City Thunder",
-    "tier": 1000,
-    "aliases": [
-     "Thunder",
-     "OKC"
-    ]
-   },
-   {
-    "answer": "Sacramento Kings",
-    "tier": 1000,
-    "aliases": [
-     "Kings"
+     "Grizzlies",
+     "Growl towel",
+     "Memphis grizzles",
+     "Memphis Basketball Team"
     ]
    },
    {
     "answer": "New Orleans Pelicans",
     "tier": 1000,
     "aliases": [
-     "Pelicans"
-    ]
-   },
-   {
-    "answer": "Charlotte Hornets",
-    "tier": 1000,
-    "aliases": [
-     "Hornets"
+     "Pelicans",
+     "NO pelicans",
+     "Nola pelicans",
+     "New Orleans Hornets",
+     "Hornets, New Orleans",
+     "Orleans Pelicans"
     ]
    },
    {
     "answer": "Orlando Magic",
     "tier": 1000,
     "aliases": [
-     "Magic"
+     "Magic",
+     "Magic, Orlando",
+     "Orlando Basketball Team",
+     "AdventHealth Training Center",
+     "History of the Orlando Magic"
     ]
    },
    {
-    "answer": "Washington Wizards",
+    "answer": "Phoenix Suns",
     "tier": 1000,
     "aliases": [
-     "Wizards"
+     "Suns",
+     "Phx suns",
+     "Suns Live",
+     "Phoenix Sun",
+     "Arizona Suns"
+    ]
+   },
+   {
+    "answer": "Utah Jazz",
+    "tier": 1000,
+    "aliases": [
+     "Jazz",
+     "Utah Jaz",
+     "Salt Lake City Jazz",
+     "Salt Lake City Basketball Team"
     ]
    }
   ]
@@ -4742,79 +5224,193 @@
   ]
  },
  "beatles-studio-albums": {
-  "prompt": "Name a studio album by The Game.",
+  "prompt": "Name a studio album by The Beatles.",
   "category": "MUSIC",
   "answers": [
    {
     "answer": "Abbey Road",
     "tier": 100,
-    "aliases": []
+    "aliases": [
+     "Abby Road",
+     "The Long One",
+     "Sun King Melody",
+     "Sun King medley"
+    ]
+   },
+   {
+    "answer": "Let It Be",
+    "tier": 100,
+    "aliases": [
+     "Get Back sessions",
+     "Get Back/Let It Be",
+     "Get Back/Let It Be Sessions"
+    ]
+   },
+   {
+    "answer": "Revolver",
+    "tier": 100,
+    "aliases": [
+     "Revolver album",
+     "Beatles revolver",
+     "Revolver beatles"
+    ]
+   },
+   {
+    "answer": "Rubber Soul",
+    "tier": 100,
+    "aliases": [
+     "Rubba soul",
+     "Rubber Sole"
+    ]
    },
    {
     "answer": "Sgt. Pepper's Lonely Hearts Club Band",
     "tier": 100,
     "aliases": [
      "Sgt Pepper",
-     "Sgt. Pepper"
+     "Sgt. Pepper's",
+     "SPLHCB",
+     "Sgt peppa"
     ]
    },
    {
-    "answer": "The Game",
+    "answer": "The Beatles",
     "tier": 100,
     "aliases": [
-     "The White Album"
+     "The White Album",
+     "White Album",
+     "Beatles"
     ]
-   },
-   {
-    "answer": "Revolver",
-    "tier": 100,
-    "aliases": []
-   },
-   {
-    "answer": "Rubber Soul",
-    "tier": 250,
-    "aliases": []
-   },
-   {
-    "answer": "Let It Be",
-    "tier": 250,
-    "aliases": []
    },
    {
     "answer": "A Hard Day's Night",
     "tier": 250,
-    "aliases": []
+    "aliases": [
+     "Ahdn"
+    ]
    },
    {
     "answer": "Help!",
     "tier": 250,
     "aliases": [
-     "Help"
+     "NUJV",
+     "NVUJ"
     ]
    },
    {
     "answer": "Magical Mystery Tour",
-    "tier": 500,
-    "aliases": []
+    "tier": 250,
+    "aliases": [
+     "Mystery tour",
+     "Magical Mistery Tour",
+     "The Magical Mystery Tour",
+     "The Magical Mistery Tour"
+    ]
    },
    {
     "answer": "Please Please Me",
-    "tier": 500,
-    "aliases": []
+    "tier": 250,
+    "aliases": [
+     "First Beatles album",
+     "The Beatles' first LP",
+     "Please Please Please Me",
+     "The Beatles/Please Please Me"
+    ]
    },
    {
     "answer": "With the Beatles",
-    "tier": 500,
-    "aliases": []
+    "tier": 250,
+    "aliases": [
+     "And the Beatles",
+     "With the Beatles/Meet the Beatles!"
+    ]
+   },
+   {
+    "answer": "Yellow Submarine",
+    "tier": 250,
+    "aliases": [
+     "Sea of Time",
+     "Sea of Holes",
+     "Sea of Monsters",
+     "March of the Meanies"
+    ]
    },
    {
     "answer": "Beatles for Sale",
     "tier": 500,
+    "aliases": [
+     "Tbfs"
+    ]
+   },
+   {
+    "answer": "Beatles VI",
+    "tier": 500,
+    "aliases": [
+     "Beatles 6",
+     "Beatles IV"
+    ]
+   },
+   {
+    "answer": "Introducing… The Beatles",
+    "tier": 500,
+    "aliases": [
+     "The Beatles vs The Four Seasons",
+     "Songs, Pictures and Stories of the Fabulous Beatles"
+    ]
+   },
+   {
+    "answer": "Meet the Beatles!",
+    "tier": 500,
     "aliases": []
    },
    {
-    "answer": "Yellow Submarine",
+    "answer": "The Beatles' Second Album",
     "tier": 500,
+    "aliases": [
+     "Beatles' Second Album"
+    ]
+   },
+   {
+    "answer": "Yesterday and Today",
+    "tier": 500,
+    "aliases": [
+     "Butcher Cover",
+     "The Butcher Cover",
+     "Yersterday And Today"
+    ]
+   },
+   {
+    "answer": "Abbey Road: 50th Anniversary Edition",
+    "tier": 1000,
+    "aliases": []
+   },
+   {
+    "answer": "Beatlemania! With the Beatles",
+    "tier": 1000,
+    "aliases": []
+   },
+   {
+    "answer": "Long Tall Sally",
+    "tier": 1000,
+    "aliases": [
+     "The Beatles' Long Tall Sally"
+    ]
+   },
+   {
+    "answer": "Something New",
+    "tier": 1000,
+    "aliases": []
+   },
+   {
+    "answer": "The Beatles: 50th Anniversary Edition",
+    "tier": 1000,
+    "aliases": [
+     "Beatles: 50th Anniversary Edition"
+    ]
+   },
+   {
+    "answer": "Twist and Shout",
+    "tier": 1000,
     "aliases": []
    }
   ]
@@ -10050,6 +10646,1205 @@
     "answer": "Blade",
     "tier": 1000,
     "aliases": []
+   }
+  ]
+ },
+ "chemical-elements": {
+  "prompt": "Name a chemical element.",
+  "category": "SCIENCE",
+  "answers": [
+   {
+    "answer": "Aluminium",
+    "tier": 100,
+    "aliases": [
+     "aluminum",
+     "element 13",
+     "Aℓ",
+     "E173",
+     "Aℓ³⁺"
+    ]
+   },
+   {
+    "answer": "Antimony",
+    "tier": 100,
+    "aliases": [
+     "element 51",
+     "Sb",
+     "51Sb",
+     "Mśdmt",
+     "Antimon"
+    ]
+   },
+   {
+    "answer": "Arsenic",
+    "tier": 100,
+    "aliases": [
+     "element 33",
+     "33As",
+     "Arsnic",
+     "Arsonic"
+    ]
+   },
+   {
+    "answer": "Bismuth",
+    "tier": 100,
+    "aliases": [
+     "83Bi",
+     "element 83",
+     "Bi",
+     "Bizmuth",
+     "Bismith"
+    ]
+   },
+   {
+    "answer": "Carbon",
+    "tier": 100,
+    "aliases": [
+     "element 6",
+     "₆C",
+     "Carbons",
+     "Carbonic"
+    ]
+   },
+   {
+    "answer": "Chlorine",
+    "tier": 100,
+    "aliases": [
+     "₁₇Cl",
+     "bertholite",
+     "element 17",
+     "Cl",
+     "Cl2"
+    ]
+   },
+   {
+    "answer": "Cobalt",
+    "tier": 100,
+    "aliases": [
+     "₂₇Co",
+     "Co",
+     "element 27",
+     "Co2+",
+     "Cobolt"
+    ]
+   },
+   {
+    "answer": "Copper",
+    "tier": 100,
+    "aliases": [
+     "29Cu",
+     "CU-7",
+     "Tatum-T",
+     "element 29",
+     "Paragard T 380A",
+     "Cu",
+     "Cu2+",
+     "Cupric"
+    ]
+   },
+   {
+    "answer": "Gold",
+    "tier": 100,
+    "aliases": [
+     "element 79",
+     "79Au",
+     "Aurric",
+     "Aurous"
+    ]
+   },
+   {
+    "answer": "Helium",
+    "tier": 100,
+    "aliases": [
+     "element 2",
+     "2He",
+     "E939",
+     "Heliums"
+    ]
+   },
+   {
+    "answer": "Hydrogen",
+    "tier": 100,
+    "aliases": [
+     "element 1",
+     "₁H",
+     "E949",
+     "Dihydro",
+     "Hidrogen"
+    ]
+   },
+   {
+    "answer": "Iron",
+    "tier": 100,
+    "aliases": [
+     "element 26",
+     "26Fe",
+     "Iron uses"
+    ]
+   },
+   {
+    "answer": "Lead",
+    "tier": 100,
+    "aliases": [
+     "element 82",
+     "Pb",
+     "Pb2+",
+     "82Pb"
+    ]
+   },
+   {
+    "answer": "Lithium",
+    "tier": 100,
+    "aliases": [
+     "element 3",
+     "3Li",
+     "Litium",
+     "Uthium"
+    ]
+   },
+   {
+    "answer": "Mercury",
+    "tier": 100,
+    "aliases": [
+     "element 80",
+     "hydrargyrum",
+     "80Hg",
+     "quicksilver",
+     "Hg"
+    ]
+   },
+   {
+    "answer": "Nitrogen",
+    "tier": 100,
+    "aliases": [
+     "element 7",
+     "₇N",
+     "N₂",
+     "N≡N"
+    ]
+   },
+   {
+    "answer": "Oganesson",
+    "tier": 100,
+    "aliases": [
+     "element 118",
+     "eka-radon",
+     "Uuo",
+     "E118",
+     "OgTs₄"
+    ]
+   },
+   {
+    "answer": "Oxygen",
+    "tier": 100,
+    "aliases": [
+     "E948",
+     "element 8",
+     "O₂",
+     "₈O",
+     "O=O"
+    ]
+   },
+   {
+    "answer": "Platinum",
+    "tier": 100,
+    "aliases": [
+     "element 78",
+     "78Pt",
+     "Platium",
+     "Platinic"
+    ]
+   },
+   {
+    "answer": "Plutonium",
+    "tier": 100,
+    "aliases": [
+     "element 94",
+     "94Pu",
+     "Plutium",
+     "Plutoneum"
+    ]
+   },
+   {
+    "answer": "Potassium",
+    "tier": 100,
+    "aliases": [
+     "element 19",
+     "₁₉K",
+     "Potas",
+     "Kalium"
+    ]
+   },
+   {
+    "answer": "Silicon",
+    "tier": 100,
+    "aliases": [
+     "element 14",
+     "14Si",
+     "Silcon",
+     "Silicis"
+    ]
+   },
+   {
+    "answer": "Silver",
+    "tier": 100,
+    "aliases": [
+     "element 47",
+     "Ag+",
+     "E174",
+     "47Ag"
+    ]
+   },
+   {
+    "answer": "Sodium",
+    "tier": 100,
+    "aliases": [
+     "element 11",
+     "Na+",
+     "11Na"
+    ]
+   },
+   {
+    "answer": "Sulfur",
+    "tier": 100,
+    "aliases": [
+     "sulphur",
+     "element 16",
+     "brimstone",
+     "₁₆S",
+     "Sulfer",
+     "Sulpur",
+     "Sulpher"
+    ]
+   },
+   {
+    "answer": "Tin",
+    "tier": 100,
+    "aliases": [
+     "element 50",
+     "50Sn",
+     "Stannic",
+     "Stannum"
+    ]
+   },
+   {
+    "answer": "Titanium",
+    "tier": 100,
+    "aliases": [
+     "element 22",
+     "22Ti",
+     "Menachite",
+     "Titaniums"
+    ]
+   },
+   {
+    "answer": "Tungsten",
+    "tier": 100,
+    "aliases": [
+     "element 74",
+     "wolfram",
+     "74W",
+     "Volfram",
+     "Tungstem"
+    ]
+   },
+   {
+    "answer": "Uranium",
+    "tier": 100,
+    "aliases": [
+     "element 92",
+     "92U",
+     "Uranic",
+     "Uranusium"
+    ]
+   },
+   {
+    "answer": "Xenon",
+    "tier": 100,
+    "aliases": [
+     "element 54",
+     "54Xe",
+     "NBTX001"
+    ]
+   },
+   {
+    "answer": "Argon",
+    "tier": 250,
+    "aliases": [
+     "element 18",
+     "18Ar",
+     "E938",
+     "Argon gas"
+    ]
+   },
+   {
+    "answer": "Astatine",
+    "tier": 250,
+    "aliases": [
+     "At",
+     "element 85",
+     "85At",
+     "Astat"
+    ]
+   },
+   {
+    "answer": "Beryllium",
+    "tier": 250,
+    "aliases": [
+     "glucineum",
+     "element 4",
+     "4Be",
+     "Be2+",
+     "Glucine"
+    ]
+   },
+   {
+    "answer": "Boron",
+    "tier": 250,
+    "aliases": [
+     "₅B",
+     "element 5",
+     "boracium",
+     "Boron-10",
+     "Boration",
+     "Boron uses"
+    ]
+   },
+   {
+    "answer": "Bromine",
+    "tier": 250,
+    "aliases": [
+     "element 35",
+     "Br",
+     "₃₅Br",
+     "Br-Br",
+     "Bromin"
+    ]
+   },
+   {
+    "answer": "Cadmium",
+    "tier": 250,
+    "aliases": [
+     "element 48",
+     "Cd2+",
+     "48Cd",
+     "Cadnium"
+    ]
+   },
+   {
+    "answer": "Caesium",
+    "tier": 250,
+    "aliases": [
+     "cesium",
+     "cæsium",
+     "element 55",
+     "55Cs"
+    ]
+   },
+   {
+    "answer": "Calcium",
+    "tier": 250,
+    "aliases": [
+     "element 20",
+     "Ca",
+     "20Ca",
+     "Ca2+"
+    ]
+   },
+   {
+    "answer": "Chromium",
+    "tier": 250,
+    "aliases": [
+     "element 24",
+     "24Cr",
+     "Cromium",
+     "Kromium"
+    ]
+   },
+   {
+    "answer": "Fluorine",
+    "tier": 250,
+    "aliases": [
+     "element 9",
+     "₉F",
+     "F-F",
+     "Ftor",
+     "Fluoro"
+    ]
+   },
+   {
+    "answer": "Gallium",
+    "tier": 250,
+    "aliases": [
+     "element 31",
+     "31Ga",
+     "Gallium salt"
+    ]
+   },
+   {
+    "answer": "Iodine",
+    "tier": 250,
+    "aliases": [
+     "element 53",
+     "53I",
+     "Iodene",
+     "Jodium"
+    ]
+   },
+   {
+    "answer": "Iridium",
+    "tier": 250,
+    "aliases": [
+     "element 77",
+     "77Ir",
+     "Iridic",
+     "Iridious"
+    ]
+   },
+   {
+    "answer": "Magnesium",
+    "tier": 250,
+    "aliases": [
+     "element 12",
+     "Mg2+",
+     "12Mg"
+    ]
+   },
+   {
+    "answer": "Manganese",
+    "tier": 250,
+    "aliases": [
+     "element 25",
+     "Mn2+",
+     "25Mn"
+    ]
+   },
+   {
+    "answer": "Molybdenum",
+    "tier": 250,
+    "aliases": [
+     "metallic molybdenum",
+     "element 42",
+     "molybdenum atom",
+     "elemental molybdenum",
+     "42Mo",
+     "Molybdic",
+     "Molybdous"
+    ]
+   },
+   {
+    "answer": "Neon",
+    "tier": 250,
+    "aliases": [
+     "element 10",
+     "10Ne",
+     "Neon gas",
+     "Metargon"
+    ]
+   },
+   {
+    "answer": "Nickel",
+    "tier": 250,
+    "aliases": [
+     "element 28",
+     "nickel metal",
+     "Ni2+",
+     "28Ni",
+     "Nickelic"
+    ]
+   },
+   {
+    "answer": "Osmium",
+    "tier": 250,
+    "aliases": [
+     "element 76",
+     "76Os",
+     "Osmic",
+     "Ptene"
+    ]
+   },
+   {
+    "answer": "Palladium",
+    "tier": 250,
+    "aliases": [
+     "element 46",
+     "46Pd",
+     "Paladium",
+     "Palladic"
+    ]
+   },
+   {
+    "answer": "Phosphorus",
+    "tier": 250,
+    "aliases": [
+     "element 15",
+     "₁₅P",
+     "Phospho",
+     "Fosforus",
+     "Phosporus"
+    ]
+   },
+   {
+    "answer": "Polonium",
+    "tier": 250,
+    "aliases": [
+     "element 84",
+     "84Po",
+     "Poloneum"
+    ]
+   },
+   {
+    "answer": "Radium",
+    "tier": 250,
+    "aliases": [
+     "element 88",
+     "88Ra",
+     "Raydium"
+    ]
+   },
+   {
+    "answer": "Radon",
+    "tier": 250,
+    "aliases": [
+     "element 86",
+     "RnO3",
+     "86Rn",
+     "Radon gas"
+    ]
+   },
+   {
+    "answer": "Selenium",
+    "tier": 250,
+    "aliases": [
+     "element 34",
+     "Se8",
+     "34Se",
+     "Seleniun"
+    ]
+   },
+   {
+    "answer": "Tantalum",
+    "tier": 250,
+    "aliases": [
+     "element 73",
+     "73Ta",
+     "Tantalic",
+     "Tantalium"
+    ]
+   },
+   {
+    "answer": "Thorium",
+    "tier": 250,
+    "aliases": [
+     "element 90",
+     "₉₀Th",
+     "Thoric",
+     "Torium"
+    ]
+   },
+   {
+    "answer": "Vanadium",
+    "tier": 250,
+    "aliases": [
+     "element 23",
+     "23V",
+     "V3Si"
+    ]
+   },
+   {
+    "answer": "Zinc",
+    "tier": 250,
+    "aliases": [
+     "element 30",
+     "Zn2+",
+     "30Zn",
+     "Wilzin"
+    ]
+   },
+   {
+    "answer": "Americium",
+    "tier": 500,
+    "aliases": [
+     "element 95",
+     "95Am",
+     "Americum"
+    ]
+   },
+   {
+    "answer": "Barium",
+    "tier": 500,
+    "aliases": [
+     "Ba",
+     "element 56",
+     "56Ba",
+     "Barrium"
+    ]
+   },
+   {
+    "answer": "Californium",
+    "tier": 500,
+    "aliases": [
+     "element 98",
+     "98Cf",
+     "Cailfornium"
+    ]
+   },
+   {
+    "answer": "Curium",
+    "tier": 500,
+    "aliases": [
+     "element 96",
+     "96Cm",
+     "Curium uses"
+    ]
+   },
+   {
+    "answer": "Einsteinium",
+    "tier": 500,
+    "aliases": [
+     "99Es",
+     "Es",
+     "element 99",
+     "Athenium"
+    ]
+   },
+   {
+    "answer": "Francium",
+    "tier": 500,
+    "aliases": [
+     "element 87",
+     "eka-cesium",
+     "catium",
+     "eka-caesium",
+     "87Fr",
+     "Russium"
+    ]
+   },
+   {
+    "answer": "Gadolinium",
+    "tier": 500,
+    "aliases": [
+     "element 64",
+     "gadolinum",
+     "gad",
+     "gadolininum",
+     "64Gd",
+     "Gadolinic"
+    ]
+   },
+   {
+    "answer": "Germanium",
+    "tier": 500,
+    "aliases": [
+     "element 32",
+     "32Ge",
+     "Ge diodes",
+     "Germanyum"
+    ]
+   },
+   {
+    "answer": "Hafnium",
+    "tier": 500,
+    "aliases": [
+     "celtium",
+     "element 72",
+     "72Hf",
+     "Norium"
+    ]
+   },
+   {
+    "answer": "Indium",
+    "tier": 500,
+    "aliases": [
+     "element 49",
+     "indium metal",
+     "49In",
+     "Indium uses"
+    ]
+   },
+   {
+    "answer": "Krypton",
+    "tier": 500,
+    "aliases": [
+     "element 36",
+     "₃₆Kr",
+     "KrH+",
+     "Kripton"
+    ]
+   },
+   {
+    "answer": "Lanthanum",
+    "tier": 500,
+    "aliases": [
+     "element 57",
+     "metallic lanthanum",
+     "57La",
+     "Lanthanium"
+    ]
+   },
+   {
+    "answer": "Moscovium",
+    "tier": 500,
+    "aliases": [
+     "element 115",
+     "eka-bismuth",
+     "115Mc",
+     "₁₁₅Uup",
+     "Moskovium"
+    ]
+   },
+   {
+    "answer": "Neodymium",
+    "tier": 500,
+    "aliases": [
+     "element 60",
+     "60Nd",
+     "Neodym",
+     "Tyrium"
+    ]
+   },
+   {
+    "answer": "Neptunium",
+    "tier": 500,
+    "aliases": [
+     "element 93",
+     "93Np",
+     "Np compounds"
+    ]
+   },
+   {
+    "answer": "Niobium",
+    "tier": 500,
+    "aliases": [
+     "element 41",
+     "columbite",
+     "columbium",
+     "41Nb",
+     "Niobic",
+     "Niobous"
+    ]
+   },
+   {
+    "answer": "Promethium",
+    "tier": 500,
+    "aliases": [
+     "element 61",
+     "61Pm",
+     "Illinium"
+    ]
+   },
+   {
+    "answer": "Rhenium",
+    "tier": 500,
+    "aliases": [
+     "nipponium",
+     "element 75",
+     "75Re",
+     "Renium",
+     "Reenium"
+    ]
+   },
+   {
+    "answer": "Rhodium",
+    "tier": 500,
+    "aliases": [
+     "element 45",
+     "45Rh",
+     "Rhodic",
+     "Rodium"
+    ]
+   },
+   {
+    "answer": "Rubidium",
+    "tier": 500,
+    "aliases": [
+     "element 37",
+     "37Rb",
+     "Nipigin"
+    ]
+   },
+   {
+    "answer": "Ruthenium",
+    "tier": 500,
+    "aliases": [
+     "element 44",
+     "vestium",
+     "44Ru",
+     "Ruthenic"
+    ]
+   },
+   {
+    "answer": "Scandium",
+    "tier": 500,
+    "aliases": [
+     "element 21",
+     "21Sc",
+     "Skandium"
+    ]
+   },
+   {
+    "answer": "Strontium",
+    "tier": 500,
+    "aliases": [
+     "element 38",
+     "Sr2+",
+     "38Sr"
+    ]
+   },
+   {
+    "answer": "Technetium",
+    "tier": 500,
+    "aliases": [
+     "panormium",
+     "element 43",
+     "masurium",
+     "eka-manganese",
+     "43Tc",
+     "Danubium"
+    ]
+   },
+   {
+    "answer": "Tellurium",
+    "tier": 500,
+    "aliases": [
+     "element 52",
+     "52Te",
+     "TeBr2",
+     "Telurium"
+    ]
+   },
+   {
+    "answer": "Tennessine",
+    "tier": 500,
+    "aliases": [
+     "eka-astatine",
+     "element 117",
+     "Uus",
+     "HTs",
+     "Ts-"
+    ]
+   },
+   {
+    "answer": "Thallium",
+    "tier": 500,
+    "aliases": [
+     "element 81",
+     "81Tl",
+     "Thalium",
+     "Tallium"
+    ]
+   },
+   {
+    "answer": "Yttrium",
+    "tier": 500,
+    "aliases": [
+     "element 39",
+     "39Y",
+     "Itrium",
+     "Ytrium"
+    ]
+   },
+   {
+    "answer": "Zirconium",
+    "tier": 500,
+    "aliases": [
+     "element 40",
+     "ZrO",
+     "₄₀Zr",
+     "Zircronium"
+    ]
+   },
+   {
+    "answer": "Actinium",
+    "tier": 1000,
+    "aliases": [
+     "89Ac",
+     "element 89",
+     "emanium"
+    ]
+   },
+   {
+    "answer": "Berkelium",
+    "tier": 1000,
+    "aliases": [
+     "element 97",
+     "Bk",
+     "97Bk",
+     "Berkleium"
+    ]
+   },
+   {
+    "answer": "Bohrium",
+    "tier": 1000,
+    "aliases": [
+     "element 107",
+     "107Bh",
+     "₁₀₇Uns",
+     "Borhium"
+    ]
+   },
+   {
+    "answer": "Cerium",
+    "tier": 1000,
+    "aliases": [
+     "element 58",
+     "58Ce",
+     "Cerous"
+    ]
+   },
+   {
+    "answer": "Copernicium",
+    "tier": 1000,
+    "aliases": [
+     "element 112",
+     "ununnunium",
+     "Uub",
+     "CnF4",
+     "CnF2",
+     "112Cn"
+    ]
+   },
+   {
+    "answer": "Darmstadtium",
+    "tier": 1000,
+    "aliases": [
+     "element 110",
+     "110Ds",
+     "₁₁₀Uun",
+     "Policium"
+    ]
+   },
+   {
+    "answer": "Dubnium",
+    "tier": 1000,
+    "aliases": [
+     "element 105",
+     "hahnium",
+     "105Db",
+     "₁₀₅Unp"
+    ]
+   },
+   {
+    "answer": "Dysprosium",
+    "tier": 1000,
+    "aliases": [
+     "element 66",
+     "66Dy",
+     "Disprosium"
+    ]
+   },
+   {
+    "answer": "Erbium",
+    "tier": 1000,
+    "aliases": [
+     "element 68",
+     "68Er",
+     "Urbium"
+    ]
+   },
+   {
+    "answer": "Europium",
+    "tier": 1000,
+    "aliases": [
+     "element 63",
+     "63Eu",
+     "Europum"
+    ]
+   },
+   {
+    "answer": "Fermium",
+    "tier": 1000,
+    "aliases": [
+     "element 100",
+     "₁₀₀Fm",
+     "₁₀₀Unn",
+     "Ferminum",
+     "Centurium"
+    ]
+   },
+   {
+    "answer": "Flerovium",
+    "tier": 1000,
+    "aliases": [
+     "element 114",
+     "Uuq",
+     "E114",
+     "114Fl"
+    ]
+   },
+   {
+    "answer": "Hassium",
+    "tier": 1000,
+    "aliases": [
+     "element 108",
+     "E108",
+     "108Hs",
+     "Hasium"
+    ]
+   },
+   {
+    "answer": "Holmium",
+    "tier": 1000,
+    "aliases": [
+     "element 67",
+     "67Ho",
+     "Holmic"
+    ]
+   },
+   {
+    "answer": "Lawrencium",
+    "tier": 1000,
+    "aliases": [
+     "element 103",
+     "103Lr",
+     "₁₀₃Lw",
+     "₁₀₃Unt"
+    ]
+   },
+   {
+    "answer": "Livermorium",
+    "tier": 1000,
+    "aliases": [
+     "element 116",
+     "eka-polonium",
+     "Uuh",
+     "E116",
+     "116Lv"
+    ]
+   },
+   {
+    "answer": "Lutetium",
+    "tier": 1000,
+    "aliases": [
+     "element 71",
+     "cassiopeium",
+     "lutecium",
+     "cassiopium",
+     "71Lu",
+     "Cassiopeum"
+    ]
+   },
+   {
+    "answer": "Meitnerium",
+    "tier": 1000,
+    "aliases": [
+     "element 109",
+     "E109",
+     "109Mt",
+     "₁₀₉Uue"
+    ]
+   },
+   {
+    "answer": "Mendelevium",
+    "tier": 1000,
+    "aliases": [
+     "element 101",
+     "101Md",
+     "₁₀₁Mv",
+     "₁₀₁Unu"
+    ]
+   },
+   {
+    "answer": "Nobelium",
+    "tier": 1000,
+    "aliases": [
+     "element 102",
+     "102No",
+     "₁₀₂Unb",
+     "Nobleium"
+    ]
+   },
+   {
+    "answer": "Praseodymium",
+    "tier": 1000,
+    "aliases": [
+     "element 59",
+     "59Pr",
+     "Praseodynium"
+    ]
+   },
+   {
+    "answer": "Protactinium",
+    "tier": 1000,
+    "aliases": [
+     "protoactinium",
+     "brevium",
+     "element 91",
+     "91Pa",
+     "Meitnium",
+     "Uranium-X"
+    ]
+   },
+   {
+    "answer": "Roentgenium",
+    "tier": 1000,
+    "aliases": [
+     "element 111",
+     "111Rg",
+     "₁₁₁Uuu",
+     "Eka-Gold"
+    ]
+   },
+   {
+    "answer": "Rutherfordium",
+    "tier": 1000,
+    "aliases": [
+     "element 104",
+     "kurchatovium",
+     "Unq",
+     "104Rf",
+     "₁₀₄Ku"
+    ]
+   },
+   {
+    "answer": "Samarium",
+    "tier": 1000,
+    "aliases": [
+     "element 62",
+     "62Sm",
+     "Odinium",
+     "Sarmarium"
+    ]
+   },
+   {
+    "answer": "Seaborgium",
+    "tier": 1000,
+    "aliases": [
+     "element 106",
+     "106Sg",
+     "₁₀₆Unh",
+     "Seborgium"
+    ]
+   },
+   {
+    "answer": "Terbium",
+    "tier": 1000,
+    "aliases": [
+     "element 65",
+     "65Tb",
+     "Terbic",
+     "Turbium"
+    ]
+   },
+   {
+    "answer": "Thulium",
+    "tier": 1000,
+    "aliases": [
+     "element 69",
+     "₆₉Tm",
+     "Thullium",
+     "Thulium uses"
+    ]
+   },
+   {
+    "answer": "Ytterbium",
+    "tier": 1000,
+    "aliases": [
+     "element 70",
+     "70Yb",
+     "Ytterbic",
+     "Yterbium"
+    ]
    }
   ]
  }
