@@ -277,6 +277,14 @@ async function buildQuestion(t, report, prevEntry) {
       if (!e?.label || /^Q\d+$/.test(e.label)) continue;
       items.push({ label: e.label, title: e.title, wdAliases: e.aliases, given: [], hand: null });
     }
+    // Names Wikidata is missing can be added by hand with `extra: ["Name", ...]` in the template.
+    if (t.extra?.length) {
+      await resolveTitles(t.extra.filter((l) => !cache.titles[l]));
+      for (const label of t.extra) {
+        const r = cache.titles[label];
+        items.push({ label, title: r?.status === "ok" ? r.title : null, wdAliases: [], given: [], hand: null });
+      }
+    }
   } else {
     for (const a of t.answers || []) {
       const o = typeof a === "string" ? { label: a } : a;
