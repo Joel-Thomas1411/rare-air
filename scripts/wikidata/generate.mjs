@@ -145,11 +145,12 @@ async function sparqlIds(query, cacheKey) {
 }
 
 async function fetchEntities(ids) {
-  const need = ids.filter((id) => !cache.ent[id]);
+  // Entries cached without a label are fetched again (older runs skipped items that only had a British-English label).
+  const need = ids.filter((id) => !cache.ent[id]?.label);
   for (let i = 0; i < need.length; i += 50) {
     const batch = need.slice(i, i + 50);
     const url = "https://www.wikidata.org/w/api.php?" + new URLSearchParams({
-      action: "wbgetentities", ids: batch.join("|"), props: "labels|aliases|sitelinks", languages: "en",
+      action: "wbgetentities", ids: batch.join("|"), props: "labels|aliases|sitelinks", languages: "en|en-gb|en-ca",
       sitefilter: "enwiki", format: "json", formatversion: "2",
     });
     const data = await getJSON(url);
@@ -157,11 +158,13 @@ async function fetchEntities(ids) {
     for (const id of batch) {
       const e = data.entities[id];
       if (!e) continue;
-      cache.ent[id] = {
-        label: clean(e.labels?.en?.value),
-        aliases: (e.aliases?.en || []).map((a) => clean(a.value)),
-        title: e.sitelinks?.enwiki?.title || null,
-      };
+      const title = e.sitelinks?.enwiki?.title || null;
+      // Many items have no plain "en" label (only en-gb/en-ca). Fall back to those, then to the Wikipedia title.
+      let label = clean(e.labels?.en?.value || e.labels?.["en-gb"]?.value || e.labels?.["en-ca"]?.value);
+      let fallback = false;
+      if (!label && title) { label = clean(title.replace(/\s*\([^)]*\)\s*$/, "")); fallback = true; }
+      const aliases = ["en", "en-gb", "en-ca"].flatMap((l) => (e.aliases?.[l] || []).map((a) => clean(a.value)));
+      cache.ent[id] = { label, aliases: [...new Set(aliases)], title, fallback };
     }
   }
   return ids.map((id) => [id, cache.ent[id]]);
@@ -273,10 +276,14 @@ async function buildQuestion(t, report, prevEntry) {
     const ids = await sparqlIds(query, `${id}|${query}`);
     if (ids.length > 400) throw new Error(`Query returned ${ids.length} items - too broad`);
     const ents = await fetchEntities(ids);
+    let noLabel = 0, viaTitle = 0;
     for (const [qid, e] of ents) {
-      if (!e?.label || /^Q\d+$/.test(e.label)) continue;
+      if (!e?.label || /^Q\d+$/.test(e.label)) { noLabel++; continue; }
+      if (e.fallback) viaTitle++;
       items.push({ label: e.label, title: e.title, wdAliases: e.aliases, given: [], hand: null });
     }
+    if (viaTitle) notes.push(`${viaTitle} answers had no English label on Wikidata, so their Wikipedia title was used`);
+    if (noLabel) notes.push(`${noLabel} items skipped: no English label and no English Wikipedia article`);
     // Names Wikidata is missing can be added by hand with `extra: ["Name", ...]` in the template.
     if (t.extra?.length) {
       await resolveTitles(t.extra.filter((l) => !cache.titles[l]));
