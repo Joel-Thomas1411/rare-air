@@ -121,7 +121,7 @@ function fuzzyScore(rawGuess, rawTarget) {
   const compactGuess = guess.replace(/\s/g, "");
   const compactTarget = target.replace(/\s/g, "");
   if (compactGuess === compactTarget) return 0;
-  if (phonetic(guess) === phonetic(target) && guess.length >= 4) return 1;
+  if (phonetic(guess) === phonetic(target) && guess.length >= 4 && target.length >= 4) return 1;
 
   const targetWords = target.split(" ");
   const guessWords = guess.split(" ");
